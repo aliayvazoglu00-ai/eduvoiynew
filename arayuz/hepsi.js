@@ -75,6 +75,29 @@ async (page) => { const br = await page.context().browser().browserType().launch
   const oku = async d => { let s = ''; for await (const c of await d.createReadStream()) s += c; return s }
   await page.setViewportSize({ width: 1440, height: 900 })
   await page.goto(B + '/universiteler/'); await page.evaluate(() => localStorage.clear()); await page.reload()
+  await dene('ülke kartlarının fotoğrafları', async () => {
+    await page.goto(B+'/ulkeler/')
+    return page.locator('.ulkeler .ulke-k').evaluateAll(async cards=>cards.length>0 && (await Promise.all(cards.map(async card=>{
+      const img=card.querySelector('img[src^="/foto/"]')
+      if(!img)return false
+      img.loading='eager'
+      await img.decode()
+      return img.naturalWidth>0
+    }))).every(Boolean))
+  })
+  await dene('sıfır bütçe ve ücretsiz üniversite listesi', async () => {
+    await page.goto(B+'/')
+    const slider=page.locator('#butce'), link=page.locator('#butce-devam')
+    const hedef=await link.evaluate(a=>a.href)
+    await slider.fill('0')
+    const adet=parseInt(await page.locator('#butce-s b').first().innerText())
+    await slider.fill('24')
+    if(await link.evaluate(a=>a.href)!==hedef)return false
+    await slider.fill('0')
+    await link.click()
+    await page.waitForFunction(n=>Number(document.querySelector('#adet b')?.textContent)===n,adet)
+    return adet>0 && await page.inputValue('select[name=u]')==='0'
+  })
   await dene('bütçe aktarımı ve eşleşme sayısı', async () => {
     await page.goto(B+'/')
     await page.locator('#butce').fill('24')

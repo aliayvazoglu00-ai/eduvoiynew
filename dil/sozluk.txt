@@ -5936,3 +5936,15 @@ Suche oben nach Hochschulen oder nutze das Waagensymbol auf den Karten für dein
 = Koyu görünüm
 Dark mode
 Dunkelmodus
+
+= Bu bütçeyle eşleştir
+Find my matches
+Passende Hochschulen finden
+
+= Ücretsiz seçenekleri gör
+See tuition-free options
+Gebührenfreie Angebote anzeigen
+
+= <b>{1} üniversitede</b> öğrenim ücreti sıfırdan başlıyor. {2} üniversitenin ücreti tahmini. Yaşam giderleri hariç.
+Tuition starts at zero at <b>{1} universities</b>. Fees are estimates for {2} of them. Living costs are separate.
+An <b>{1} Hochschulen</b> beginnen die Studiengebühren bei null. Bei {2} davon sind die Gebühren geschätzt. Lebenshaltungskosten kommen hinzu.
