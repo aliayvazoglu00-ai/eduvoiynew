@@ -10,63 +10,123 @@
       "statusCode": 301
     },
     {
-      "source": "/universiteler/:path*",
-      "destination": "/tr/universiteler/:path*",
+      "source": "/universiteler/",
+      "destination": "/tr/universiteler/",
       "statusCode": 301
     },
     {
-      "source": "/universite/:path*",
-      "destination": "/tr/universite/:path*",
+      "source": "/universiteler/:path+/",
+      "destination": "/tr/universiteler/:path+/",
       "statusCode": 301
     },
     {
-      "source": "/ulkeler/:path*",
-      "destination": "/tr/ulkeler/:path*",
+      "source": "/universite/",
+      "destination": "/tr/universite/",
       "statusCode": 301
     },
     {
-      "source": "/ulke/:path*",
-      "destination": "/tr/ulke/:path*",
+      "source": "/universite/:path+/",
+      "destination": "/tr/universite/:path+/",
       "statusCode": 301
     },
     {
-      "source": "/bolumler/:path*",
-      "destination": "/tr/bolumler/:path*",
+      "source": "/ulkeler/",
+      "destination": "/tr/ulkeler/",
       "statusCode": 301
     },
     {
-      "source": "/bolum/:path*",
-      "destination": "/tr/bolum/:path*",
+      "source": "/ulkeler/:path+/",
+      "destination": "/tr/ulkeler/:path+/",
       "statusCode": 301
     },
     {
-      "source": "/eslestir/:path*",
-      "destination": "/tr/eslestir/:path*",
+      "source": "/ulke/",
+      "destination": "/tr/ulke/",
       "statusCode": 301
     },
     {
-      "source": "/karsilastir/:path*",
-      "destination": "/tr/karsilastir/:path*",
+      "source": "/ulke/:path+/",
+      "destination": "/tr/ulke/:path+/",
       "statusCode": 301
     },
     {
-      "source": "/burslar/:path*",
-      "destination": "/tr/burslar/:path*",
+      "source": "/bolumler/",
+      "destination": "/tr/bolumler/",
       "statusCode": 301
     },
     {
-      "source": "/denklik/:path*",
-      "destination": "/tr/denklik/:path*",
+      "source": "/bolumler/:path+/",
+      "destination": "/tr/bolumler/:path+/",
       "statusCode": 301
     },
     {
-      "source": "/veri/:path*",
-      "destination": "/tr/veri/:path*",
+      "source": "/bolum/",
+      "destination": "/tr/bolum/",
       "statusCode": 301
     },
     {
-      "source": "/gizlilik/:path*",
-      "destination": "/tr/gizlilik/:path*",
+      "source": "/bolum/:path+/",
+      "destination": "/tr/bolum/:path+/",
+      "statusCode": 301
+    },
+    {
+      "source": "/eslestir/",
+      "destination": "/tr/eslestir/",
+      "statusCode": 301
+    },
+    {
+      "source": "/eslestir/:path+/",
+      "destination": "/tr/eslestir/:path+/",
+      "statusCode": 301
+    },
+    {
+      "source": "/karsilastir/",
+      "destination": "/tr/karsilastir/",
+      "statusCode": 301
+    },
+    {
+      "source": "/karsilastir/:path+/",
+      "destination": "/tr/karsilastir/:path+/",
+      "statusCode": 301
+    },
+    {
+      "source": "/burslar/",
+      "destination": "/tr/burslar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/burslar/:path+/",
+      "destination": "/tr/burslar/:path+/",
+      "statusCode": 301
+    },
+    {
+      "source": "/denklik/",
+      "destination": "/tr/denklik/",
+      "statusCode": 301
+    },
+    {
+      "source": "/denklik/:path+/",
+      "destination": "/tr/denklik/:path+/",
+      "statusCode": 301
+    },
+    {
+      "source": "/veri/",
+      "destination": "/tr/veri/",
+      "statusCode": 301
+    },
+    {
+      "source": "/veri/:path+/",
+      "destination": "/tr/veri/:path+/",
+      "statusCode": 301
+    },
+    {
+      "source": "/gizlilik/",
+      "destination": "/tr/gizlilik/",
+      "statusCode": 301
+    },
+    {
+      "source": "/gizlilik/:path+/",
+      "destination": "/tr/gizlilik/:path+/",
       "statusCode": 301
     }
   ],
