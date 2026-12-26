@@ -473,10 +473,13 @@ a[href*="creativecommons.org"]{white-space:nowrap}
 @keyframes kure-maske{from{mask-size:140% 100%;mask-position:100% 0}to{mask-size:100% 100%;mask-position:100% 0}}
 #hesap{scroll-margin-top:100px;overflow-wrap:anywhere}#hesap>div{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}#hesap form{width:100%;display:grid;gap:1rem}#hesap [role=status]:not(:empty){margin-top:1rem}#hesap:empty{display:none}
 .hesap-ac{flex:none;color:inherit;text-decoration:none}.hesap-ac .ik{width:28px;height:28px}
-.sosyal-giris{display:grid;width:100%;gap:.65rem;padding-bottom:1rem;border-bottom:1px solid var(--cizgi)}
-.sosyal-giris .dg{justify-content:flex-start;gap:.65rem;text-align:left;white-space:normal}
-.sosyal-giris .dg:disabled{cursor:default;opacity:.85}
-.sosyal-giris .ik{width:23px;height:23px;flex:none}.sosyal-giris small{margin-left:auto;background:var(--su);color:var(--isaret);padding:.22rem .55rem;border-radius:1rem;font-size:.76rem}
+.sifre-kutu{position:relative}.sifre-kutu input{width:100%;padding-right:3.3rem}.sifre-kutu button{position:absolute;right:4px;top:50%;transform:translateY(-50%);color:var(--ikinci)}
+.hesap-islem{display:flex;gap:.65rem;flex-wrap:wrap}.hesap-islem .dg{flex:1 1 auto}
+.sosyal-giris{display:grid;width:100%;justify-items:center;gap:.5rem;font-size:.94rem;font-weight:550}
+.sosyal-giris>span:first-child{display:flex;align-items:center;width:100%;gap:1rem;color:var(--ikinci);font-size:.875rem;margin-bottom:.4rem}
+.sosyal-giris>span:first-child::before,.sosyal-giris>span:first-child::after{content:"";height:1px;flex:1;background:var(--cizgi)}
+.google-giris{display:grid;place-items:center;width:60px;height:60px;border-radius:17px;background:white;border:1px solid #d4deed;box-shadow:0 3px 9px #10254e0e;cursor:pointer;transition:box-shadow .2s,border-color .2s}
+.google-giris svg{width:29px;height:29px}.google-giris:hover,.google-giris:focus-visible{border-color:#5278ef;box-shadow:0 0 0 4px #5278ef1a}
+.misafir-devam{margin:auto;color:var(--isaret);background:none;border:0;padding:.65rem;cursor:pointer;font-weight:560}.misafir-devam:hover{text-decoration:underline}
+@media(max-width:520px){.hesap-islem{display:grid}}
 @media(max-width:460px){.ust .marka{font-size:0;gap:0}.ust .arac .simge{width:38px}.ust .arac{gap:0}}
-@media(max-width:520px){#hesap form>div{display:grid;gap:.6rem}.sosyal-giris .dg{flex-wrap:wrap;font-size:.9rem}}
-@media(max-width:420px){.sosyal-giris .dg{display:grid;grid-template-columns:auto 1fr;gap:.25rem .6rem;padding:.65rem .85rem}.sosyal-giris .ik{grid-row:1/3}.sosyal-giris small{grid-column:2;margin:0;justify-self:start;padding:0;background:none}}

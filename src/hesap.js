@@ -36,13 +36,25 @@ let signedIn=false
 function guest(){
  signedIn=false
  area.textContent=notice
- button(login+' / '+register,()=>{form()},true)
+ button(login+' / '+register,form,true)
 }
-async function form(){
- area.innerHTML=`<form class="form"><label class="alan">${t('E-posta','Email','E-Mail')}<input type="email" name="email" required autocomplete="email"></label><label class="alan">${t('Şifre','Password','Passwort')}<input type="password" name="password" required minlength="8" autocomplete="current-password"></label><div><button class="dg isaret">${login}</button> <button class="dg acik" value="signup">${register}</button></div></form>`
+function form(){
+ area.innerHTML=`<form class="form"><label class="alan">${t('E-posta','Email','E-Mail')}<input type="email" name="email" required autocomplete="email"></label><div class="alan"><label for="hesap-sifre">${t('Şifre','Password','Passwort')}</label><div class="sifre-kutu"><input id="hesap-sifre" type="password" name="password" required minlength="8" autocomplete="current-password"><button class="simge" type="button"></button></div></div><div class="hesap-islem"><button class="dg isaret">${login}</button> <button class="dg acik" value="signup">${register}</button></div></form>`
  const f=area.firstElementChild
+ const password=f.elements.password
+ const toggle=f.querySelector('.sifre-kutu button')
+ const icons=document.querySelector('#sifre-ikon').content.children
+ function reveal(visible){
+  password.type=visible?'text':'password'
+  toggle.title=visible?t('Şifreyi gizle','Hide password','Passwort verbergen'):t('Şifreyi göster','Show password','Passwort anzeigen')
+  toggle.setAttribute('aria-label',toggle.title)
+  toggle.replaceChildren(icons[visible?1:0].cloneNode(true))
+ }
+ reveal(false)
+ toggle.onclick=()=>reveal(password.type==='password')
  f.onsubmit=e=>{
   e.preventDefault()
+  reveal(false)
   const signup=e.submitter?.value==='signup'
   run(async()=>{
    const data=Object.fromEntries(new FormData(f))
@@ -52,31 +64,25 @@ async function form(){
    account(res.data.session.user)
   })
  }
- button(t('Misafir olarak devam et','Continue as guest','Als Gast fortfahren'),guest)
  const row=document.createElement('div')
  row.className='sosyal-giris'
- f.before(row)
- const logos=document.querySelector('#saglayici-logo').content.children
- const options=['google','apple'].map((provider,i)=>{
-  const name=i?'Apple':'Google'
-  const b=button(t(name+' ile devam et','Continue with '+name,'Weiter mit '+name),async()=>{
-   const {error}=await db.auth.signInWithOAuth({provider,options:{redirectTo}})
-   if(error)throw error
-  })
-  b.disabled=true
-  b.prepend(logos[i].cloneNode(true))
-  row.append(b)
-  return {provider,b}
+ const divider=document.createElement('span')
+ divider.textContent=t('veya','or','oder')
+ const label=t('Google ile devam et','Continue with Google','Weiter mit Google')
+ const google=button(label,async()=>{
+  const {error}=await db.auth.signInWithOAuth({provider:'google',options:{redirectTo}})
+  if(error)throw error
  })
- const settings=await fetch(url+'/auth/v1/settings',{headers:{apikey:key},signal:AbortSignal.timeout(6000)}).then(r=>r.json()).catch(()=>null)
- for(const {provider,b} of options){
-  if(settings?.external?.[provider])b.disabled=false
-  else{
-   const note=document.createElement('small')
-   note.textContent=settings?.external?t('Yakında','Coming soon','Demnächst'):t('Kullanılamıyor','Unavailable','Nicht verfügbar')
-   b.append(note)
-  }
- }
+ google.className='google-giris'
+ google.title=label
+ google.setAttribute('aria-label',label)
+ google.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.76h3.57c2.09-1.92 3.27-4.75 3.27-8.09Z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.76c-.98.66-2.23 1.05-3.71 1.05-2.86 0-5.29-1.93-6.16-4.53H2.15v2.84A11 11 0 0 0 12 23Z"/><path fill="#FBBC05" d="M5.84 14.1a6.6 6.6 0 0 1 0-4.2V7.06H2.15a11 11 0 0 0 0 9.88Z"/><path fill="#EA4335" d="M12 5.37c1.62 0 3.06.56 4.2 1.64l3.15-3.15A10.55 10.55 0 0 0 12 1a11 11 0 0 0-9.85 6.06L5.84 9.9C6.71 7.3 9.14 5.37 12 5.37Z"/></svg>'
+ const caption=document.createElement('span')
+ caption.textContent=label
+ caption.setAttribute('aria-hidden','true')
+ row.append(divider,google,caption)
+ area.append(row)
+ button(t('Misafir olarak devam et','Continue as guest','Als Gast fortfahren'),guest).className='misafir-devam'
 }
 function account(user){
  signedIn=true
