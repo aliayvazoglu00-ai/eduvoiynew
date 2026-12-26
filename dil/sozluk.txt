@@ -1602,9 +1602,9 @@ Mein Bewerbungsplan | Eduvoiy
 An application to-do list for your target country, a calendar file and your saved universities.
 Eine Aufgabenliste für dein Zielland, eine Kalenderdatei und deine gemerkten Universitäten.
 
-= Listen ve ilerlemen bu cihazda saklanır. Başka cihaza geçmek için yedeğini indir.
-Your list and progress are stored on this device. Download a backup to move to another one.
-Deine Liste und dein Fortschritt sind auf diesem Gerät gespeichert. Lade eine Sicherung herunter, um das Gerät zu wechseln.
+= Planın bu cihazda saklanır. İstersen hesabına yedekleyebilirsin.
+Your plan stays on this device. You can back it up to your account.
+Dein Plan bleibt auf diesem Gerät. Du kannst ihn im Konto sichern.
 
 = Yapılacaklar
 To do
@@ -1918,17 +1918,17 @@ QS- und THE-Ränge stammen aus den Listen 2027, ARWU-Ränge aus der Liste 2026. 
 Privacy | Eduvoiy
 Datenschutz | Eduvoiy
 
-= Eduvoiy hesap açtırmaz, çerez kullanmaz, bilgilerini toplamaz.
-Eduvoiy has no accounts, uses no cookies and does not collect your data.
-Eduvoiy hat keine Konten, setzt keine Cookies und sammelt keine Daten über dich.
+= Misafir kullanımı ve isteğe bağlı hesaplar.
+Guest access and optional accounts.
+Gastzugang und optionale Konten.
 
-= Kısa hâli: hesap yok, çerez yok, izleme yok.
-In short: no account, no cookies, no tracking.
-Kurz gesagt: kein Konto, keine Cookies, kein Tracking.
+= Eduvoiy üyelik olmadan da kullanılabilir.
+You can use Eduvoiy without an account.
+Du kannst Eduvoiy ohne Konto nutzen.
 
-= Kaydettiğin üniversiteler, planın, bütçen ve SAT puanın yalnızca tarayıcının yerel deposunda durur. Bize veya başka birine gönderilmez.
-The universities you save, your plan, budget and SAT score stay in your browser’s local storage. They are not sent to us or anyone else.
-Gemerkte Universitäten, dein Plan, dein Budget und dein SAT-Wert bleiben im lokalen Speicher deines Browsers. Sie werden weder an uns noch an andere gesendet.
+= Misafir verileri tarayıcıda kalır. Giriş ve kayıt için Supabase kullanılır. Oturum tarayıcıda saklanır. Hesaba yedekleme liste, karşılaştırma, plan, profil ve para birimini Frankfurt bölgesindeki Supabase veritabanına gönderir. Bulut yedeğini hesabından ayrıca silebilirsin.
+Guest data stays in your browser. Supabase handles sign-in and registration. Sessions are stored in your browser. Optional backups send your list, comparisons, plan, profile and currency to Supabase in Frankfurt. Delete cloud backups separately in your account.
+Gastdaten bleiben im Browser. Supabase verwaltet Anmeldung und Registrierung. Sitzungen bleiben im Browser. Optionale Sicherungen speichern Liste, Vergleich, Plan, Profil und Währung bei Supabase in Frankfurt. Cloud-Sicherungen kannst du im Konto separat löschen.
 
 = Planım sayfasındaki “Hepsini sil” düğmesi bu kayıtların tamamını siler. Tarayıcı verilerini temizlersen de silinir; saklamak istersen önce yedeğini indir.
 The “Delete everything” button on the My plan page removes all of this. Clearing your browser data removes it too, so download a backup first if you want to keep it.

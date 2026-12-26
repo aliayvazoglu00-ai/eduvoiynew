@@ -471,3 +471,4 @@ a[href*="creativecommons.org"]{white-space:nowrap}
 }
 @keyframes kure-belir{from{opacity:0}to{opacity:1}}
 @keyframes kure-maske{from{mask-size:140% 100%;mask-position:100% 0}to{mask-size:100% 100%;mask-position:100% 0}}
+#hesap{scroll-margin-top:100px;overflow-wrap:anywhere}#hesap>div{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}#hesap form{width:100%;display:grid;gap:1rem}#hesap [role=status]:not(:empty){margin-top:1rem}#hesap:empty{display:none}
