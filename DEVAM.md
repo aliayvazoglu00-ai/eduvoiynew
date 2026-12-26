@@ -13,7 +13,7 @@ Yurt dışı üniversite rehberi: profesyonel, hızlı, telefonda da çalışan 
 - [x] birlestir, fotoğraf, build, tasarım tamam
 - [x] build.mjs + src/{stil.css,app.js,kure.js} + kaynak/sun.mjs (port 4391) yazıldı, ilk derleme tamam (00:45)
 - [x] Görsel kontrol, npm test, arayüz testi (şimdi `npm run test:arayuz`) geçti; kaynak/dogrula.mjs her elle girilen rakamı sayfasında arar
-- [x] Private repo: github.com/cankaragoz11/eduvoiy; canlı (noindex): https://eduvoiy.pota-proxy.workers.dev (eski adres yönlenir)
+- [x] Depo: github.com/resity2011-ui/eduvoiynew; canlı (noindex): https://eduvoiynew.resityilmaz2011.workers.dev. Eski adres https://eduvoiy.pota-proxy.workers.dev önceki yayını gösterir
 - [x] Liste için küçük fotoğraflar public/foto/k (build üretir). UCL otomatik erişime kapalı: ücreti Bilinmiyor kaldı
 - Not: yüklemeden hemen sonra canlı site birkaç saniye 'Veri yüklenemedi' diyebilir (yayılma), bekleyip kontrol et
 - [x] ABD yurt/yemek/kitap gideri eklendi (739 okulun 699'u; 24 Ara 10:35). birlestir.mjs bir kez sessizce çöktü: çıkış kodunu ve uni.json tarihini kontrol et
@@ -75,7 +75,7 @@ Yurt dışı üniversite rehberi: profesyonel, hızlı, telefonda da çalışan 
 - Logo devamı: `ara4` okul başına Commons/Vikipedi araması, en çok 3 aday (veri/ham-simge4), gözle seçilir
 - Son 45 logo okul sitesinin başlığından tarayıcıyla alındı ve simgesi kesildi. 1.799 okulda logo var; kalan 9 okulda (siteleri kapalı ya da bot denetimli) kısaltma yazar: src/kart.mjs KISA
 - `.lg` kutusunda `grid-template:100%/100%` kalsın; yoksa dikey logolar kutudan taşar
-- Durum: 1.807/1.808 okulda fotoğraf (127 tanesi şehirden, etiketi yazıyor; komşu yer adları build.mjs FYER). Fotoğrafsız tek okul University of West Alabama: Livingston'dan serbest lisanslı kare yok
+- Durum: sitede 2.225 üniversite, 88 ülke. Canlı listede fotoğrafı olan 2.087 okul; 138 okulun kartında fotoğraf yok.
 - Kapaklar 1920 piksellik hazır boydan iner, ARA=2600; daha hızlısı 10 dakikalık durdurmaya yol açıyor
 - Şehir fotoğrafı: `node kaynak/foto-sehir.mjs` şehrin Wikidata kaydından, `ara` şehrin Vikipedi maddesinden aday indirir (veri/ham-fc). Eşleme elle: veri/ham-sehir-ad.json
 - Okul sayfasında lisans yüzdesi yalnız sayılar birbirini tutunca çizilir (src/bolum.mjs `oran`); tutmazsa öğrenci sayısı "Öğrenci ve kadro" satırına girer

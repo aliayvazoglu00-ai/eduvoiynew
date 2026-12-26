@@ -1,8 +1,10 @@
 # Eduvoiy
 
-Canlı: https://eduvoiy.pota-proxy.workers.dev (arama motorlarına kapalı)
+Canlı: https://eduvoiynew.resityilmaz2011.workers.dev (arama motorlarına kapalı)
 
-Yurt dışında üniversite okumak isteyen öğrenciler için maliyet ve başvuru rehberi. 26 ülkeden 1.808 üniversite; ücret, yaşam gideri, kabul verisi ve YÖK denklik koşulları tek yerde. İngilizce, Türkçe ve Almanca. Üyelik yok, çerez yok, reklam yok.
+Yurt dışında üniversite okumak isteyen öğrenciler için maliyet ve başvuru rehberi. 88 ülkeden 2.225 üniversite; ücret, yaşam gideri, kabul verisi ve YÖK denklik koşulları tek yerde. İngilizce, Türkçe ve Almanca. Üyelik yok, çerez yok, reklam yok.
+
+Eski adres https://eduvoiy.pota-proxy.workers.dev önceki yayını göstermeye devam eder.
 
 ![Ana sayfa](ekran/ana.png)
 
@@ -34,8 +36,8 @@ Elle girilen rakamlar `veri/ulkeler.mjs`, `veri/ucretler.mjs` ve `veri/burslar.m
 Node 22 gerekir. Depo büyük (fotoğraflar), ilk klon birkaç yüz MB iner.
 
 ```sh
-git clone https://github.com/cankaragoz11/eduvoiy.git
-cd eduvoiy
+git clone https://github.com/resity2011-ui/eduvoiynew.git
+cd eduvoiynew
 npm install
 npm run build          # dist/ klasörünü üretir, 1-2 dakika sürer
 npm run serve          # http://localhost:4391
@@ -72,7 +74,7 @@ Bir şey değiştirince `npm run build` yeniden çalıştırılır; `dist/` elle
 
 **Yayın:** GitHub’a göndermek siteyi değiştirmez. `npm run deploy` yalnız Cloudflare hesabı yetkili olan kişide çalışır.
 
-Varsayılan derleme mevcut `workers.dev` adresini kullanır ve arama motorlarına kapalıdır. Farklı bir önizleme adresi için `SITE` tanımla ve `INDEKS` değerini 0 bırak. Üretimde `SITE` değerini doğrulanmış HTTPS alan adına ayarla ve `INDEKS=1` ile derle. Alan adı eksikse veya `workers.dev` üzerindeyse indeksleme açık derleme durur.
+Varsayılan derleme `https://eduvoiynew.resityilmaz2011.workers.dev` adresini kullanır ve arama motorlarına kapalıdır. Farklı bir önizleme adresi için `SITE` tanımla ve `INDEKS` değerini 0 bırak. Üretimde `SITE` değerini doğrulanmış HTTPS alan adına ayarla ve `INDEKS=1` ile derle. Alan adı eksikse veya `workers.dev` üzerindeyse indeksleme açık derleme durur.
 
 ## Güvenlik
 
