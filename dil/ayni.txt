@@ -21,6 +21,9 @@ uçlar
 Polygon
 try{var t=localStorage.getItem('eduvoiy-tema')||(matchMedia('(prefers-color-scheme:dark)').matches?'koyu':'acik');document.documentElement.dataset.tema=t}catch(e){}try{var n=performance.getEntriesByType('navigation')[0];if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&!(n&&n.type==='back_forward')){document.documentElement.classList.add('hrk');if(!location.hash&&['/','/tr/','/de/'].includes(location.pathname)){var h=document.documentElement;h.classList.add('kure-bekle');setTimeout(function(){h.classList.remove('kure-bekle')},2200)}setTimeout(function(){if(!window.eduvoiyPara)document.documentElement.classList.remove('hrk')},4000)}}catch(e){}
 WebSite
+SearchAction
+Organization
+required name=search_term_string
 Eduvoiy
 Europe/Istanbul
 File:
@@ -31,6 +34,7 @@ CollegeOrUniversity
 PostalAddress
 NASA POWER
 User-agent: *\nAllow: /\n{1}
+User-agent: *\nAllow: /\nSitemap: {1}/sitemap.xml\n{2}
 Sitemap: {1}/sitemap-{2}.xml\n
 User-agent: *\nDisallow: /\n
 <?xml version="1.0" encoding="UTF-8"?>
