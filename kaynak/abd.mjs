@@ -1,0 +1,7 @@
+// College Scorecard (ABD Eğitim Bakanlığı) → ham veri
+import fs from 'fs';
+const f='id,school.name,school.city,school.state,school.school_url,school.ownership,school.price_calculator_url,location.lat,location.lon,latest.admissions.admission_rate.overall,latest.cost.tuition.out_of_state,latest.cost.attendance.academic_year,latest.student.size,latest.student.demographics.student_faculty_ratio,latest.admissions.sat_scores.25th_percentile,latest.admissions.sat_scores.75th_percentile,latest.admissions.act_scores.25th_percentile.cumulative,latest.admissions.act_scores.75th_percentile.cumulative,latest.completion.completion_rate_4yr_150nt,latest.earnings.10_yrs_after_entry.median,latest.academics.program_percentage,latest.cost.roomboard.oncampus,latest.cost.booksupply';
+const al=async p=>{const r=await fetch(`https://api.data.gov/ed/collegescorecard/v1/schools.json?api_key=DEMO_KEY&school.degrees_awarded.highest=4&school.operating=1&latest.student.size__range=2000..&latest.admissions.admission_rate.overall__range=0..1&per_page=100&page=${p}&sort=latest.student.size:desc&fields=${f}`,{signal:AbortSignal.timeout(50000)});if(!r.ok)throw r.status+' '+await r.text();return r.json()};
+const ilk=await al(0);const n=Math.ceil(ilk.metadata.total/100);console.log(ilk.metadata.total);
+const d=await Promise.all(Array.from({length:Math.min(n-1,9)},(_,i)=>al(i+1)));
+const t=[ilk,...d].flatMap(x=>x.results);fs.writeFileSync('veri/ham-abd.json',JSON.stringify(t));console.log(t.length,JSON.stringify(t[0]).slice(0,1500));

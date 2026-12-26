@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.playwright-mcp/
+.wrangler/
+*.png
+!public/**/*.png
+!ekran/*.png
+veri/ham-*
+veri/*.log
+public/foto/k/
+public/foto/m/
+*.webp.t
+.dil/
+dil/ham-*
+dil/ceviri.json

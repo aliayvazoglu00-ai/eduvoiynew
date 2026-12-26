@@ -1,0 +1,120 @@
+QS World University Rankings
+Times Higher Education (THE)
+Shanghai Ranking (ARWU)
+CWTS Leiden Ranking
+Fairborn
+Colwood
+Radnor
+Ponce
+State College
+Sligo
+Edinburgh
+Leuven
+Basel
+Bern
+Göttingen
+ücret kaydı eşleşmedi:
+Bavaria
+Baden-Wurttemberg
+BW ücreti eksik
+uçlar
+Polygon
+try{var t=localStorage.getItem('eduvoiy-tema')||(matchMedia('(prefers-color-scheme:dark)').matches?'koyu':'acik');document.documentElement.dataset.tema=t}catch(e){}try{var n=performance.getEntriesByType('navigation')[0];if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches&&!(n&&n.type==='back_forward')){document.documentElement.classList.add('hrk');setTimeout(function(){if(!window.eduvoiyPara)document.documentElement.classList.remove('hrk')},4000)}}catch(e){}
+WebSite
+Eduvoiy
+Europe/Istanbul
+File:
+Times Higher Education
+Shanghai Ranking
+Leiden
+CollegeOrUniversity
+PostalAddress
+NASA POWER
+User-agent: *\nAllow: /\n{1}
+Sitemap: {1}/sitemap-{2}.xml\n
+User-agent: *\nDisallow: /\n
+<?xml version="1.0" encoding="UTF-8"?>
+/* Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; manifest-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none' X-Frame-Options: DENY X-Content-Type-Options: nosniff Referrer-Policy: strict-origin-when-cross-origin Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=() Cross-Origin-Opener-Policy: same-origin Strict-Transport-Security: max-age=31536000 /varlik/*.webp Cache-Control: public, max-age=86400, stale-while-revalidate=2592000 /varlik/*.woff2 Cache-Control: public, max-age=2592000 /foto/* Cache-Control: public, max-age=86400, stale-while-revalidate=2592000
+{1}: {2} sayfa, {3} üniversite, ücretli {4}, fotoğraf {5}, css {6}, liste {7}
+site:{1} master programmes international
+TOEFL iBT
+ı
+ü
+sı
+Escape
+ArrowDown
+ArrowUp
+Enter
+Tab
+button,select,input
+technical-university-of-munich,politecnico-di-milano,delft-university-of-technology
+university-of-oxford,university-of-cambridge,imperial-college-london
+massachusetts-institute-of-technology,eth-zurich,university-of-toronto
+university-of-bologna,university-of-padua,sapienza-university-of-rome
+#kara input
+.dz input
+IntersectionObserver
+#version 300 es out vec2 v;void main(){vec2 q=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.);v=q;gl_Position=vec4(q,0,1);}
+#version 300 es precision highp float;in vec2 v;out vec4 c;uniform sampler2D kara,isik,kiyi,sinir;uniform vec2 m;uniform float px,var; const float RP=6.2831853/8192.; void main(){vec2 p=v/{1};float d=length(p);if(d>1.156){c=vec4(0);return;}vec3 L=normalize(vec3(.70,.60,.30)),H=vec3(.33,.62,1.); float yon=clamp(dot(normalize(vec3(p,.35)),L)*.5+.5,0.,1.),e=max(d-1.,0.); vec3 hale=H*(exp(-e*42.)*.70+exp(-e*11.)*.26)*(.10+yon*yon*1.2)*(1.-smoothstep(1.02,1.155,d)); float ic=1.-smoothstep(1.-px*1.5,1.,d);vec3 k=vec3(0.); if(d<1.){float z=sqrt(1.-d*d),s=sin(m.y),q=cos(m.y),la=asin(clamp(z*s+p.y*q,-1.,1.)),lo=atan(p.x,z*q-p.y*s)+m.x; vec2 uv=vec2(lo/6.2831853+.5,.5-la/3.14159265);float ay=px/max(z,.14),lod=clamp(log2(ay*float(textureSize(kara,0).x)/6.2831853),0.,6.); float sd=(textureLod(kiyi,uv,lod).r-.5)*32.*RP,ka=smoothstep(-ay*.75,ay*.75,sd),cz=1.-smoothstep(ay*.35,ay*1.5,(1.-textureLod(sinir,uv,lod).r)*8.*RP); vec3 n=vec3(p,z);float g=dot(n,L),gun=smoothstep(-.12,.95,g); vec3 kr=textureLod(kara,uv,lod).rgb;kr*=kr;kr=max(mix(vec3(dot(kr,vec3(.3,.55,.15))),kr,1.45),0.); vec3 yer=kr*(.075+gun*1.05)*mix(vec3(.50,.80,1.35),vec3(1.05,1.,.93),gun); vec3 su=mix(vec3(.0045,.020,.055),vec3(.006,.040,.105),gun)+vec3(.006,.042,.075)*exp(min(sd,0.)/(5.*RP))*(.25+gun); float yan=max(dot(n,normalize(L+vec3(0,0,1))),0.);su+=vec3(.55,.75,1.)*(pow(yan,30.)*.030+pow(yan,200.)*.025); vec3 y=mix(su,yer,ka); y+=vec3(.42,.70,1.)*exp(-abs(sd)/(ay*1.3))*(.035+gun*.10); y+=vec3(.60,.80,1.)*cz*ka*(.05+gun*.10); float is=textureLod(isik,uv,lod).r,ha=textureLod(isik,uv,lod+3.).r,gece=1.-smoothstep(-.05,.55,g); y+=(vec3(1.,.70,.34)*is*is*1.7+vec3(1.,.52,.18)*ha*.22)*(.06+gece*.94); float f=1.-z;y+=H*(pow(f,2.6)*.13+pow(f,7.)*.75)*(.05+smoothstep(-.35,.7,g)*1.05); y=1.-exp(-y*1.55);y=pow(y,vec3(1./2.2));k=mix(vec3(.02,.06,.12),y,var);} vec3 r=mix(hale,k,ic);r+=(fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))))-.5)/255.; float al=max(ic,clamp(max(hale.b,hale.g),0.,1.));c=vec4(clamp(r,0.,1.)*step(.002,al),al);}
+600 13px "Mona Sans",sans-serif
+Expatrio
+Study in NL
+Politecnico di Milano
+Université Paris Cité
+Swissinfo
+TU Graz
+Study in Flanders
+ICEF Monitor
+UNSW Sydney
+Vrije Universiteit Amsterdam
+IT University of Copenhagen
+Metropolia
+Hanken
+Vrije Universiteit Brussel
+SeoulTech
+Education University of Hong Kong
+Imperial College London
+UC Berkeley
+KU Leuven
+University College Dublin
+Trinity College Dublin
+Michigan Tech
+Texas Tech
+Utah State
+University of Toledo
+University of Minnesota
+University of South Florida
+GlobalScholarships
+Hochschulkompass
+Universitaly
+University Admissions
+Study in Czechia
+Study in Hungary
+Study in Denmark
+EduCanada
+Study in Japan
+Qualifax
+Study Australia
+Study in Austria
+Stipendium Hungaricum
+NL Scholarship
+Bologna, ER.GO
+Università della Svizzera italiana
+University of Greenwich
+Universidad de Navarra
+Collegedunia, 2026–2027
+Collegedunia, 2026
+Uniarts Helsinki
+CityU
+France-Visas
+Study with New Zealand
+JASSO, Study in Japan
+Study-abroad.org
+English
+Türkçe
+Deutsch
+çevrilmemiş veri etiketi:
+width=device-width,initial-scale=1,viewport-fit=cover
+
+ArrowLeft
+ArrowRight

@@ -1,0 +1,2953 @@
+{
+ "https://collegescorecard.ed.gov/data/": {
+  "icin": [
+   "US ücret"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 9117,
+  "var": [],
+  "yok": []
+ },
+ "https://www.ukcisa.org.uk/": {
+  "icin": [
+   "GB ücret"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 41934,
+  "var": [],
+  "yok": []
+ },
+ "https://www.gov.uk/student-visa/money": {
+  "icin": [
+   "GB geçim"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 29392,
+  "var": [
+   1203,
+   1570
+  ],
+  "yok": []
+ },
+ "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546": {
+  "icin": [
+   "GB tarih 2027-01-13"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 26159,
+  "var": [],
+  "yok": []
+ },
+ "https://www.ucas.com/events/2027-entry-deadline-for-the-universities-of-oxford-and-cambridge-and-most-courses-in-medicine-475536": {
+  "icin": [
+   "GB tarih 2026-10-15"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 26210,
+  "var": [],
+  "yok": []
+ },
+ "https://www.gradgermany.com/blog/germany-tuition-fees-by-state-2026": {
+  "icin": [
+   "DE ücret",
+   "friedrich-alexander-universitat-erlangen-nurnberg"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 56324,
+  "var": [
+   2000,
+   6000,
+   1000,
+   3000
+  ],
+  "yok": []
+ },
+ "https://www.expatrio.com/about-germany/blocked-amount-2025": {
+  "icin": [
+   "DE geçim"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 32552,
+  "var": [
+   992
+  ],
+  "yok": []
+ },
+ "https://www.uni-assist.de/en/tools/info-country-by-country/details-country/country/tr": {
+  "icin": [
+   "DE diploma"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 8443,
+  "var": [],
+  "yok": []
+ },
+ "https://www.studyinnl.org/finances/tuition-fees": {
+  "icin": [
+   "NL ücret"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 10787,
+  "var": [
+   9000,
+   20000
+  ],
+  "yok": []
+ },
+ "https://www.studyinnl.org/plan-your-stay/how-to-apply": {
+  "icin": [
+   "NL tarih 2027-01-15",
+   "NL tarih 2027-05-01"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 16038,
+  "var": [],
+  "yok": []
+ },
+ "https://ind.nl/en/news/fees-and-required-amounts-for-2027-known": {
+  "icin": [
+   "NL geçim"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 18100,
+  "var": [
+   1167.64
+  ],
+  "yok": [
+   1130.77
+  ]
+ },
+ "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes": {
+  "icin": [
+   "IT ücret",
+   "politecnico-di-milano"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 339717,
+  "var": [
+   22000,
+   157.04,
+   3943.04
+  ],
+  "yok": []
+ },
+ "https://ambbelgrado.esteri.it/wp-content/uploads/2026/07/VISTO-PER-STUDIO-2026-27-IMMATRICOLAZIONE-ENG-FINALE.rev_.pdf": {
+  "icin": [
+   "IT geçim"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 6763,
+  "var": [
+   10179.85
+  ],
+  "yok": [
+   783.06
+  ]
+ },
+ "https://tugraz.at/en/studying-and-teaching/studying-at-tu-graz/prospective-students/financial-matters/tuition-fees-and-the-austrian-student-union-fee": {
+  "icin": [
+   "AT ücret"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 51159,
+  "var": [
+   726.72,
+   26.2
+  ],
+  "yok": [
+   1453.44
+  ]
+ },
+ "https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme": {
+  "icin": [
+   "AT geçim"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 194479,
+  "var": [
+   722.58,
+   1308.39,
+   386.43
+  ],
+  "yok": []
+ },
+ "https://oead.at/fileadmin/Dokumente/oead.at/OeAD_Hauptmenueseiten/Studieren_Forschen_Lehren/ENIC_NARIC_PDFs/Tuerkei__Zulassung.pdf": {
+  "icin": [
+   "AT diploma"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 7559,
+  "var": [],
+  "yok": []
+ },
+ "https://u-paris.fr/droits-dinscription/": {
+  "icin": [
+   "FR ücret"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 220671,
+  "var": [
+   2902,
+   3950
+  ],
+  "yok": []
+ },
+ "https://www.kth.se/en/studies/bachelor/fees-1.646274": {
+  "icin": [
+   "SE ücret",
+   "kth-royal-institute-of-technology"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 14070,
+  "var": [
+   900,
+   453000
+  ],
+  "yok": [
+   151000
+  ]
+ },
+ "https://www.nhh.no/en/study-programmes/application-and-admission/financial-matters/": {
+  "icin": [
+   "NO ücret"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 12796,
+  "var": [],
+  "yok": []
+ },
+ "https://www.swissinfo.ch/eng/education/studying-at-uni-will-cost-more-universities-fight-against-cuts/90700003": {
+  "icin": [
+   "CH ücret",
+   "eth-zurich",
+   "ecole-polytechnique-federale-de-lausanne"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 59996,
+  "var": [
+   2190
+  ],
+  "yok": [
+   4380
+  ]
+ },
+ "https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education.html": {
+  "icin": [
+   "SE geçim"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 43059,
+  "var": [
+   10656
+  ],
+  "yok": []
+ },
+ "https://www.uio.no/english/studies/international-students/before-arrival/residence-permit/non-eu-eea/documenting-finances.html": {
+  "icin": [
+   "NO geçim"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 11211,
+  "var": [
+   170368
+  ],
+  "yok": [
+   17036.8
+  ]
+ },
+ "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees": {
+  "icin": [
+   "FI ücret",
+   "aalto-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 60778,
+  "var": [
+   12000,
+   15000
+  ],
+  "yok": []
+ },
+ "https://www.utu.fi/en/study-at-utu/admitted-degree-students/residence-permit": {
+  "icin": [
+   "FI geçim"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 20901,
+  "var": [
+   800,
+   9600
+  ],
+  "yok": []
+ },
+ "https://home-affairs.ec.europa.eu/policies/migration-and-asylum/eu-immigration-portal/student-ireland_en": {
+  "icin": [
+   "IE ücret"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 47527,
+  "var": [],
+  "yok": []
+ },
+ "https://www.studyinflanders.be/practical-information/tuition-fees": {
+  "icin": [
+   "BE ücret"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 12276,
+  "var": [
+   5300,
+   12000
+  ],
+  "yok": []
+ },
+ "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-education": {
+  "icin": [
+   "DK ücret",
+   "DK geçim"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 47920,
+  "var": [
+   7426,
+   89112
+  ],
+  "yok": []
+ },
+ "https://monitor.icef.com/2025/04/ireland-non-eu-international-students-will-be-most-affected-by-a-new-increased-threshold-for-available-funds/": {
+  "icin": [
+   "IE geçim"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 28593,
+  "var": [
+   10000
+  ],
+  "yok": [
+   833.33
+  ]
+ },
+ "https://www.torontomu.ca/international/admissions/paying-for-your-education/tuition-fees/": {
+  "icin": [
+   "CA ücret",
+   "toronto-metropolitan-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 83768,
+  "var": [
+   38693,
+   44675
+  ],
+  "yok": []
+ },
+ "https://www.unsw.edu.au/study/your-future/cost-of-studying-in-Australia": {
+  "icin": [
+   "AU ücret",
+   "AU geçim"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 50286,
+  "var": [
+   20000,
+   45000,
+   29710
+  ],
+  "yok": [
+   2475.83
+  ]
+ },
+ "https://www.sfu.ca/students/isap/news/newsletters/new-financial-requirements-for-study-permit-application--effecti.html": {
+  "icin": [
+   "CA geçim"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 8728,
+  "var": [
+   23448
+  ],
+  "yok": [
+   1954
+  ]
+ },
+ "https://abdigm.meb.gov.tr/www/macaristan-hukmeti-bursu-duyurusu-2027-2028/icerik/2927/tr": {
+  "icin": [
+   "HU tarih 2027-02-01",
+   "burs macaristan"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 5521,
+  "var": [],
+  "yok": []
+ },
+ "https://uni-freiburg.de/studium/im-studium/semesterbeitrag-studiengebuehren/": {
+  "icin": [
+   "heidelberg-university",
+   "karlsruhe-institute-of-technology",
+   "university-of-stuttgart",
+   "universitat-ulm",
+   "university-of-freiburg"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 79086,
+  "var": [
+   3000,
+   1500
+  ],
+  "yok": []
+ },
+ "https://uni-tuebingen.de/en/study/organizing-your-studies/fees/tuition-fees/": {
+  "icin": [
+   "university-of-tubingen"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 31272,
+  "var": [
+   1500
+  ],
+  "yok": [
+   3000
+  ]
+ },
+ "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/course-fees": {
+  "icin": [
+   "university-of-oxford"
+  ],
+  "http": 403,
+  "tip": "text/html",
+  "uzun": 538,
+  "var": [],
+  "yok": [
+   39620,
+   66580
+  ]
+ },
+ "https://www.undergraduate.study.cam.ac.uk/international-students/international-fees-and-costs": {
+  "icin": [
+   "university-of-cambridge"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 27299,
+  "var": [
+   30798,
+   70554
+  ],
+  "yok": []
+ },
+ "https://www.imperial.ac.uk/students/fees-and-funding/tuition-fees/undergraduate-tuition-fees/2026-27/": {
+  "icin": [
+   "imperial-college-london"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 18068,
+  "var": [],
+  "yok": [
+   42700,
+   58600
+  ]
+ },
+ "https://www.tum.de/en/studies/fees/tuition": {
+  "icin": [
+   "technical-university-of-munich"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 114549,
+  "var": [
+   4000,
+   6000,
+   2000,
+   3000,
+   2300,
+   3400
+  ],
+  "yok": []
+ },
+ "https://lboro.ac.uk/study/undergraduate/fees-funding/fees/international-fees-2027-28/": {
+  "icin": [
+   "loughborough-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 17658,
+  "var": [
+   25500,
+   35000,
+   31500
+  ],
+  "yok": []
+ },
+ "https://www.bristol.ac.uk/students/support/finances/tuition-fees/ug/overseas/26-27/2026-starters/": {
+  "icin": [
+   "university-of-bristol"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 100632,
+  "var": [
+   25500,
+   49700
+  ],
+  "yok": []
+ },
+ "https://www.utwente.nl/en/education/bachelor/tuition-fees/": {
+  "icin": [
+   "university-of-twente"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 10211,
+  "var": [
+   12652,
+   16869
+  ],
+  "yok": []
+ },
+ "https://www.reading.ac.uk/ready-to-study/study/Fees-and-funding/fees-and-funding-ug/international-undergraduate-student-fees": {
+  "icin": [
+   "university-of-reading"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 57207,
+  "var": [
+   26850,
+   31800
+  ],
+  "yok": []
+ },
+ "https://www.ynu.ac.jp/english/student/tuition/fees/": {
+  "icin": [
+   "JP ücret"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 9138,
+  "var": [],
+  "yok": []
+ },
+ "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances": {
+  "icin": [
+   "wageningen-university-and-research"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 9046,
+  "var": [
+   18840
+  ],
+  "yok": []
+ },
+ "https://www.rug.nl/education/application-enrolment-tuition-fees/tuition-fee/bachelor": {
+  "icin": [
+   "university-of-groningen"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 21275,
+  "var": [
+   14400,
+   32000,
+   19800
+  ],
+  "yok": []
+ },
+ "https://www.uu.se/en/study/bachelors-studies/fees": {
+  "icin": [
+   "uppsala-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 8461,
+  "var": [
+   49500,
+   90000
+  ],
+  "yok": [
+   99000,
+   180000
+  ]
+ },
+ "https://www.maastrichtuniversity.nl/node/49703": {
+  "icin": [
+   "maastricht-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 215119,
+  "var": [
+   13400,
+   32000
+  ],
+  "yok": []
+ },
+ "https://www.utm.utoronto.ca/future-students/finances/tuition": {
+  "icin": [
+   "university-of-toronto"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 54130,
+  "var": [
+   66110,
+   75150
+  ],
+  "yok": []
+ },
+ "https://www.u-tokyo.ac.jp/en/prospective-students/tuition_fees.html": {
+  "icin": [
+   "the-university-of-tokyo"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 23215,
+  "var": [
+   642960,
+   282000
+  ],
+  "yok": []
+ },
+ "https://www.kyoto-u.ac.jp/en/current/how-to/tuition/tuition-and-fees": {
+  "icin": [
+   "kyoto-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 14255,
+  "var": [
+   535800,
+   282000
+  ],
+  "yok": []
+ },
+ "https://www.tsukuba.ac.jp/en/admissions/fees-tuition/": {
+  "icin": [
+   "university-of-tsukuba"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 60611,
+  "var": [
+   535800,
+   282000
+  ],
+  "yok": []
+ },
+ "https://www.hiroshima-u.ac.jp/node/73725": {
+  "icin": [
+   "hiroshima-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 14902,
+  "var": [
+   535800,
+   282000
+  ],
+  "yok": []
+ },
+ "https://admissions.hku.hk/fees-and-scholarships/fees": {
+  "icin": [
+   "university-of-hong-kong"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 39613,
+  "var": [
+   250000,
+   280000
+  ],
+  "yok": []
+ },
+ "https://student.oslomet.no/en/tuition-fees-for-international-students-from-outside-eu-eea": {
+  "icin": [
+   "oslomet-oslo-metropolitan-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 12671,
+  "var": [
+   67000,
+   95000
+  ],
+  "yok": []
+ },
+ "https://www.nmbu.no/en/studies/tuition-fees": {
+  "icin": [
+   "norwegian-university-of-life-sciences"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 103546,
+  "var": [
+   80000
+  ],
+  "yok": []
+ },
+ "https://www.ntnu.edu/studies/tuition-fees": {
+  "icin": [
+   "norwegian-university-of-science-and-technology"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 48446,
+  "var": [
+   182500,
+   212850
+  ],
+  "yok": []
+ },
+ "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/tuition-fee-finances": {
+  "icin": [
+   "delft-university-of-technology"
+  ],
+  "http": 403,
+  "tip": "*/*",
+  "uzun": 1123,
+  "var": [],
+  "yok": [
+   20563
+  ]
+ },
+ "https://www.universiteitleiden.nl/en/education/admission-and-application/bachelors/tuition-fee": {
+  "icin": [
+   "leiden-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 1502,
+  "var": [],
+  "yok": [
+   14700,
+   19200
+  ]
+ },
+ "https://www.eur.nl/en/education/practical-matters/registration/tuition-fee/tuition-fee-2027-2028": {
+  "icin": [
+   "erasmus-university-rotterdam"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 25809,
+  "var": [
+   14700,
+   15200
+  ],
+  "yok": []
+ },
+ "https://admission.cuhk.edu.hk/non-jupas/fees/": {
+  "icin": [
+   "chinese-university-of-hong-kong"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 25479,
+  "var": [
+   230000
+  ],
+  "yok": []
+ },
+ "https://www.polyu.edu.hk/study/ug/fees-and-scholarships/fees-ug": {
+  "icin": [
+   "hong-kong-polytechnic-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 18178,
+  "var": [
+   240000
+  ],
+  "yok": []
+ },
+ "https://ewww.kumamoto-u.ac.jp/en/current/fees/": {
+  "icin": [
+   "kumamoto-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 12522,
+  "var": [
+   535800,
+   282000
+  ],
+  "yok": []
+ },
+ "https://www.tue.nl/en/education/become-a-tue-student/tuition-fees-and-other-study-costs/tuition-fee": {
+  "icin": [
+   "eindhoven-university-of-technology"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 39943,
+  "var": [
+   22400
+  ],
+  "yok": []
+ },
+ "https://www.okayama-u.ac.jp/eng/current_students/Tuition.html": {
+  "icin": [
+   "okayama-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 4509,
+  "var": [
+   535800,
+   282000
+  ],
+  "yok": []
+ },
+ "https://students.uu.nl/sites/default/files/Regulations%20for%20Enrolment%20and%20Tuition%20Fees%202027-2028%20(EN).pdf": {
+  "icin": [
+   "utrecht-university"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 81343,
+  "var": [
+   15100,
+   21600,
+   18700
+  ],
+  "yok": []
+ },
+ "https://www.niigata-u.ac.jp/en/study/tuition/fees/": {
+  "icin": [
+   "niigata-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 9866,
+  "var": [
+   535800,
+   282000
+  ],
+  "yok": []
+ },
+ "https://www.ru.nl/en/education/bachelors/molecular-life-sciences/tuition": {
+  "icin": [
+   "radboud-university-nijmegen"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 19847,
+  "var": [
+   17701
+  ],
+  "yok": [
+   13812
+  ]
+ },
+ "https://admissions.hkbu.edu.hk/fees-and-scholarships.html": {
+  "icin": [
+   "hong-kong-baptist-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 94714,
+  "var": [
+   240000
+  ],
+  "yok": []
+ },
+ "https://www.sheffield.ac.uk/new-students/tuition-fees/undergraduate-overseas": {
+  "icin": [
+   "university-of-sheffield"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 15534,
+  "var": [
+   27650,
+   34670
+  ],
+  "yok": []
+ },
+ "https://www.bath.ac.uk/corporate-information/tuition-fees-for-undergraduate-students-starting-in-2027/": {
+  "icin": [
+   "university-of-bath"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 16958,
+  "var": [
+   26150,
+   32950,
+   29500
+  ],
+  "yok": []
+ },
+ "https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20ContribuzioneEsoneri%202026-27_ENG.pdf": {
+  "icin": [
+   "university-of-padua"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 52594,
+  "var": [
+   2790,
+   2990,
+   208
+  ],
+  "yok": []
+ },
+ "https://www.gla.ac.uk/undergraduate/fees/intlfees/": {
+  "icin": [
+   "university-of-glasgow"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 21788,
+  "var": [
+   28275,
+   33708,
+   38670
+  ],
+  "yok": []
+ },
+ "https://www.uniroma1.it/en/content/standard-registration-fee-amounts": {
+  "icin": [
+   "sapienza-university-of-rome"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 17499,
+  "var": [
+   700,
+   140
+  ],
+  "yok": []
+ },
+ "https://www.nottingham.ac.uk/fees/tuitionfees/202728/undergraduate.aspx": {
+  "icin": [
+   "university-of-nottingham"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 20654,
+  "var": [
+   26200,
+   33500,
+   43100
+  ],
+  "yok": []
+ },
+ "https://www.wgtn.ac.nz/students/money/fees/international": {
+  "icin": [
+   "victoria-university-of-wellington"
+  ],
+  "http": 403,
+  "tip": "text/html",
+  "uzun": 538,
+  "var": [],
+  "yok": [
+   37483.2,
+   49237.2
+  ]
+ },
+ "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/tuition-fees-and-financial-aid": {
+  "icin": [
+   "masaryk-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 31762,
+  "var": [
+   68000,
+   120000,
+   3000,
+   14000
+  ],
+  "yok": []
+ },
+ "https://www.ntu.edu.sg/admissions/undergraduate/fees-and-funding/tuition-fees": {
+  "icin": [
+   "nanyang-technological-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 46507,
+  "var": [
+   36350,
+   40600,
+   21400
+  ],
+  "yok": []
+ },
+ "https://study.unimelb.edu.au/__data/assets/pdf_file/0034/462949/2027-International-Fee-Tables.pdf": {
+  "icin": [
+   "the-university-of-melbourne"
+  ],
+  "http": 403,
+  "tip": "text/html",
+  "uzun": 538,
+  "var": [],
+  "yok": [
+   43904,
+   65288
+  ]
+ },
+ "https://www.exeter.ac.uk/undergraduate-degrees/fees/": {
+  "icin": [
+   "university-of-exeter"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 25881,
+  "var": [
+   25700,
+   32150,
+   31500
+  ],
+  "yok": []
+ },
+ "https://www.polito.it/sites/default/files/2026-10/ENG_Regolamento%20L%20imma%2025_26%20+%20LM_LS.pdf": {
+  "icin": [
+   "politecnico-di-torino"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 70418,
+  "var": [
+   1709,
+   761,
+   3761
+  ],
+  "yok": []
+ },
+ "https://warwick.ac.uk/services/finance/studentfinance/fees/overseasfees/": {
+  "icin": [
+   "university-of-warwick"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 41214,
+  "var": [
+   29260,
+   37310
+  ],
+  "yok": []
+ },
+ "https://www.mcgill.ca/student-accounts/files/student-accounts/new_intl_ugrad_degree_students_admitted_2026-27_0.pdf": {
+  "icin": [
+   "mcgill-university"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 65397,
+  "var": [
+   31836.6,
+   71687.4,
+   54000,
+   65167.5
+  ],
+  "yok": []
+ },
+ "https://www.dal.ca/admissions/cost-and-payment/tuition/international-tuition-guarantee.html": {
+  "icin": [
+   "dalhousie-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 41270,
+  "var": [
+   30906,
+   48594
+  ],
+  "yok": []
+ },
+ "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/international-student-fees/undergraduate-international-fees.html": {
+  "icin": [
+   "university-of-auckland"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 106711,
+  "var": [
+   42236.4,
+   60909.6,
+   72158.4
+  ],
+  "yok": []
+ },
+ "https://vancouver.calendar.ubc.ca/fees/tuition-fees/undergraduate": {
+  "icin": [
+   "university-of-british-columbia"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 28210,
+  "var": [
+   1717.68,
+   2222.61
+  ],
+  "yok": [
+   51530,
+   66678
+  ]
+ },
+ "https://www.sydney.edu.au/study/fees-and-loans/international-student-tuition-fees.html": {
+  "icin": [
+   "the-university-of-sydney"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 26584,
+  "var": [
+   51700,
+   63600
+  ],
+  "yok": []
+ },
+ "https://www.dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/fees-funding-and-permits": {
+  "icin": [
+   "technical-university-of-denmark"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 21645,
+  "var": [
+   15000
+  ],
+  "yok": []
+ },
+ "https://www.lut.fi/en/studies/bachelors-programmes": {
+  "icin": [
+   "lappeenranta-lahti-university-of-technology"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 73695,
+  "var": [
+   12000,
+   2000,
+   3000
+  ],
+  "yok": []
+ },
+ "https://uwaterloo.ca/future-students/financing/tuition": {
+  "icin": [
+   "university-of-waterloo"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 63364,
+  "var": [
+   51000,
+   75000,
+   73000
+  ],
+  "yok": []
+ },
+ "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees": {
+  "icin": [
+   "university-of-turku"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 26723,
+  "var": [
+   10000
+  ],
+  "yok": []
+ },
+ "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission": {
+  "icin": [
+   "copenhagen-business-school"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 582340,
+  "var": [
+   13000
+  ],
+  "yok": []
+ },
+ "https://www.lunduniversity.lu.se/study/international-business-bachelors-programme-EGIBU": {
+  "icin": [
+   "lund-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 50350,
+  "var": [
+   390000
+  ],
+  "yok": [
+   130000,
+   205000,
+   615000
+  ]
+ },
+ "https://www.uni-corvinus.hu/post/landing-page/application/fees-and-costs/?lang=en": {
+  "icin": [
+   "corvinus-university-of-budapest"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 74697,
+  "var": [
+   6600,
+   7000
+  ],
+  "yok": []
+ },
+ "https://www.elte.hu/en/international-relations-ba": {
+  "icin": [
+   "eotvos-lorand-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 137276,
+  "var": [
+   2700
+  ],
+  "yok": [
+   4600,
+   5400,
+   2300
+  ]
+ },
+ "https://www.canterbury.ac.nz/study/getting-started/study-and-living-costs/study-costs/international-tuition-fees/bachelors": {
+  "icin": [
+   "university-of-canterbury"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 126886,
+  "var": [
+   35610,
+   54180,
+   120,
+   44980,
+   49540
+  ],
+  "yok": []
+ },
+ "https://www.oulu.fi/en/apply/how-apply/university-oulu-tuition-fees-and-scholarships-for-international-applicants": {
+  "icin": [
+   "university-of-oulu"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 51661,
+  "var": [
+   10000,
+   7000
+  ],
+  "yok": []
+ },
+ "https://eco.u-szeged.hu/english/training-programmes/programmes-for-international-students/business-administration-and-management-bsc/fees-and-scholarships/fees-and-scholarships": {
+  "icin": [
+   "university-of-szeged"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 5900,
+  "var": [
+   2700
+  ],
+  "yok": [
+   5400
+  ]
+ },
+ "https://www.uantwerpen.be/en/study/admission-and-enrolment/enrolment/tuition-fees/tuition-fees-2026-2027/": {
+  "icin": [
+   "university-of-antwerp"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 11466,
+  "var": [
+   4300
+  ],
+  "yok": []
+ },
+ "https://admissions.vse.cz/admission-procedure/": {
+  "icin": [
+   "prague-university-of-economics-and-business"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 37332,
+  "var": [
+   6000,
+   3000
+  ],
+  "yok": []
+ },
+ "https://www.ulb.be/en/enrolment/tuitions-fees": {
+  "icin": [
+   "universite-libre-de-bruxelles"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 104809,
+  "var": [
+   1194,
+   4175
+  ],
+  "yok": [
+   5369
+  ]
+ },
+ "https://www.ugent.be/student/en/administration/tuition/tuition-fee-bachelor-programme-linking-programme-and-preparatory-programme.htm/tuitionbalinkprepa20272028": {
+  "icin": [
+   "ghent-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 6574,
+  "var": [
+   12557.7
+  ],
+  "yok": []
+ },
+ "https://www.vub.be/en/studying-vub/practical-info-for-students/how-much-does-studying-cost/tuition-fees": {
+  "icin": [
+   "vrije-universiteit-brussel"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 79598,
+  "var": [
+   5320
+  ],
+  "yok": []
+ },
+ "https://uclouvain.be/en/tuition-fee-reform": {
+  "icin": [
+   "uclouvain"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 96366,
+  "var": [
+   1194,
+   4175
+  ],
+  "yok": [
+   5369
+  ]
+ },
+ "https://rekrutacja.pwr.edu.pl/en/for-foreigners/fee-paying-basis-of-studies-and-scholarship-holders/after-admission/payments/": {
+  "icin": [
+   "wroclaw-university-of-science-and-technology"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 89504,
+  "var": [
+   8600,
+   12700
+  ],
+  "yok": [
+   17200,
+   25400
+  ]
+ },
+ "https://www.fct.unl.pt/en/education/bachelors-degrees": {
+  "icin": [
+   "universidade-nova-de-lisboa"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 17397,
+  "var": [
+   7000
+  ],
+  "yok": [
+   3500
+  ]
+ },
+ "https://www.up.pt/portal/en/study/international-students/special-call-for-applications/": {
+  "icin": [
+   "universidade-do-porto"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 175448,
+  "var": [
+   3500,
+   16500
+  ],
+  "yok": []
+ },
+ "https://ciencias.ulisboa.pt/en/international-student-tuition-fees": {
+  "icin": [
+   "university-of-lisbon"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 99459,
+  "var": [
+   3500
+  ],
+  "yok": []
+ },
+ "https://www.ucc.ie/en/financeoffice/fees/schedules/internationalundergraduatefees202728/": {
+  "icin": [
+   "university-college-cork"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 22459,
+  "var": [
+   19514,
+   28314
+  ],
+  "yok": []
+ },
+ "https://www.tcd.ie/courses/undergraduate/fees/": {
+  "icin": [
+   "trinity-college-dublin"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 42218,
+  "var": [
+   21240,
+   30450,
+   23250
+  ],
+  "yok": []
+ },
+ "https://www.keele.ac.uk/study/undergraduate/tuitionfeesandfunding/undergraduatetuitionfees/undergraduatetuitionfeesinternationalstudents/": {
+  "icin": [
+   "keele-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 21801,
+  "var": [
+   17800,
+   31000
+  ],
+  "yok": []
+ },
+ "https://www.elach.uminho.pt/en/Study/Pages/Tuition-Fees.aspx": {
+  "icin": [
+   "university-of-minho"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 27774,
+  "var": [
+   2250
+  ],
+  "yok": []
+ },
+ "https://www.northumbria.ac.uk/study-at-northumbria/fees-funding/international-fees-funding/international-ug-fees/": {
+  "icin": [
+   "northumbria-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 180833,
+  "var": [
+   19850,
+   21500
+  ],
+  "yok": []
+ },
+ "https://www.manchester.ac.uk/study/undergraduate/courses/2027/": {
+  "icin": [
+   "university-of-manchester"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 12403,
+  "var": [],
+  "yok": [
+   29200,
+   40300,
+   37500,
+   38000
+  ]
+ },
+ "https://www.ucl.ac.uk/digital-presence-services/degree-fees-drupal/index.php?coursetype=undergraduate&year=2027": {
+  "icin": [
+   "university-college-london"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 282774,
+  "var": [
+   30700,
+   48600,
+   33300,
+   44400
+  ],
+  "yok": []
+ },
+ "https://www.birmingham.ac.uk/study/undergraduate/subjects": {
+  "icin": [
+   "university-of-birmingham"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 5833,
+  "var": [],
+  "yok": [
+   24840,
+   33300,
+   26220,
+   30180
+  ]
+ },
+ "https://www.southampton.ac.uk/courses/fees/undergraduate/tuition-fees.page": {
+  "icin": [
+   "university-of-southampton"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 44545,
+  "var": [
+   26800,
+   34100,
+   28300,
+   33500
+  ],
+  "yok": []
+ },
+ "https://www.cardiff.ac.uk/study/undergraduate/courses/a-to-z": {
+  "icin": [
+   "cardiff-university"
+  ],
+  "http": 403,
+  "tip": "text/html",
+  "uzun": 538,
+  "var": [],
+  "yok": [
+   25450,
+   31700
+  ]
+ },
+ "https://www.qmul.ac.uk/undergraduate/coursefinder/": {
+  "icin": [
+   "queen-mary-university-of-london"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 131620,
+  "var": [],
+  "yok": [
+   28300,
+   34750,
+   30950
+  ]
+ },
+ "https://oia.korea.ac.kr/oia2026/Tuition.do": {
+  "icin": [
+   "korea-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 14374,
+  "var": [
+   5800000,
+   7700000,
+   7800000
+  ],
+  "yok": [
+   11600000,
+   15600000
+  ]
+ },
+ "https://courses.leeds.ac.uk/course-search/undergraduate-courses": {
+  "icin": [
+   "university-of-leeds"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 23938,
+  "var": [],
+  "yok": [
+   27300,
+   33800,
+   29000,
+   33700
+  ]
+ },
+ "https://www.ncl.ac.uk/undergraduate/degrees/": {
+  "icin": [
+   "newcastle-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 15654,
+  "var": [],
+  "yok": [
+   25350,
+   31950,
+   25750,
+   30700
+  ]
+ },
+ "https://www.sussex.ac.uk/study/fees-funding/tuition-fees": {
+  "icin": [
+   "university-of-sussex"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 22968,
+  "var": [
+   24200,
+   28100
+  ],
+  "yok": []
+ },
+ "https://www.liverpool.ac.uk/courses/undergraduate": {
+  "icin": [
+   "university-of-liverpool"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 420799,
+  "var": [],
+  "yok": [
+   28000,
+   33000,
+   30500
+  ]
+ },
+ "https://assets.uea.ac.uk/f/185167/x/465a3570f0/fees_table_2027-28_home_international_new_entrants_v4.pdf": {
+  "icin": [
+   "university-of-east-anglia"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 55718,
+  "var": [
+   24250,
+   29300
+  ],
+  "yok": []
+ },
+ "https://www.york.ac.uk/study/undergraduate/courses/all": {
+  "icin": [
+   "university-of-york"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 95388,
+  "var": [],
+  "yok": [
+   27800,
+   33500,
+   28600
+  ]
+ },
+ "https://www.st-andrews.ac.uk/study/tuition-fees/undergraduate/": {
+  "icin": [
+   "university-of-st-andrews"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 6902,
+  "var": [
+   34910
+  ],
+  "yok": []
+ },
+ "https://www.lancaster.ac.uk/study/undergraduate/courses/": {
+  "icin": [
+   "lancaster-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 45277,
+  "var": [],
+  "yok": [
+   26300,
+   31700,
+   27100
+  ]
+ },
+ "https://www.abdn.ac.uk/study/undergraduate/degree-programmes/": {
+  "icin": [
+   "university-of-aberdeen"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 41271,
+  "var": [],
+  "yok": [
+   20800,
+   24800,
+   6000
+  ]
+ },
+ "https://info.lse.ac.uk/staff/divisions/Planning-Division/Assets/Documents/Table-of-Fees-27-28-final-and-PGR-Structure-Oct-26.pdf": {
+  "icin": [
+   "london-school-of-economics-and-political-science"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 34701,
+  "var": [
+   30400,
+   41900
+  ],
+  "yok": []
+ },
+ "https://www.citystgeorges.ac.uk/prospective-students/courses/undergraduate": {
+  "icin": [
+   "city-university-of-london"
+  ],
+  "http": 403,
+  "tip": "text/html",
+  "uzun": 538,
+  "var": [],
+  "yok": [
+   18930,
+   24100,
+   23360,
+   24030,
+   31940
+  ]
+ },
+ "https://registryservices.ed.ac.uk/tuition-fees/find/undergraduate/2027-2028/full-time-current-students": {
+  "icin": [
+   "university-of-edinburgh"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 63822,
+  "var": [
+   29600,
+   38900
+  ],
+  "yok": []
+ },
+ "https://www.essex.ac.uk/undergraduate/fees-and-funding/eu-and-international-fees": {
+  "icin": [
+   "university-of-essex"
+  ],
+  "http": 0,
+  "hata": "UNABLE_TO_GET_ISSUER_CERT_LOCALLY"
+ },
+ "https://www.strath.ac.uk/media/1newwebsite/documents/tuitionfees/UG_Fees_2027-2028_Entry_070926.pdf": {
+  "icin": [
+   "university-of-strathclyde"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 7362,
+  "var": [
+   22200,
+   33600,
+   23200,
+   24100,
+   31100
+  ],
+  "yok": []
+ },
+ "https://www.surrey.ac.uk/undergraduate": {
+  "icin": [
+   "university-of-surrey"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 23818,
+  "var": [],
+  "yok": [
+   21500,
+   28100,
+   23800
+  ]
+ },
+ "https://www.hw.ac.uk/study/undergraduate": {
+  "icin": [
+   "heriot-watt-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 49800,
+  "var": [],
+  "yok": [
+   20880,
+   26840,
+   22040
+  ]
+ },
+ "https://www.kent.ac.uk/courses/undergraduate": {
+  "icin": [
+   "university-of-kent"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 466998,
+  "var": [],
+  "yok": [
+   21950,
+   23950
+  ]
+ },
+ "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/fees-and-exemptions-amounts-deadlines": {
+  "icin": [
+   "university-of-bologna"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 482684,
+  "var": [
+   157.04,
+   27000
+  ],
+  "yok": [
+   2197.04
+  ]
+ },
+ "https://www.ucm.es/informacion/precios-de-grado": {
+  "icin": [
+   "universidad-complutense-de-madrid"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 7024,
+  "var": [
+   113.71,
+   136.44
+  ],
+  "yok": [
+   6822.6,
+   8186.4
+  ]
+ },
+ "https://www.upf.edu/web/graus/preus": {
+  "icin": [
+   "universitat-pompeu-fabra"
+  ],
+  "http": 403,
+  "tip": "text/html",
+  "uzun": 538,
+  "var": [],
+  "yok": [
+   6800.32,
+   7022.3
+  ]
+ },
+ "https://www.unipi.it/en/education/registration/fees/tuition-fees-for-degree-courses/": {
+  "icin": [
+   "university-of-pisa"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 72371,
+  "var": [
+   1160,
+   140
+  ],
+  "yok": []
+ },
+ "https://www.upc.edu/sga/ca/matricula/preus/PreusGrau": {
+  "icin": [
+   "universitat-politecnica-de-catalunya"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 20225,
+  "var": [
+   30
+  ],
+  "yok": [
+   1800
+  ]
+ },
+ "https://www.uam.es/uam/media/doc/1606965874673/precios-para-estudiantes-extranjeros---ea.pdf": {
+  "icin": [
+   "universidad-autonoma-de-madrid"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 4448,
+  "var": [
+   6822.6,
+   8186.4
+  ],
+  "yok": []
+ },
+ "https://cat.us.es/que-precios-debo-abonar-como-estudiante-internacional/que-precios-debo-abonar-como-estudiante": {
+  "icin": [
+   "universidad-de-sevilla"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 12066,
+  "var": [
+   12.62
+  ],
+  "yok": [
+   757.2
+  ]
+ },
+ "https://academico.unizar.es/sites/academico/files/archivos/gradoymaster/economica/precios_publicos_grado_2026-27_v.1.pdf": {
+  "icin": [
+   "universidad-de-zaragoza"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 3752,
+  "var": [
+   60.06
+  ],
+  "yok": [
+   2358,
+   3603.6
+  ]
+ },
+ "https://www.unibe.ch/unibe/portal/content/e1006/e7408/e20292/e175073/e1766093/Fees_fromfall2026_eng.pdf": {
+  "icin": [
+   "university-of-bern"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 3116,
+  "var": [
+   2609
+  ],
+  "yok": [
+   5218
+  ]
+ },
+ "https://www.unisg.ch/en/studying/studying-at-hsg/costs-of-an-hsg-degree/": {
+  "icin": [
+   "university-of-stgallen"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 10852,
+  "var": [
+   3343.5
+  ],
+  "yok": [
+   6687
+  ]
+ },
+ "https://assets-eu-01.kc-usercontent.com:443/ff31ad68-341e-015e-fb52-24df7a00ecea/65a2a571-e01b-4394-b07f-b5fb1b710bf0/2027_Instellingscollegegelden_Bachelor_EN.pdf": {
+  "icin": [
+   "vrije-universiteit-amsterdam"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 3535,
+  "var": [
+   14800,
+   23600,
+   20330
+  ],
+  "yok": []
+ },
+ "https://www.unsw.edu.au/content/dam/pdfs/future-students/2027-INT-Guide.pdf": {
+  "icin": [
+   "unsw-sydney"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 63116,
+  "var": [
+   47500,
+   63000
+  ],
+  "yok": []
+ },
+ "https://www.osaka-u.ac.jp/en/campus/tuition/tuition.html": {
+  "icin": [
+   "the-university-of-osaka"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 4042,
+  "var": [
+   535800,
+   282000
+  ],
+  "yok": []
+ },
+ "https://my.uq.edu.au/information-and-services/manage-my-program/fees-payments-and-refunds/fee-schedules": {
+  "icin": [
+   "the-university-of-queensland"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 15043,
+  "var": [],
+  "yok": [
+   48080,
+   60952,
+   3005,
+   3809.5,
+   99600
+  ]
+ },
+ "https://www.tohoku.ac.jp/en/admissions/tuition_fees.html": {
+  "icin": [
+   "tohoku-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 12557,
+  "var": [
+   535800,
+   282000
+  ],
+  "yok": []
+ },
+ "https://isc.kyushu-u.ac.jp/invitation/cost/": {
+  "icin": [
+   "kyushu-university"
+  ],
+  "http": 0,
+  "hata": "ECONNRESET"
+ },
+ "https://www.newcastle.edu.au/study/international/fees-and-scholarships": {
+  "icin": [
+   "university-of-newcastle-australia"
+  ],
+  "http": 403,
+  "tip": "text/html",
+  "uzun": 538,
+  "var": [],
+  "yok": [
+   36000,
+   53000
+  ]
+ },
+ "https://cms.qut.edu.au/__data/assets/pdf_file/0008/1566476/international-quick-gide-2027.pdf": {
+  "icin": [
+   "queensland-university-of-technology"
+  ],
+  "http": 403,
+  "tip": "text/html",
+  "uzun": 538,
+  "var": [],
+  "yok": [
+   32600,
+   59500,
+   41000,
+   50200
+  ]
+ },
+ "https://www.uts.edu.au/for-students/international/guides-for-international-students/contentassets/utsi-listing-grid-international-undergraduate-course-summary-table.pdf": {
+  "icin": [
+   "university-of-technology-sydney"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 14843,
+  "var": [
+   17628,
+   28620
+  ],
+  "yok": [
+   35256,
+   57240
+  ]
+ },
+ "https://www.swinburne.edu.au/courses/fees/fees-for-international-students/": {
+  "icin": [
+   "swinburne-university-of-technology"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 68479,
+  "var": [
+   34200,
+   47320
+  ],
+  "yok": []
+ },
+ "https://programsandcourses.anu.edu.au/2027/program/BSC": {
+  "icin": [
+   "australian-national-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 57013,
+  "var": [
+   57640
+  ],
+  "yok": [
+   51170
+  ]
+ },
+ "https://intl-student-handbook.oia.hokudai.ac.jp/en/campus_life-en/tuition": {
+  "icin": [
+   "hokkaido-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 85742,
+  "var": [
+   535800,
+   282000
+  ],
+  "yok": []
+ },
+ "https://futurestudents.yorku.ca/financing-your-degree/tuition-fees": {
+  "icin": [
+   "york-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 16902,
+  "var": [
+   38000,
+   47000,
+   40000
+  ],
+  "yok": []
+ },
+ "https://www.sfu.ca/students/admission/fees-scholarships.html": {
+  "icin": [
+   "simon-fraser-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 16004,
+  "var": [
+   38944
+  ],
+  "yok": []
+ },
+ "https://www.mun.ca/undergrad/money-matters/": {
+  "icin": [
+   "memorial-university-of-newfoundland"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 8569,
+  "var": [
+   22500
+  ],
+  "yok": []
+ },
+ "https://www.flinders.edu.au/content/dam/documents/study/international/2027-international-commencing-tuition-fee-schedule.pdf": {
+  "icin": [
+   "flinders-university"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 25391,
+  "var": [
+   37200,
+   49600
+  ],
+  "yok": []
+ },
+ "https://carleton.ca/studentaccounts/tuition-fees/fw-ug/f26w27-ug-international/": {
+  "icin": [
+   "carleton-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 19070,
+  "var": [
+   41383.68,
+   57505.68
+  ],
+  "yok": []
+ },
+ "https://www.concordia.ca/students/financial/tuition-fees/rates/undergrad.html": {
+  "icin": [
+   "concordia-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 53050,
+  "var": [
+   1010,
+   1400
+  ],
+  "yok": [
+   30300,
+   42000
+  ]
+ },
+ "https://en.nagoya-u.ac.jp/admissions/financial/tuition/": {
+  "icin": [
+   "nagoya-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 76769,
+  "var": [
+   267900
+  ],
+  "yok": [
+   535800
+  ]
+ },
+ "https://www.universityofgalway.ie/courses/fees-and-funding/fees.html": {
+  "icin": [
+   "ollscoil-na-gaillimhe-university-of-galway"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 89645,
+  "var": [
+   16150,
+   30250
+  ],
+  "yok": []
+ },
+ "https://www.murdoch.edu.au/study/fees/course-fees/2027-fees": {
+  "icin": [
+   "murdoch-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 79838,
+  "var": [
+   36720,
+   45000,
+   71880
+  ],
+  "yok": []
+ },
+ "https://www.dcu.ie/fees/undergraduate-fees-2027-2028": {
+  "icin": [
+   "dublin-city-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 100898,
+  "var": [
+   17750,
+   23850
+  ],
+  "yok": []
+ },
+ "https://admissions.usask.ca/money/tuition.php": {
+  "icin": [
+   "university-of-saskatchewan"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 57828,
+  "var": [
+   39007,
+   59383,
+   40894
+  ],
+  "yok": []
+ },
+ "https://www.otago.ac.nz/study/fees/international-tuition-fees/humanities": {
+  "icin": [
+   "university-of-otago"
+  ],
+  "http": 403,
+  "tip": "text/html",
+  "uzun": 538,
+  "var": [],
+  "yok": [
+   39690,
+   49350
+  ]
+ },
+ "https://www.queensu.ca/registrar/tuition-fees/undergraduate": {
+  "icin": [
+   "queens-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 105518,
+  "var": [
+   35767.5,
+   60839.46,
+   44809.8,
+   59283.74
+  ],
+  "yok": []
+ },
+ "https://www.rmit.edu.au/study-with-us/international-students/study/cost-of-studying-in-australia": {
+  "icin": [
+   "rmit-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 72924,
+  "var": [
+   36000,
+   50000,
+   47040
+  ],
+  "yok": []
+ },
+ "https://www.ulaval.ca/en/academics/tuition/international-students/undergraduate-programs/fall-2026-winter-2027": {
+  "icin": [
+   "universite-laval"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 7281,
+  "var": [],
+  "yok": [
+   27094.5,
+   903.15
+  ]
+ },
+ "https://www.rcsi.com/dublin/undergraduate/physiotherapy/fees-and-funding": {
+  "icin": [
+   "royal-college-of-surgeons-in-ireland"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 30903,
+  "var": [
+   25000,
+   7000,
+   18000
+  ],
+  "yok": []
+ },
+ "https://www.aut.ac.nz/__data/assets/pdf_file/0004/708925/International-Student-Fees-2027-Digital.pdf": {
+  "icin": [
+   "auckland-university-of-technology"
+  ],
+  "http": 403,
+  "tip": "text/html",
+  "uzun": 538,
+  "var": [],
+  "yok": [
+   37759.67,
+   51359.67
+  ]
+ },
+ "https://www.su.se/english/education/how-to-apply/costs-fees-and-scholarships": {
+  "icin": [
+   "stockholm-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 9039,
+  "var": [
+   90000,
+   140000
+  ],
+  "yok": []
+ },
+ "https://education.ki.se/bachelors-masters-studies/tuition-fees": {
+  "icin": [
+   "karolinska-institutet"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 30110,
+  "var": [
+   90000,
+   540000
+  ],
+  "yok": [
+   180000
+  ]
+ },
+ "https://www.umu.se/en/education/application-and-admission/tuition-fees/new-student/": {
+  "icin": [
+   "umea-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 39018,
+  "var": [
+   96600,
+   395700
+  ],
+  "yok": []
+ },
+ "https://www.uio.no/english/studies/admission/tuition/table-of-costs/": {
+  "icin": [
+   "university-of-oslo"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 10339,
+  "var": [
+   218000
+  ],
+  "yok": []
+ },
+ "https://mau.se/en/education/tuition-fees/": {
+  "icin": [
+   "malmo-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 95368,
+  "var": [
+   325000,
+   520000
+  ],
+  "yok": [
+   108333,
+   173333
+  ]
+ },
+ "https://www.uia.no/english/studies/how-to-apply/tuition-fees/current-rates.html": {
+  "icin": [
+   "university-of-agder"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 6810,
+  "var": [
+   49000,
+   139000,
+   57000
+  ],
+  "yok": []
+ },
+ "https://www.unifr.ch/studies/en/organisation/administrative-services-unifr-students/university-fees/": {
+  "icin": [
+   "university-of-fribourg"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 18315,
+  "var": [
+   985
+  ],
+  "yok": [
+   1970
+  ]
+ },
+ "https://www.massey.ac.nz/study/fees-and-funding/tuition-fees-for-international-students/": {
+  "icin": [
+   "massey-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 152877,
+  "var": [
+   35250,
+   47490,
+   86750,
+   117780
+  ],
+  "yok": []
+ },
+ "https://www.unil.ch/unil/en/home/menuinst/etudier/immatriculations-et-inscriptions/etudiants-unil/taxes.html": {
+  "icin": [
+   "university-of-lausanne"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 21507,
+  "var": [
+   580
+  ],
+  "yok": [
+   1160
+  ]
+ },
+ "https://www.titech.ac.jp/english/student-support/prospective-students/tutiton": {
+  "icin": [
+   "tokyo-institute-of-technology"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 7569,
+  "var": [
+   635400,
+   282000
+  ],
+  "yok": []
+ },
+ "https://www.monash.edu/__data/assets/pdf_file/0005/3941744/undergraduate-international-course-guide.pdf": {
+  "icin": [
+   "monash-university"
+  ],
+  "http": 403,
+  "tip": "text/html",
+  "uzun": 538,
+  "var": [],
+  "yok": [
+   39500,
+   64200,
+   59600
+  ]
+ },
+ "https://www.waseda.jp/inst/admission/assets/uploads/2025/07/Waseda_EDP_Tuition_AY2026.pdf": {
+  "icin": [
+   "waseda-university"
+  ],
+  "http": 403,
+  "tip": "text/html",
+  "uzun": 538,
+  "var": [],
+  "yok": [
+   1251000,
+   1784000,
+   200000
+  ]
+ },
+ "https://www.waikato.ac.nz/int/study/fees-costs/international-tuition-costs/": {
+  "icin": [
+   "university-of-waikato"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 96292,
+  "var": [
+   34020,
+   44343
+  ],
+  "yok": []
+ },
+ "https://www.chiba-u.ac.jp/international/isd/en/living/tution.html": {
+  "icin": [
+   "chiba-university"
+  ],
+  "http": 0,
+  "hata": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+ },
+ "https://rekrutacja.uw.edu.pl/files/pdf/tuition_fees_2026-2027_06.2026.pdf": {
+  "icin": [
+   "university-of-warsaw"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 5571,
+  "var": [
+   1500,
+   5500,
+   2200,
+   4000,
+   4300,
+   27600
+  ],
+  "yok": []
+ },
+ "https://join.hkust.edu.hk/admitted/non-local": {
+  "icin": [
+   "hong-kong-university-of-science-and-technology"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 51599,
+  "var": [
+   260000
+  ],
+  "yok": []
+ },
+ "https://www.students.pw.edu.pl/Studies-Offer/B.Sc.-offer": {
+  "icin": [
+   "warsaw-university-of-technology"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 10319,
+  "var": [
+   2340,
+   2490,
+   5520,
+   5700,
+   6830
+  ],
+  "yok": [
+   4680,
+   13660
+  ]
+ },
+ "https://www.international.agh.edu.pl/en/studies/fees": {
+  "icin": [
+   "agh-university-of-krakow"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 28095,
+  "var": [
+   2500,
+   1250,
+   3000
+  ],
+  "yok": [
+   6000
+  ]
+ },
+ "https://international.pte.hu/admission/fees": {
+  "icin": [
+   "university-of-pecs"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 156426,
+  "var": [
+   4000,
+   9000,
+   2000,
+   4500,
+   3400
+  ],
+  "yok": []
+ },
+ "https://www.eksoc.uni.lodz.pl/en/student-zone/regulations-and-payments/payments": {
+  "icin": [
+   "university-of-lodz"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 78827,
+  "var": [
+   2500
+  ],
+  "yok": []
+ },
+ "https://www.kanazawa-u.ac.jp/en/university/jyouhoukoukai/gyoumu/payment/": {
+  "icin": [
+   "kanazawa-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 32975,
+  "var": [
+   535800,
+   282000
+  ],
+  "yok": []
+ },
+ "https://www.vut.cz/en/study-options/join-but": {
+  "icin": [
+   "brno-university-of-technology"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 51354,
+  "var": [
+   3000,
+   5500,
+   4450,
+   4500,
+   5000
+  ],
+  "yok": []
+ },
+ "https://www.snu.ac.kr/webdata/uploads/kor/file/2026/02/2026_tuition.pdf": {
+  "icin": [
+   "seoul-national-university"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 4066,
+  "var": [
+   2442000,
+   2998000,
+   3653000,
+   4481000
+  ],
+  "yok": [
+   4884000,
+   8962000
+  ]
+ },
+ "https://www.inholland.nl/inhollandcom/admissions-and-aid/tuition-fee/": {
+  "icin": [
+   "inholland-university-of-applied-sciences"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 11229,
+  "var": [
+   10655
+  ],
+  "yok": []
+ },
+ "https://cdn.docs.univr.it/documenti/Documento/allegati/allegati762096.pdf": {
+  "icin": [
+   "university-of-verona"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 74910,
+  "var": [
+   1000
+  ],
+  "yok": []
+ },
+ "https://www.tees.ac.uk/sections/international/fees.cfm": {
+  "icin": [
+   "teesside-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 18843,
+  "var": [
+   17000
+  ],
+  "yok": []
+ },
+ "https://www.uoguelph.ca/registrar/finances-fees/tuition-fees/guelph-undergrad": {
+  "icin": [
+   "university-of-guelph"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 25132,
+  "var": [
+   22276.1,
+   31475.49
+  ],
+  "yok": [
+   44552.2,
+   62950.98
+  ]
+ },
+ "https://www.vamk.fi/en/applicant/apply/tuitionfees": {
+  "icin": [
+   "vaasa-university-of-applied-sciences"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 30409,
+  "var": [
+   10500
+  ],
+  "yok": []
+ },
+ "https://apply.stipendiumhungaricum.hu/news/new/142-application-deadline-extended-1-february-2027-important-updates-applicants": {
+  "icin": [
+   "burs macaristan"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 11727,
+  "var": [],
+  "yok": []
+ },
+ "https://www.deakin.edu.au/__data/assets/pdf_file/0034/274669/deakin-international-course-guide.pdf": {
+  "icin": [
+   "deakin-university"
+  ],
+  "http": 403,
+  "tip": "text/html",
+  "uzun": 538,
+  "var": [],
+  "yok": [
+   38200,
+   48800
+  ]
+ },
+ "https://www.studyinnl.org/finances/nl-scholarship": {
+  "icin": [
+   "burs hollanda"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 15432,
+  "var": [],
+  "yok": []
+ },
+ "https://www.edisu.piemonte.it/en/scholarships-and-grants/financial-benefits/scholarship-and-grants": {
+  "icin": [
+   "burs italya"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 31304,
+  "var": [],
+  "yok": []
+ },
+ "https://www.er-go.it/international-students/benefits/focus-on-scholarship": {
+  "icin": [
+   "burs italya"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 8589,
+  "var": [],
+  "yok": []
+ },
+ "https://www.tr.emb-japan.go.jp/itpr_tr/00_000087.html": {
+  "icin": [
+   "burs japonya"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 17056,
+  "var": [],
+  "yok": []
+ },
+ "https://www.tr.emb-japan.go.jp/itpr_tr/00_000075.html": {
+  "icin": [
+   "burs japonya"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 15077,
+  "var": [],
+  "yok": []
+ },
+ "https://notizie.regione.emilia-romagna.it/comunicati/2026/universita-diritto-allo-studio-pubblicato-il-bando-per-lassegnazione-di-borse-e-alloggi-per-lanno-accademico-2026-27-lassessore-paglia-ancora-incompiuta-la-revisione-della-normativa-a-livello-nazionale-e-sul-tema-risorse-anche-per-il-prossimo-anno-restano/il-bando-in-sintesi.pdf/@@download/file": {
+  "icin": [
+   "burs italya"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 2473,
+  "var": [],
+  "yok": []
+ },
+ "https://laziodisco.it/bandi/bando-diritto-allo-studio-2026-2027": {
+  "icin": [
+   "burs italya"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 92289,
+  "var": [],
+  "yok": []
+ },
+ "https://admission.kaist.ac.kr/intl-undergraduate/support/coa": {
+  "icin": [
+   "korea-advanced-institute-of-science-and-technology"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 20281,
+  "var": [
+   6866000,
+   3433000
+  ],
+  "yok": []
+ },
+ "https://www.assethub.uwa.edu.au/api/public/content/6c9d60476b3d4e75afe43f5efb9b9373?v=0781fb37": {
+  "icin": [
+   "the-university-of-western-australia"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 217173,
+  "var": [
+   38900,
+   55400,
+   42500
+  ],
+  "yok": []
+ },
+ "https://future.utoronto.ca/pearson-scholarships": {
+  "icin": [
+   "burs toronto"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 18710,
+  "var": [],
+  "yok": []
+ },
+ "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students": {
+  "icin": [
+   "destek harvard-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 50050,
+  "var": [],
+  "yok": []
+ },
+ "https://admissions.yale.edu/international": {
+  "icin": [
+   "destek yale-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 17527,
+  "var": [],
+  "yok": []
+ },
+ "https://mitadmissions.org/afford/cost-aid-basics/access-affordability/": {
+  "icin": [
+   "destek massachusetts-institute-of-technology"
+  ],
+  "http": 403,
+  "tip": "text/html",
+  "uzun": 538,
+  "var": [],
+  "yok": []
+ },
+ "https://www.studyinkorea.go.kr/en/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4522": {
+  "icin": [
+   "burs kore"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 13387,
+  "var": [],
+  "yok": []
+ },
+ "https://admissions.princeton.edu/how-apply/international-students": {
+  "icin": [
+   "destek princeton-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 48144,
+  "var": [],
+  "yok": []
+ },
+ "https://isa.ewha.ac.kr/sites/oisa/contents/images/2026/09/20260910_114730397_72854.pdf": {
+  "icin": [
+   "burs kore"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 98243,
+  "var": [],
+  "yok": []
+ },
+ "https://documents.uow.edu.au/content/groups/public/documents/doc/uow279851.pdf": {
+  "icin": [
+   "university-of-wollongong"
+  ],
+  "http": 0,
+  "hata": "The operation was aborted due to timeout"
+ },
+ "https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/viewbook-international.pdf": {
+  "icin": [
+   "university-of-calgary"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 47552,
+  "var": [
+   30782,
+   40283
+  ],
+  "yok": []
+ }
+}

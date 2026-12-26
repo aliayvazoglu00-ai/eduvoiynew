@@ -1,0 +1,2 @@
+// program alanları; sıra, public/prog dosyalarındaki numarayla aynı
+export const ALAN=[['bilg','Bilgisayar'],['muh','Mühendislik'],['isl','İşletme ve ekonomi'],['sag','Sağlık'],['fen','Fen bilimleri'],['sosyal','Psikoloji ve sosyal bilimler'],['huk','Hukuk'],['mimar','Mimarlık'],['sanat','Sanat ve tasarım'],['ilet','İletişim ve medya'],['dil','Dil, tarih, felsefe'],['egit','Eğitim'],['tarim','Tarım ve çevre'],['spor','Spor'],['diger','Diğer']];

@@ -1,0 +1,6 @@
+// Yerel sunucu: dist/_headers başlıklarını da uygular (CSP gerçek gibi denenir)
+import http from 'http';import fs from 'fs';import path from 'path';import zlib from 'zlib';
+const T={html:'text/html; charset=utf-8',js:'text/javascript',css:'text/css',json:'application/json',svg:'image/svg+xml',png:'image/png',webp:'image/webp',woff2:'font/woff2',webmanifest:'application/manifest+json',txt:'text/plain',xml:'application/xml'};
+let BAS='';http.createServer((q,s)=>{let u=decodeURIComponent(q.url.split('?')[0]);if(u.endsWith('/'))u+='index.html';let f=path.join('dist',path.normalize(u)),k=200;if(!f.startsWith('dist')||!fs.existsSync(f)||fs.statSync(f).isDirectory()){f='dist'+(/^\/(tr|de)\//.exec(u)?.[0]||'/')+'404.html';k=404}
+ const e=path.extname(f).slice(1),H={'Content-Type':T[e]||'application/octet-stream'};const g=(()=>{try{return BAS=fs.readFileSync('dist/_headers','utf8')}catch{return BAS}})().split(/\n(?=\S)/)[0];for(const l of g.split('\n').slice(1)){const i=l.indexOf(':');if(i>0&&!/Strict/.test(l))H[l.slice(0,i).trim()]=l.slice(i+1).trim()}
+ let b;try{b=fs.readFileSync(f)}catch{s.writeHead(503);return s.end('site yeniden kuruluyor')}if(/html|js|css|json|svg/.test(e)){b=zlib.gzipSync(b);H['Content-Encoding']='gzip'}s.writeHead(k,H);s.end(b)}).listen(+process.env.PORT||4391,'127.0.0.1',()=>console.log('http://127.0.0.1:'+(process.env.PORT||4391)));

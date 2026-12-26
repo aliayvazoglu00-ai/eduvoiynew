@@ -1,0 +1,5 @@
+// galeri aday tablosu: node gal.mjs SAYFA [6 okul]
+import fs from 'fs';import {createRequire} from 'module';import {fileURLToPath} from 'url';const R=fileURLToPath(new URL('../../',import.meta.url)),sharp=createRequire(R)('sharp'),J=f=>fs.existsSync(R+'veri/'+f)?JSON.parse(fs.readFileSync(R+'veri/'+f)):{};
+const A=J('ham-gal.json'),L=Object.keys(A).filter(i=>A[i].length),P=+process.argv[2]||0,l=L.slice(P*9,P*9+9),W=250,H=160,c=[];
+for(const [r,i] of l.entries()){const y=r*(H+20);c.push({input:Buffer.from(`<svg width="1200" height="20"><text x="2" y="15" font-size="14" font-family="Arial">${i}</text></svg>`),left:0,top:y});for(const n of A[i].keys()){const f=`${R}veri/ham-gal/${i}-${n}.jpg`;if(fs.existsSync(f))c.push({input:await sharp(f).resize(W-4,H,{fit:'cover'}).toBuffer(),left:n*W,top:y+20})}}
+await sharp({create:{width:W*6,height:Math.max(1,l.length)*(H+20),channels:3,background:'#fff'}}).composite(c).jpeg({quality:78}).toFile(`gal${P}.jpg`);for(const i of l)console.log(i,'|',A[i].map(t=>t.slice(0,45)).join(' | '));console.log('okul',L.length);

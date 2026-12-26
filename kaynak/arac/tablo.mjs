@@ -1,0 +1,3 @@
+import sharp from 'sharp';import fs from 'fs';const f=JSON.parse(fs.readFileSync('.playwright-mcp/kalan.json')),N=80,W=240,H=170;
+for(let p=0;p*N<f.length;p++){const s=f.slice(p*N,p*N+N),c=[];for(const [i,x] of s.entries()){const l=i%10*W,t=(i/10|0)*H;c.push({input:await sharp(x).resize(W-4,H-20).toBuffer(),left:l,top:t+16},{input:Buffer.from(`<svg width="${W}" height="16"><text x="2" y="12" font-size="11" fill="#fff">${x.split('/').pop().slice(0,-5).slice(-38).replace('&','')}</text></svg>`),left:l,top:t})}
+await sharp({create:{width:10*W,height:Math.ceil(s.length/10)*H,channels:3,background:'#222'}}).composite(c).jpeg({quality:75}).toFile(`.playwright-mcp/ks${p}.jpg`);console.log(p,s.length)}
