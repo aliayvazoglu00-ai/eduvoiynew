@@ -450,3 +450,24 @@ a[href*="creativecommons.org"]{white-space:nowrap}
 .dallar .dal:is(:hover,:focus-visible){border-color:var(--isaret)}
 @media(max-width:760px){.dallar{gap:.8rem}.dallar .dal{grid-template-rows:7rem auto 1fr}.dal small{font-size:.76rem;padding:.6rem .8rem}.dal b,.dal span{padding-left:.8rem}.dal>.ik{margin-right:.75rem}}
 @media(max-width:570px){.dallar{grid-template-columns:1fr}.dallar .dal{grid-template-rows:8.5rem auto 1fr}}
+
+/* Küre açılışı. Sabit fon ve sahne sayfanın ölçülerini değiştirmez. */
+.kure-sahne{position:absolute;inset:0}
+.kure-fon{display:none}
+@media screen and (prefers-reduced-motion:no-preference){
+ :is(.kure-bekle,.kure-oyna) .kure-fon{display:block;position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 46%,#103154 0%,#061628 44%,#020812 87%)}
+ :is(.kure-bekle,.kure-oyna) .ana :is(.ust,.sekme,.giris>.kap,.ray-b,.etiket-kat,.kure canvas+canvas),
+ :is(.kure-bekle,.kure-oyna) .giris::before,:is(.kure-bekle,.kure-oyna) .giris::after{opacity:0}
+ .kure-oyna .kure.hazir{transition:none}
+ .kure-oyna .kure-sahne{will-change:transform;animation:kure-belir .38s ease-out both}
+ .kure-oyna .kure-fon{animation:kure-belir 1.18s 1.32s ease-in-out reverse both}
+ .kure-oyna .ana :is(.ust,.sekme,.giris>.kap,.ray-b),
+ .kure-oyna .giris::before,.kure-oyna .giris::after{animation:kure-belir .86s 1.63s ease-in-out both}
+ .kure-oyna .ana :is(.etiket-kat,.kure canvas+canvas){animation:kure-belir .58s 1.94s ease-in-out both}
+ @media(min-width:761px){
+  .kure-oyna[data-tema=acik] .kure canvas{mask-size:100% 100%;mask-repeat:no-repeat;animation:kure-maske .95s 1.55s ease-in-out both}
+  .kure-oyna[data-tema=acik] .kure canvas+canvas{animation:kure-maske .95s 1.55s ease-in-out both,kure-belir .58s 1.94s ease-in-out both}
+ }
+}
+@keyframes kure-belir{from{opacity:0}to{opacity:1}}
+@keyframes kure-maske{from{mask-size:140% 100%;mask-position:100% 0}to{mask-size:100% 100%;mask-position:100% 0}}

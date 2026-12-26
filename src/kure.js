@@ -1,8 +1,15 @@
 // Gerçek zamanlı küre: WebGL2 ile gece görüntüsü ve atmosfer; üstünde İstanbul'dan çıkan yollar, üniversiteler ve ülke etiketleri.
 import {DIL,yol} from './dil.mjs';
 (async()=>{const kutu=document.querySelector('.kure'),not=document.querySelector('.kure-not');if(!kutu)return;
-const [gc,tv]=kutu.querySelectorAll('canvas'),ek=kutu.querySelector('.etiket-kat'),x=tv.getContext('2d'),az=matchMedia('(prefers-reduced-motion:reduce)').matches,R=Math.PI/180,YR=.86;
-let nok,ulke;try{[nok,ulke]=await Promise.all(['nokta','ulke-'+DIL].map(f=>fetch(`/varlik/${f}.json`).then(r=>r.json())))}catch{return}
+const kok=document.documentElement,hareket=matchMedia('(prefers-reduced-motion:reduce)');
+let acilis=null;
+const beklemeSonu=()=>kok.classList.remove('kure-bekle');
+const [gc,tv]=kutu.querySelectorAll('canvas'),ek=kutu.querySelector('.etiket-kat'),x=tv.getContext('2d'),R=Math.PI/180,YR=.86;
+for(const olay of ['pointerdown','keydown','wheel','scroll','focusin','pagehide']){
+ window.addEventListener(olay,girisBitir,{capture:true,passive:true,once:true});
+}
+let nok,ulke;try{[nok,ulke]=await Promise.all(['nokta','ulke-'+DIL].map(f=>fetch(`/varlik/${f}.json`).then(r=>r.json())))}catch{beklemeSonu();return}
+let az=hareket.matches;
 const IST=[29,41];let lo=az?14:7,la=az?38:36,TEL=innerWidth<760,W=0,r=0,o=1,sec=null;
 // ---- WebGL: renk, gece ışığı, kıyıya ve sınıra uzaklık katmanları (kaynak/doku.mjs)
 let gl=gc.getContext('webgl2',{alpha:true,antialias:false,premultipliedAlpha:true,powerPreference:'low-power'}),U={},hazir=0,olcek=1;const KAT=['kara','isik','kiyi','sinir'];
@@ -10,11 +17,12 @@ const gkur=()=>{const der=(t,s)=>{const g=gl.createShader(t);gl.shaderSource(g,s
  gl.attachShader(p,der(gl.VERTEX_SHADER,`#version 300 es
  out vec2 v;void main(){vec2 q=vec2(gl_VertexID==1?3.:-1.,gl_VertexID==2?3.:-1.);v=q;gl_Position=vec4(q,0,1);}`));
  gl.attachShader(p,der(gl.FRAGMENT_SHADER,`#version 300 es
- precision highp float;in vec2 v;out vec4 c;uniform sampler2D kara,isik,kiyi,sinir;uniform vec2 m;uniform float px,var;
+ precision highp float;in vec2 v;out vec4 c;uniform sampler2D kara,isik,kiyi,sinir;uniform vec2 m;uniform float px,var,safak;
  const float RP=6.2831853/8192.;
- void main(){vec2 p=v/${YR};float d=length(p);if(d>1.156){c=vec4(0);return;}vec3 L=normalize(vec3(.70,.60,.30)),H=vec3(.33,.62,1.);
+ void main(){vec2 p=v/${YR};float d=length(p);if(d>1.156){c=vec4(0);return;}vec3 L=normalize(vec3(.70-.94*safak,.60+.16*safak,.30-.77*safak)),H=vec3(.33,.62,1.);
  float yon=clamp(dot(normalize(vec3(p,.35)),L)*.5+.5,0.,1.),e=max(d-1.,0.);
  vec3 hale=H*(exp(-e*42.)*.70+exp(-e*11.)*.26)*(.10+yon*yon*1.2)*(1.-smoothstep(1.02,1.155,d));
+ hale*=1.+safak*(.55+yon*yon);
  float ic=1.-smoothstep(1.-px*1.5,1.,d);vec3 k=vec3(0.);
  if(d<1.){float z=sqrt(1.-d*d),s=sin(m.y),q=cos(m.y),la=asin(clamp(z*s+p.y*q,-1.,1.)),lo=atan(p.x,z*q-p.y*s)+m.x;
  vec2 uv=vec2(lo/6.2831853+.5,.5-la/3.14159265);float ay=px/max(z,.14),lod=clamp(log2(ay*float(textureSize(kara,0).x)/6.2831853),0.,6.);
@@ -29,17 +37,18 @@ const gkur=()=>{const der=(t,s)=>{const g=gl.createShader(t);gl.shaderSource(g,s
  y+=vec3(.60,.80,1.)*cz*ka*(.05+gun*.10);
  float is=textureLod(isik,uv,lod).r,ha=textureLod(isik,uv,lod+3.).r,gece=1.-smoothstep(-.05,.55,g);
  y+=(vec3(1.,.70,.34)*is*is*1.7+vec3(1.,.52,.18)*ha*.22)*(.06+gece*.94);
- float f=1.-z;y+=H*(pow(f,2.6)*.13+pow(f,7.)*.75)*(.05+smoothstep(-.35,.7,g)*1.05);
+ float f=1.-z;
+ y+=safak*pow(f,4.)*(.08+pow(yon,8.)*1.8)*vec3(.35,.74,1.);y+=H*(pow(f,2.6)*.13+pow(f,7.)*.75)*(.05+smoothstep(-.35,.7,g)*1.05);
  y=1.-exp(-y*1.55);y=pow(y,vec3(1./2.2));k=mix(vec3(.02,.06,.12),y,var);}
  vec3 r=mix(hale,k,ic);r+=(fract(52.9829189*fract(dot(gl_FragCoord.xy,vec2(.06711056,.00583715))))-.5)/255.;
  float al=max(ic,clamp(max(hale.b,hale.g),0.,1.));c=vec4(clamp(r,0.,1.)*step(.002,al),al);}`));
- gl.linkProgram(p);if(gl.getProgramParameter(p,gl.LINK_STATUS)){gl.useProgram(p);for(const k of ['m','px','var'])U[k]=gl.getUniformLocation(p,k);
+ gl.linkProgram(p);if(gl.getProgramParameter(p,gl.LINK_STATUS)){gl.useProgram(p);for(const k of ['m','px','var','safak'])U[k]=gl.getUniformLocation(p,k);
   // dokular ana iş parçacığı dışında çözülür, ekran kartına birer birer yüklenir (açılış takılmasın)
   const kk=TEL?'-k':'',iste=KAT.map(async a=>{const y=`/varlik/kure-${a}${kk}.webp`;try{return await createImageBitmap(await(await fetch(y)).blob(),{premultiplyAlpha:'none',colorSpaceConversion:'none'})}catch{const g=new Image;g.src=y;await g.decode();return g}});
   (async()=>{for(let i=0;i<KAT.length;i++){const g=await iste[i];if(gl.isContextLost())return;gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,gl.createTexture());i?gl.texImage2D(gl.TEXTURE_2D,0,gl.R8,gl.RED,gl.UNSIGNED_BYTE,g):gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB8,gl.RGB,gl.UNSIGNED_BYTE,g);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);const an=gl.getExtension('EXT_texture_filter_anisotropic');if(an)gl.texParameteri(gl.TEXTURE_2D,an.TEXTURE_MAX_ANISOTROPY_EXT,4);gl.uniform1i(gl.getUniformLocation(p,KAT[i]),i);g.close?.();await new Promise(r=>setTimeout(r,16))}
-   hazir=performance.now();kutu.classList.remove('duz');kutu.classList.add('hazir');ciz()})().catch(()=>kutu.classList.add('duz','hazir'))}else gl=null};if(gl)gkur();
-gc.addEventListener('webglcontextlost',e=>{e.preventDefault();hazir=0;kutu.classList.add('duz')});gc.addEventListener('webglcontextrestored',()=>gkur());
-if(!gl)kutu.classList.add('duz','hazir');
+   hazir=performance.now();kutu.classList.remove('duz');girisBaslat();kutu.classList.add('hazir');ciz()})().catch(()=>{beklemeSonu();kutu.classList.add('duz','hazir')})}else gl=null};if(gl)gkur();
+gc.addEventListener('webglcontextlost',e=>{e.preventDefault();hazir=0;girisBitir();kutu.classList.add('duz')});gc.addEventListener('webglcontextrestored',()=>gkur());
+if(!gl){beklemeSonu();kutu.classList.add('duz','hazir')}
 const SV={};let kd=null,rd=[];const kutuda=(e,p=0)=>{const k=kutu.getBoundingClientRect(),q=e.getBoundingClientRect();return[q.left-k.left-p,q.top-k.top-p,q.right-k.left+p,q.bottom-k.top+p]};let metin=[],mt=[],mb=[0,0,0,0];const boy=()=>{W=kutu.clientWidth;o=Math.min(devicePixelRatio||1,TEL?1.75:2);tv.width=tv.height=Math.round(W*o);gc.width=gc.height=Math.round(W*o*olcek);r=W/2*YR;const k=kutu.getBoundingClientRect();metin=[...document.querySelectorAll('.giris h1,.giris-yazi>p,.giris .ara-kutu')].map(e=>{const b=document.createRange();b.selectNodeContents(e);const q=(e.className?e:b).getBoundingClientRect();return[q.left-k.left-8,q.top-k.top-8,q.right-k.left+8,q.bottom-k.top+8]});const g=kutu.parentElement.getBoundingClientRect();mt=metin.slice(0,3);mb=mt.reduce((a,d)=>[Math.min(a[0],d[0]),Math.min(a[1],d[1]),Math.max(a[2],d[2]),Math.max(a[3],d[3])],[1e9,1e9,-1e9,-1e9]);metin.push([-9999,-9999,g.left-k.left+4,9999],[g.right-k.left-4,-9999,9999,9999]);
  // ülke şeridinin başlığı ve açık ülke kartı: küre etiketleri bunların altına girmez
  rd=[...document.querySelectorAll('.ray-ust h2,.ray-d')].map(e=>{const d=kutuda(e,8);d[1]-=14;return d});metin.push(...rd,[-9999,-9999,9999,g.top-k.top+80]);kd=sec?kutuda(not,6):null};
@@ -55,7 +64,9 @@ const YOL=['GB','DE','IT','NL','SE','ES','FR','FI','PL','US','CA','JP','KR','AU'
 // ---- etiketler
 const ETK=['DE','GB','IT','SE','ES','US','CA','JP','AU','PL'].filter(c=>M[c]).map(c=>{const u=ulke[c],a=document.createElement('button');a.type='button';a.tabIndex=-1;a.className='etiket';a.innerHTML=`<img src="/varlik/b/${c.toLowerCase()}.webp" width="20" height="15" alt="">${u.ad}`;a.onclick=()=>secim(c);ek.append(a);return{c,a,w:0,g:0,y:0}});
 const ciz=(z=performance.now())=>{s0=Math.sin(la*R);c0=Math.cos(la*R);sL=Math.sin(lo*R);cL=Math.cos(lo*R);
- if(gl&&hazir){gl.viewport(0,0,gc.width,gc.height);gl.uniform2f(U.m,lo*R,la*R);gl.uniform1f(U.px,1/(r*o*olcek));gl.uniform1f(U.var,1);gl.drawArrays(gl.TRIANGLES,0,3)}
+ if(gl&&hazir){gl.viewport(0,0,gc.width,gc.height);gl.uniform2f(U.m,lo*R,la*R);gl.uniform1f(U.px,1/(r*o*olcek));gl.uniform1f(U.var,1);gl.uniform1f(U.safak,acilis?1-acilis.oran:0);gl.drawArrays(gl.TRIANGLES,0,3)}
+ // Yol ve etiket katmanı görünür olana dek yalnız yerküreyi çiz.
+ if(acilis&&z-acilis.t<1800)return;
  x.setTransform(o,0,0,o,0,0);x.clearRect(0,0,W,W);
  const k=W>700?1.25:.95;
  if(sec&&SEK?.[sec]){x.beginPath();for(const h of SV[sec]??=SEK[sec].map(h=>{const V=[];for(let i=0;i<h.length;i+=2)V.push(vk(h[i],h[i+1]));return V})){let on=0;const P=[];for(const v of h){const p=pv(v);if(p[2]<0){const X=p[0]-W/2,Y=p[1]-W/2,b=r/(Math.hypot(X,Y)||1);P.push([W/2+X*b,W/2+Y*b])}else{on=1;P.push(p)}}if(!on)continue;P.forEach((p,i)=>i?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1]));x.closePath()}
@@ -72,15 +83,56 @@ let SEK=null,sekT=0;const sekil=()=>sekT||=fetch('/varlik/sekil.json').then(r=>r
 // ---- hareket
 const sin=(v,a,b)=>Math.max(a,Math.min(b,v)),LA=[-75,84];
 let an=null,bas=null,son=0,sonK=0,hiz=0,hizY=0,yavas=0,iyi=0,kurt=0,gorunur=1,s1=0;const git=(L,A,ms)=>{const d=((L-lo)%360+540)%360-180;hiz=hizY=0;if(az){lo+=d;la=A;return ciz()}an={l:lo,d,a:la,A,t:performance.now(),ms};basla()};
+// Yerleşimi ve hit-test alanını sabit tut. Sadece çizim katmanı merkezden doğal konumuna gelir.
+const yumusat=v=>v*v*v*(10+v*(-15+6*v));
+const sahne=kutu.querySelector('.kure-sahne'),sure=2550;
+function girisBitir(){
+ beklemeSonu();
+ if(!acilis)return;
+ acilis=null;
+ kok.classList.remove('kure-oyna');
+ sahne.style.removeProperty('transform');
+ lo=14;la=38;ciz();
+}
+function girisBaslat(){
+ if(!kok.classList.contains('kure-bekle')||az||scrollY>0||document.hidden||bas||sec||!W)return beklemeSonu();
+ an=null;
+ acilis={t:performance.now(),oran:0};
+ kok.classList.replace('kure-bekle','kure-oyna');
+ girisKaresi(acilis.t);
+ basla();
+}
+function girisKaresi(z){
+ const t=sin((z-acilis.t)/sure,0,1);
+ if(t===1)return girisBitir();
+ // Sıfır başlangıç ve bitiş hızı. Merkezden ayrılış büyümenin biraz gerisinden gelir.
+ const e=yumusat(t),k=kutu.getBoundingClientRect(),p=1-yumusat(Math.max(0,(t-.12)/.88));
+ const dx=innerWidth/2-k.left-k.width/2,dy=innerHeight/2-k.top-k.height/2;
+ const ilk=Math.min(.36,Math.min(innerWidth,innerHeight)*.28/(k.width*YR));
+ sahne.style.transform=`translate3d(${dx*p}px,${dy*p}px,0) scale(${ilk+(1-ilk)*e})`;
+ acilis.oran=e;
+ lo=14+20*(1-e);la=38-6*(1-e);
+}
+hareket.addEventListener('change',e=>{
+ az=e.matches;
+ if(!az)return basla();
+ girisBitir();an=null;hiz=hizY=0;cancelAnimationFrame(s1);s1=0;ciz();
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)girisBitir()});
 const otomatik=()=>!az&&!bas&&!sec;
-const dongu=z=>{if(!gorunur||document.hidden){s1=son=sonK=0;return}s1=requestAnimationFrame(dongu);const ham=z-sonK;sonK=z;
+const dongu=z=>{if((!gorunur&&!acilis)||document.hidden){s1=son=sonK=0;return}s1=requestAnimationFrame(dongu);const ham=z-sonK;sonK=z;
+ if(acilis){
+  girisKaresi(z);
+  if(acilis&&z-son>=10.5){son=z;ciz(z)}
+  return;
+ }
  // üst üste yavaş karede küre çözünürlüğü düşer, bilgisayar rahatlayınca geri çıkar. 100 ms üstü ölçüm sayılmaz: pencere arkadadır
  if(hazir&&z-hazir>1500&&ham<100){if(olcek>.5){yavas=ham>26?yavas+1:Math.max(0,yavas-.5);if(yavas>24){olcek*=.75;yavas=iyi=0;boy();son=z-40}}
   if(olcek<1&&kurt<3){iyi=ham<18?iyi+1:0;if(iyi>360){olcek=Math.min(1,olcek/.75);iyi=0;kurt++;boy();son=z-40}}}
  // boşta 60 kare (telefonda 30) yeter; oynarken daha sık
  if(z-son<(an||bas||Math.abs(hiz)+Math.abs(hizY)>.002||hazir&&z-hazir<900?10.5:TEL?42:32))return;const dt=Math.min(50,z-son);son=z;
  if(an){const k=Math.min(1,(z-an.t)/an.ms),e=1-Math.pow(1-Math.max(0,k),4);lo=an.l+an.d*e;la=an.a+(an.A-an.a)*e;if(k===1)an=null}else{if(!bas&&Math.abs(hiz)+Math.abs(hizY)>.002){lo+=hiz*dt;la=sin(la+hizY*dt,...LA);const f=Math.exp(-dt/320);hiz*=f;hizY*=f}else if(otomatik())lo-=.0018*dt;lo=((lo+180)%360+360)%360-180}ciz(z);if(!otomatik()&&!an&&(bas||Math.abs(hiz)+Math.abs(hizY)<=.002)){cancelAnimationFrame(s1);s1=0}};
-const basla=()=>{if(!az&&!s1&&gorunur&&!document.hidden)s1=requestAnimationFrame(dongu)};
+const basla=()=>{if(!az&&!s1&&(gorunur||acilis)&&!document.hidden)s1=requestAnimationFrame(dongu)};
 const secim=c=>{sec=c;sekil();const u=ulke[c],para=n=>window.eduvoiyPara?window.eduvoiyPara(n):'€'+Math.round(n);not.hidden=false;
  not.innerHTML=`<button class="kn-kapat" aria-label="Kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="kn-ad"><img src="/varlik/b/${c.toLowerCase()}.webp" width="32" height="24" alt=""><b>${u.ad}</b></div><dl><div><dt>Üniversite</dt><dd>${u.n}</dd></div>${u.u!=null?`<div><dt>Yıllık ücret</dt><dd>${u.u?para(u.u)+' ve üstü':'Ücretsiz seçenek var'}</dd></div>`:''}${u.y?`<div><dt>Yıllık toplam</dt><dd>${para(u.y)} ve üstü</dd></div>`:''}</dl><a class="dg isaret" href="${yol(`/ulke/${u.s}/`)}">${innerWidth<760?"Ülkeyi aç":`${u.de} okumak`}</a>`;
  not.querySelector('.kn-kapat').onclick=()=>{not.hidden=true;sec=null;ciz();basla()};kd=kutuda(not,6);
