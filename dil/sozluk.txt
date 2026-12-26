@@ -550,9 +550,9 @@ Welche Länder passen zu deinem Budget?
 Tuition plus the living costs official authorities ask for in a visa application, per year and before scholarships. Drag the line to your budget.
 Studiengebühren plus der Lebensunterhalt, den Behörden für das Visum verlangen, pro Jahr und vor Stipendien. Zieh die Linie auf dein Budget.
 
-= Japonya, Polonya, Çekya, Macaristan, Portekiz ve Güney Kore gibi ülkelerde vize için sabit bir tutar olmadığından yaşam gideri tahminidir. Ayrıntısı <1>ülke sayfalarında</a>. Kur: Avrupa Merkez Bankası, {1}.
-Countries such as Japan, Poland, Czechia, Hungary, Portugal and South Korea set no fixed amount for a visa, so living costs there are estimates. Details are on the <1>country pages</a>. Exchange rate: European Central Bank, {1}.
-Länder wie Japan, Polen, Tschechien, Ungarn, Portugal und Südkorea nennen keinen festen Betrag für das Visum, dort ist die Lebenshaltung geschätzt. Einzelheiten stehen auf den <1>Länderseiten</a>. Kurs: Europäische Zentralbank, {1}.
+= Çubuk, yıllık toplamı bilinen {1} ülkeyi gösterir. Japonya, Polonya, Çekya, Macaristan, Portekiz ve Güney Kore gibi ülkelerde vize için sabit bir tutar olmadığından yaşam gideri tahminidir. Ayrıntısı <1>ülke sayfalarında</a>. Kur: Avrupa Merkez Bankası, {2}.
+The chart shows the {1} countries whose yearly total is known. Countries such as Japan, Poland, Czechia, Hungary, Portugal and South Korea set no fixed amount for a visa, so living costs there are estimates. Details are on the <1>country pages</a>. Exchange rate: European Central Bank, {2}.
+Das Diagramm zeigt die {1} Länder, deren Jahressumme bekannt ist. Länder wie Japan, Polen, Tschechien, Ungarn, Portugal und Südkorea nennen keinen festen Betrag für das Visum, dort ist die Lebenshaltung geschätzt. Einzelheiten stehen auf den <1>Länderseiten</a>. Kurs: Europäische Zentralbank, {2}.
 
 = Tüm bölümler
 All subjects
@@ -682,9 +682,9 @@ Nach Name
 Filter universities abroad by country, yearly budget, field and acceptance rate.
 Filtere Universitäten im Ausland nach Land, Jahresbudget, Fachgebiet und Zulassungsquote.
 
-= {1} ülkeden {2} üniversite. {3} tanesinde doğrulanmış yıllık ücret var, kalanında tahmini ücret yazıyor.
-{2} universities in {1} countries. {3} have verified yearly tuition; the rest show an estimate.
-{2} Universitäten in {1} Ländern. Bei {3} ist die Jahresgebühr geprüft, bei den übrigen steht eine Schätzung.
+= {1} ülkeden {2} üniversite. {3} tanesinde doğrulanmış yıllık ücret var, {4} tanesinde tahmini ücret yazıyor, {5} tanesinin ücreti bilinmiyor.
+{2} universities in {1} countries. {3} have verified yearly tuition, {4} show an estimated tuition, and {5} have unknown tuition.
+{2} Universitäten in {1} Ländern. Bei {3} ist die Jahresgebühr geprüft, bei {4} steht eine Schätzung, bei {5} ist die Gebühr unbekannt.
 
 = Ad veya şehir
 Name or city
@@ -1254,13 +1254,13 @@ Gebühr pro Jahr
 University costs and applications by country | Eduvoiy
 Studienkosten und Bewerbung nach Land | Eduvoiy
 
-= 26 ülkede yabancı öğrenci ücreti, vize için gereken yaşam gideri ve başvuru koşulları.
-International tuition, living costs needed for a visa and application rules in 26 countries.
-Gebühren für internationale Studierende, Lebensunterhalt fürs Visum und Bewerbungsregeln in 26 Ländern.
+= {1} ülkede üniversite listesi, bilinen ücretler ve başvuru koşulları.
+University lists, known tuition and application rules in {1} countries.
+Universitätslisten, bekannte Gebühren und Bewerbungsregeln in {1} Ländern.
 
-= Ücret kuralı, vize için istenen para ve başvuru tarihleri ülkeden ülkeye çok değişir. Önce ülkeyi seç, sonra üniversiteyi.
-Tuition rules, the money you must show for a visa and application dates vary a lot from country to country. Pick the country first, then the university.
-Gebührenregeln, der Finanznachweis fürs Visum und Bewerbungsfristen unterscheiden sich stark. Wähle zuerst das Land, dann die Universität.
+= Ücret kuralı, vize için istenen para ve başvuru tarihleri ülkeden ülkeye çok değişir. Doğrulayamadığımız tutar Bilinmiyor kalır. Önce ülkeyi seç, sonra üniversiteyi.
+Tuition rules, the money required for a visa and application dates vary widely by country. An amount we could not verify stays Unknown. Choose a country first, then a university.
+Gebührenregeln, der für das Visum nötige Betrag und Bewerbungsfristen unterscheiden sich stark von Land zu Land. Ein Betrag, den wir nicht prüfen konnten, bleibt Unbekannt. Wähle zuerst das Land, dann die Universität.
 
 = {1} üniversite okumak: ücret, vize parası, başvuru | Eduvoiy
 Studying {1}: tuition, visa funds, applications | Eduvoiy
@@ -1301,6 +1301,18 @@ Diese Spanne stammt von {1} Universitäten mit geprüften Gebühren
 = Bu aralık tahmini
 This range is an estimate
 Diese Spanne ist geschätzt
+
+= Bu ülke için doğrulanmış bir öğrenim ücreti aralığı yok.
+There is no verified tuition range for this country.
+Für dieses Land gibt es keine geprüfte Gebührenspanne.
+
+= Bu ülke için doğrulanmış bir öğrenim ücreti aralığı yok.{1}
+There is no verified tuition range for this country.{1}
+Für dieses Land gibt es keine geprüfte Gebührenspanne.{1}
+
+= {1} üniversitenin sayfasında tahmini tutar var.
+{1} university pages show an estimated amount.
+Auf {1} Universitätsseiten steht ein geschätzter Betrag.
 
 = ; kalan {1} üniversitenin sayfasında tahmini tutar var
 ; the pages of the other {1} universities show an estimate

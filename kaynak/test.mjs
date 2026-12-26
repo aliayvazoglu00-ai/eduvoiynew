@@ -37,4 +37,15 @@ for(const d of DILLER){const on=d==='en'?'':'/'+d,Lf=[...dosya].find(f=>f.starts
 const boy=f=>fs.statSync(D+f).size;const ilk=['/index.html'].concat([...fs.readFileSync(D+'/index.html','utf8').matchAll(/(?:href|src)="(\/varlik\/[^"]+)"/g)].map(m=>m[1])).filter(x=>dosya.has(x));console.log('ana sayfa dosyaları KB',Math.round([...new Set(ilk)].reduce((a,x)=>a+boy(x),0)/1024));
 console.log(`${html.length} sayfa, ${bag} iç bağlantı, http dış ${dis}`);
 const dog=JSON.parse(fs.readFileSync('veri/dogrulama.json','utf8')),kul=new Set();for(const u of Object.values(U.ULKE||(await import('../veri/ulkeler.mjs')).default))for(const x of [u.ucret,u.gecim,u.diploma,...(u.tarih||[])])if(x?.k)kul.add(x.k);for(const r of Object.values(F.default))kul.add(r[5]);for(const k of kul)if(!dog[k])H('DOGRULANMAMIS',k);
+// ülke sayısı ve ücret cümlesi sayfadaki gerçek sayıyla uyuşmalı
+{const ULKE=(await import('../veri/ulkeler.mjs')).default,n=Object.keys(ULKE).length;
+ for(const [f,iyi,kotu] of [['/tr/ulkeler/index.html',`${n} ülkede`,/26 ülke/],['/countries/index.html',`${n} countries`,/26 countries/],['/de/laender/index.html',`${n} Ländern`,/26 Ländern/]]){const s=fs.readFileSync(D+f,'utf8'),d=s.match(/name="description" content="([^"]+)"/)?.[1]||'';if(!d.includes(iyi)||kotu.test(d))H('ULKE-SAYISI',f,d)}
+ const tr=fs.readFileSync(D+'/tr/universiteler/index.html','utf8'),en=fs.readFileSync(D+'/universities/index.html','utf8'),de=fs.readFileSync(D+'/de/universitaeten/index.html','utf8');
+ if(!tr.includes('ücreti bilinmiyor')||tr.includes('kalanında tahmini ücret yazıyor'))H('UCRET-CUMLESI','tr');
+ if(!en.includes('unknown tuition')||en.includes('the rest show an estimate'))H('UCRET-CUMLESI','en');
+ if(!de.includes('Gebühr unbekannt')||de.includes('bei den übrigen steht eine Schätzung'))H('UCRET-CUMLESI','de');
+ const site=new URL(process.env.SITE||'https://eduvoiynew.resityilmaz2011.workers.dev').origin,og=fs.readFileSync(D+'/tr/index.html','utf8').match(/property="og:image" content="([^"]+)"/)?.[1]||'';
+ if(!og.startsWith(site+'/'))H('SITE-ADRES',og,site);
+ const kw=fs.readFileSync(D+'/tr/ulke/kuveyt/index.html','utf8');
+ if(kw.includes('Bu aralık tahmini')||!kw.includes('doğrulanmış bir öğrenim ücreti aralığı yok'))H('ULKE-UCRET','kuveyt')}
 if(hata.length){const s={};for(const x of hata){const k=x.split(' ')[0];(s[k]||=[]).push(x)}for(const k in s)console.log(k,s[k].length,'\n  '+s[k].slice(0,5).join('\n  '));process.exit(1)}console.log('TAMAM');
