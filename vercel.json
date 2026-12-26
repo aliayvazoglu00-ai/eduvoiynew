@@ -10,6 +10,46 @@
       "statusCode": 301
     },
     {
+      "source": "/ulkeler/almanya-universiteleri/",
+      "destination": "/tr/ulke/almanya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ulkeler/ingiltere-universiteleri/",
+      "destination": "/tr/ulke/birlesik-krallik/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ulkeler/amerika-universiteleri/",
+      "destination": "/tr/ulke/abd/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ulkeler/italya-universiteleri/",
+      "destination": "/tr/ulke/italya/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ulkeler/hollanda-universiteleri/",
+      "destination": "/tr/ulke/hollanda/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ulkeler/kanada-universiteleri/",
+      "destination": "/tr/ulke/kanada/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hakkimizda/",
+      "destination": "/tr/veri/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sss/",
+      "destination": "/tr/veri/",
+      "statusCode": 301
+    },
+    {
       "source": "/universiteler/",
       "destination": "/tr/universiteler/",
       "statusCode": 301
