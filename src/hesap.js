@@ -30,10 +30,13 @@ function button(label,fn,primary=false){
  b.textContent=label
  b.onclick=()=>run(fn)
  area.append(b)
+ return b
 }
+let signedIn=false
 function guest(){
+ signedIn=false
  area.textContent=notice
- button(login+' / '+register,form,true)
+ button(login+' / '+register,()=>{form()},true)
 }
 async function form(){
  area.innerHTML=`<form class="form"><label class="alan">${t('E-posta','Email','E-Mail')}<input type="email" name="email" required autocomplete="email"></label><label class="alan">${t('Şifre','Password','Passwort')}<input type="password" name="password" required minlength="8" autocomplete="current-password"></label><div><button class="dg isaret">${login}</button> <button class="dg acik" value="signup">${register}</button></div></form>`
@@ -50,18 +53,33 @@ async function form(){
   })
  }
  button(t('Misafir olarak devam et','Continue as guest','Als Gast fortfahren'),guest)
- f.elements.email.focus()
- // Sadece projede etkin olan sağlayıcıları göster.
- const settings=await fetch(url+'/auth/v1/settings',{headers:{apikey:key}}).then(r=>r.json()).catch(()=>null)
- for(const provider of ['google','apple'])if(settings?.external?.[provider]){
-  const name=provider==='apple'?'Apple':'Google'
-  button(t(name+' ile devam et','Continue with '+name,'Weiter mit '+name),async()=>{
+ const row=document.createElement('div')
+ row.className='sosyal-giris'
+ f.before(row)
+ const logos=document.querySelector('#saglayici-logo').content.children
+ const options=['google','apple'].map((provider,i)=>{
+  const name=i?'Apple':'Google'
+  const b=button(t(name+' ile devam et','Continue with '+name,'Weiter mit '+name),async()=>{
    const {error}=await db.auth.signInWithOAuth({provider,options:{redirectTo}})
    if(error)throw error
   })
+  b.disabled=true
+  b.prepend(logos[i].cloneNode(true))
+  row.append(b)
+  return {provider,b}
+ })
+ const settings=await fetch(url+'/auth/v1/settings',{headers:{apikey:key},signal:AbortSignal.timeout(6000)}).then(r=>r.json()).catch(()=>null)
+ for(const {provider,b} of options){
+  if(settings?.external?.[provider])b.disabled=false
+  else{
+   const note=document.createElement('small')
+   note.textContent=settings?.external?t('Yakında','Coming soon','Demnächst'):t('Kullanılamıyor','Unavailable','Nicht verfügbar')
+   b.append(note)
+  }
  }
 }
 function account(user){
+ signedIn=true
  area.textContent=user.email||''
  const note=document.createElement('p')
  note.textContent=t('Yedek, liste, karşılaştırma, plan, profil ve para birimini içerir. Çıkışta cihazdaki kayıtlar kalır.','Backups include your list, comparison, plan, profile and currency. Local data stays after sign-out.','Die Sicherung enthält Liste, Vergleich, Plan, Profil und Währung. Lokale Daten bleiben nach der Abmeldung erhalten.')
@@ -93,7 +111,17 @@ function account(user){
  })
 }
 guest()
+function openAccount(){
+ if(!signedIn&&!area.querySelector('form'))form()
+ root.scrollIntoView({block:'start'})
+}
+document.querySelector('.hesap-ac').addEventListener('click',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return
+ e.preventDefault()
+ openAccount()
+})
 db.auth.onAuthStateChange((event,session)=>{
  if(session?.user)account(session.user)
  else if(event==='SIGNED_OUT')guest()
+ else if(event==='INITIAL_SESSION'&&location.hash==='#hesap')openAccount()
 })

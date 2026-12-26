@@ -472,3 +472,11 @@ a[href*="creativecommons.org"]{white-space:nowrap}
 @keyframes kure-belir{from{opacity:0}to{opacity:1}}
 @keyframes kure-maske{from{mask-size:140% 100%;mask-position:100% 0}to{mask-size:100% 100%;mask-position:100% 0}}
 #hesap{scroll-margin-top:100px;overflow-wrap:anywhere}#hesap>div{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}#hesap form{width:100%;display:grid;gap:1rem}#hesap [role=status]:not(:empty){margin-top:1rem}#hesap:empty{display:none}
+.hesap-ac{flex:none;color:inherit;text-decoration:none}.hesap-ac .ik{width:28px;height:28px}
+.sosyal-giris{display:grid;width:100%;gap:.65rem;padding-bottom:1rem;border-bottom:1px solid var(--cizgi)}
+.sosyal-giris .dg{justify-content:flex-start;gap:.65rem;text-align:left;white-space:normal}
+.sosyal-giris .dg:disabled{cursor:default;opacity:.85}
+.sosyal-giris .ik{width:23px;height:23px;flex:none}.sosyal-giris small{margin-left:auto;background:var(--su);color:var(--isaret);padding:.22rem .55rem;border-radius:1rem;font-size:.76rem}
+@media(max-width:460px){.ust .marka{font-size:0;gap:0}.ust .arac .simge{width:38px}.ust .arac{gap:0}}
+@media(max-width:520px){#hesap form>div{display:grid;gap:.6rem}.sosyal-giris .dg{flex-wrap:wrap;font-size:.9rem}}
+@media(max-width:420px){.sosyal-giris .dg{display:grid;grid-template-columns:auto 1fr;gap:.25rem .6rem;padding:.65rem .85rem}.sosyal-giris .ik{grid-row:1/3}.sosyal-giris small{grid-column:2;margin:0;justify-self:start;padding:0;background:none}}
