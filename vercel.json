@@ -1,0 +1,144 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/ulke/ingiltere/",
+      "destination": "/tr/ulke/birlesik-krallik/",
+      "statusCode": 301
+    },
+    {
+      "source": "/universiteler/:path*",
+      "destination": "/tr/universiteler/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/universite/:path*",
+      "destination": "/tr/universite/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/ulkeler/:path*",
+      "destination": "/tr/ulkeler/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/ulke/:path*",
+      "destination": "/tr/ulke/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/bolumler/:path*",
+      "destination": "/tr/bolumler/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/bolum/:path*",
+      "destination": "/tr/bolum/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/eslestir/:path*",
+      "destination": "/tr/eslestir/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/karsilastir/:path*",
+      "destination": "/tr/karsilastir/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/burslar/:path*",
+      "destination": "/tr/burslar/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/denklik/:path*",
+      "destination": "/tr/denklik/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/veri/:path*",
+      "destination": "/tr/veri/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/gizlilik/:path*",
+      "destination": "/tr/gizlilik/:path*",
+      "statusCode": 301
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; manifest-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=31536000"
+        }
+      ]
+    },
+    {
+      "source": "/varlik/(.*)\\.webp",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/varlik/(.*)\\.woff2",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/foto/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=2592000"
+        }
+      ]
+    },
+    {
+      "source": "/logo/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=2592000"
+        }
+      ]
+    }
+  ]
+}
