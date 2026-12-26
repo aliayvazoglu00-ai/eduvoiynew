@@ -86,7 +86,34 @@ let an=null,bas=null,son=0,sonK=0,hiz=0,hizY=0,yavas=0,iyi=0,kurt=0,gorunur=1,s1
 // Yerleşimi ve hit-test alanını sabit tut. Sadece çizim katmanı merkezden doğal konumuna gelir.
 const yumusat=v=>v*v*v*(10+v*(-15+6*v));
 const sahne=kutu.querySelector('.kure-sahne'),sure=2550;
+let logo;
+function logoKur(){
+ const hedef=document.querySelector('.ust .marka');
+ if(!hedef)return;
+ const k=hedef.getBoundingClientRect(),stil=getComputedStyle(hedef);
+ const simge=parseFloat(stil.fontSize)===0;
+ const el=document.createElement('span');
+ el.className='marka giris-logo';
+ el.setAttribute('aria-hidden','true');
+ el.append(hedef.querySelector('img').cloneNode(),Object.assign(document.createElement('span'),{textContent:hedef.textContent.trim()}));
+ if(!simge){el.style.fontSize=stil.fontSize;el.style.gap=stil.columnGap}
+ el.style.letterSpacing=stil.letterSpacing;
+ document.body.append(el);
+ const dik=innerWidth<=760&&innerHeight>=innerWidth;
+ const oran=Math.min(2.8,innerWidth*(dik?.52:.25)/el.offsetWidth);
+ logo={el,simge,k,oran,x:dik?(innerWidth-el.offsetWidth*oran)/2:innerWidth*.05,y:innerHeight*(dik?.13:.5)-16*oran};
+}
+function logoKaresi(t){
+ if(!logo)return;
+ const {el,simge,k,oran,x,y}=logo;
+ const a=yumusat(sin((t-.29)/.71,0,1));
+ el.style.transform='translate3d('+(x+(k.left-x)*a)+'px,'+(y+(k.top-y)*a)+'px,0) scale('+(oran+(1-oran)*a)+')';
+ el.style.opacity=yumusat(sin(t/.27,0,1));
+ el.style.setProperty('--isik',1-a);
+ if(simge)el.lastChild.style.opacity=1-yumusat(sin((t-.68)/.24,0,1));
+}
 function girisBitir(){
+ logo?.el.remove();logo=null;
  beklemeSonu();
  if(!acilis)return;
  acilis=null;
@@ -99,6 +126,7 @@ function girisBaslat(){
  an=null;
  acilis={t:performance.now(),oran:0};
  kok.classList.replace('kure-bekle','kure-oyna');
+ logoKur();
  girisKaresi(acilis.t);
  basla();
 }
@@ -110,6 +138,7 @@ function girisKaresi(z){
  const dx=innerWidth/2-k.left-k.width/2,dy=innerHeight/2-k.top-k.height/2;
  const ilk=Math.min(.36,Math.min(innerWidth,innerHeight)*.28/(k.width*YR));
  sahne.style.transform=`translate3d(${dx*p}px,${dy*p}px,0) scale(${ilk+(1-ilk)*e})`;
+ logoKaresi(t);
  acilis.oran=e;
  lo=14+20*(1-e);la=38-6*(1-e);
 }
