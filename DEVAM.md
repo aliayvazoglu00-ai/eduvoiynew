@@ -99,3 +99,12 @@ Yurt dışı üniversite rehberi: profesyonel, hızlı, telefonda da çalışan 
 - Küre kartı şerit başlığının üstünde durur; etiketler kartın, şerit başlığının ve üst çubuğun altına girmez (kure.js `kd`, `rd`). Çakışma denetimi: `npm run test:arayuz -- kart`.
 - Arayüz testi arada takılırsa önce bilgisayarda başka ağır iş var mı bak.
 - Dil bağlantısı adresinin başına `!` yazılır (`href="!/"`); yoksa üretici `/`, `/plan/` gibi iki dilde aynı olan adresleri bulunduğu dile çevirir ve düğme aynı sayfada kalır. test.mjs `DIL-BAGLANTISI` bunu denetler.
+
+## 27 Aralık: hata düzeltmeleri ve hesap
+- `eduvoiy-profil`: `d` bölüm (Eşleştir), `dz` düzey L/M (okul sayfası). Aynı alanı iki işe kullanma; okurken `profil()` kullan, eski kayıtları dönüştürür.
+- Yayın adı `wrangler.jsonc` içinde `eduvoiynew`; canlı adresle aynı kalmalı.
+- `npm run kur` günlük kuru yeniler, ardından yeniden derle.
+- Hesap isteğe bağlı: `src/hesap.js` (metinleri `t(tr,en,de)` ile kendi içinde), Supabase tablosu `eduvoiy_backups`. Yedeğin biçimi ve denetimi `src/yedek.js`; yedeğin tarihi `payload.tarih` içinde.
+- `supabase/migrations/` dosyaları kendiliğinden uygulanmaz. `…_eduvoiy_delete_account.sql` uygulanana kadar "Hesabı sil" düğmesi "şu an kullanılamıyor" der. Aynı Supabase projesini başka uygulama kullanıyorsa hesap orada da silinir.
+- Supabase'de yönlendirme adresleri: canlı site ve `/tr/plan/`, `/plan/`, `/de/plan/`. Listede yoksa doğrulama ve şifre bağlantıları siteye dönmez.
+- Hesap testi: `npm run serve` açıkken `node arayuz/hesap.mjs` (Supabase'e istek gitmez).

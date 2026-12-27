@@ -42,6 +42,7 @@ npm install
 npm run build          # dist/ klasörünü üretir, 1-2 dakika sürer
 npm run serve          # http://localhost:4391
 npm test               # bağlantı, veri, çeviri ve kaynak denetimi
+npm run kur            # günlük kuru yeniler; ardından yeniden derle
 npm run test:arayuz    # sunucu açıkken, Chrome ile arayüz testi (2 dakika)
 ```
 

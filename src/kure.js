@@ -2,7 +2,7 @@
 import {DIL,yol} from './dil.mjs';
 (async()=>{const kutu=document.querySelector('.kure'),not=document.querySelector('.kure-not');if(!kutu)return;
 const kok=document.documentElement,hareket=matchMedia('(prefers-reduced-motion:reduce)');
-let acilis=null;
+let acilis=null,logo=null; // girisBitir veri inmeden de çağrılabilir
 const beklemeSonu=()=>kok.classList.remove('kure-bekle');
 const [gc,tv]=kutu.querySelectorAll('canvas'),ek=kutu.querySelector('.etiket-kat'),x=tv.getContext('2d'),R=Math.PI/180,YR=.86;
 for(const olay of ['pointerdown','keydown','wheel','scroll','focusin','pagehide']){
@@ -86,7 +86,6 @@ let an=null,bas=null,son=0,sonK=0,hiz=0,hizY=0,yavas=0,iyi=0,kurt=0,gorunur=1,s1
 // Yerleşimi ve hit-test alanını sabit tut. Sadece çizim katmanı merkezden doğal konumuna gelir.
 const yumusat=v=>v*v*v*(10+v*(-15+6*v));
 const sahne=kutu.querySelector('.kure-sahne'),sure=2550;
-let logo;
 function logoKur(){
  const hedef=document.querySelector('.ust .marka');
  if(!hedef)return;
