@@ -1938,9 +1938,9 @@ Gastzugang und optionale Konten.
 You can use Eduvoiy without an account.
 Du kannst Eduvoiy ohne Konto nutzen.
 
-= Misafir verileri tarayıcıda kalır. Giriş ve kayıt için Supabase kullanılır. Oturum tarayıcıda saklanır. Hesaba yedekleme liste, karşılaştırma, plan, profil ve para birimini Frankfurt bölgesindeki Supabase veritabanına gönderir. Bulut yedeğini hesabından ayrıca silebilirsin.
-Guest data stays in your browser. Supabase handles sign-in and registration. Sessions are stored in your browser. Optional backups send your list, comparisons, plan, profile and currency to Supabase in Frankfurt. Delete cloud backups separately in your account.
-Gastdaten bleiben im Browser. Supabase verwaltet Anmeldung und Registrierung. Sitzungen bleiben im Browser. Optionale Sicherungen speichern Liste, Vergleich, Plan, Profil und Währung bei Supabase in Frankfurt. Cloud-Sicherungen kannst du im Konto separat löschen.
+= Misafir verileri tarayıcıda kalır. Giriş ve kayıt için Supabase kullanılır. Oturum tarayıcıda saklanır. Hesaba yedekleme liste, karşılaştırma, plan, profil ve para birimini Frankfurt bölgesindeki Supabase veritabanına gönderir. Bulut yedeğini veya hesabının tamamını Planım sayfasından silebilirsin.
+Guest data stays in your browser. Supabase handles sign-in and registration. Sessions are stored in your browser. Optional backups send your list, comparisons, plan, profile and currency to Supabase in Frankfurt. You can delete the cloud backup or your whole account on the My plan page.
+Gastdaten bleiben im Browser. Supabase verwaltet Anmeldung und Registrierung. Sitzungen bleiben im Browser. Optionale Sicherungen speichern Liste, Vergleich, Plan, Profil und Währung bei Supabase in Frankfurt. Die Cloud-Sicherung oder dein ganzes Konto kannst du auf der Seite Mein Plan löschen.
 
 = Planım sayfasındaki “Hepsini sil” düğmesi bu kayıtların tamamını siler. Tarayıcı verilerini temizlersen de silinir; saklamak istersen önce yedeğini indir.
 The “Delete everything” button on the My plan page removes all of this. Clearing your browser data removes it too, so download a backup first if you want to keep it.

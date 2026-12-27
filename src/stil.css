@@ -471,7 +471,7 @@ a[href*="creativecommons.org"]{white-space:nowrap}
 }
 @keyframes kure-belir{from{opacity:0}to{opacity:1}}
 @keyframes kure-maske{from{mask-size:140% 100%;mask-position:100% 0}to{mask-size:100% 100%;mask-position:100% 0}}
-#hesap{scroll-margin-top:100px;overflow-wrap:anywhere}#hesap>div{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}#hesap form{width:100%;display:grid;gap:1rem}#hesap [role=status]:not(:empty){margin-top:1rem}#hesap:empty{display:none}
+#hesap{scroll-margin-top:100px;overflow-wrap:anywhere}#hesap>div>p{flex-basis:100%}#hesap>div{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}#hesap form{width:100%;display:grid;gap:1rem}#hesap [role=status]:not(:empty){margin-top:1rem}#hesap:empty{display:none}
 .hesap-ac{flex:none;color:inherit;text-decoration:none}.hesap-ac .ik{width:28px;height:28px}
 .sifre-kutu{position:relative}.sifre-kutu input{width:100%;padding-right:3.3rem}.sifre-kutu button{position:absolute;right:4px;top:50%;transform:translateY(-50%);color:var(--ikinci)}
 .hesap-islem{display:flex;gap:.65rem;flex-wrap:wrap}.hesap-islem .dg{flex:1 1 auto}

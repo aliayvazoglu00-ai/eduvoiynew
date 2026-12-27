@@ -3,7 +3,7 @@
 // node kaynak/dil.mjs eksik  → çevrilmemiş parçaları listeler
 import fs from 'fs';import path from 'path';import {parse} from 'acorn';
 export const DILLER=['en','tr','de'];
-export const DOSYA=['uret.mjs','src/dil.mjs','src/bolum.mjs','src/cizim.mjs','src/dal.mjs','src/kart.mjs','src/prog-alan.mjs','src/app.js','src/kure.js','kaynak/ortak.mjs','veri/ulkeler.mjs','veri/sart.mjs','veri/burslar.mjs','veri/tahmin.mjs','veri/ucretler.mjs'];
+export const DOSYA=['uret.mjs','src/dil.mjs','src/bolum.mjs','src/cizim.mjs','src/dal.mjs','src/kart.mjs','src/prog-alan.mjs','src/yedek.js','src/app.js','src/kure.js','kaynak/ortak.mjs','veri/ulkeler.mjs','veri/sart.mjs','veri/burslar.mjs','veri/tahmin.mjs','veri/ucretler.mjs'];
 const ICI=new Set(['a','b','strong','em','i','br','span','small']),NIT=/(?:aria-label|alt|title|placeholder|content)="$/;
 const gez=(n,f,ust)=>{if(!n||typeof n.type!=='string')return;f(n,ust);for(const k in n){if(k==='type')continue;const v=n[k];if(Array.isArray(v))v.forEach(x=>x&&gez(x,f,n));else if(v&&typeof v==='object'&&v.type)gez(v,f,n)}};
 // kaynağı parçalara ayırır: [{a,b,jeton:[metin|{a,b,t:'i'|'e',on}]}]

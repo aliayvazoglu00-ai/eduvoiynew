@@ -1,4 +1,5 @@
 import {createClient} from '@supabase/supabase-js'
+import {ANAHTAR as keys,yedekUygun} from './yedek.js'
 
 const root=document.querySelector('#hesap')
 const url='https://birodugitevpuydcwszg.supabase.co'
@@ -9,9 +10,28 @@ const login=t('Giriş yap','Sign in','Anmelden'),register=t('Hesap oluştur','Cr
 const notice=t('Üyelik isteğe bağlı. Misafir olarak devam edebilirsin.','An account is optional. You can continue as a guest.','Ein Konto ist optional. Du kannst als Gast fortfahren.')
 const fail=t('İşlem tamamlanamadı. Bağlantını ve giriş bilgilerini kontrol et.','Could not complete the request. Check your connection and credentials.','Bitte prüfe deine Verbindung und Anmeldedaten.')
 const redirectTo=location.origin+location.pathname
+// e-postadaki bağlantıdan dönüş: createClient adresi temizlemeden önce okunur
+const donus=new URLSearchParams(location.search+'&'+location.hash.slice(1))
+const linkError=donus.get('error_code')||donus.get('error'),linkCode=donus.get('code')
+// nedeni bilinen hatalar; kalanlarda genel ileti
+function reason(e){
+ if(e?.name==='AuthRetryableFetchError'||/fetch|network/i.test(e?.message||''))return t('Sunucuya ulaşılamadı. Bağlantını kontrol edip yeniden dene.','Could not reach the server. Check your connection and try again.','Server nicht erreichbar. Prüfe deine Verbindung und versuche es erneut.')
+ return {
+  invalid_credentials:t('E-posta veya şifre yanlış.','Wrong email or password.','E-Mail oder Passwort ist falsch.'),
+  email_not_confirmed:t('Önce e-postandaki doğrulama bağlantısını aç.','Open the confirmation link in your email first.','Öffne zuerst den Bestätigungslink in deiner E-Mail.'),
+  user_already_exists:t('Bu e-posta zaten kayıtlı. Giriş yapmayı dene.','This email is already registered. Try signing in.','Diese E-Mail ist bereits registriert. Melde dich an.'),
+  weak_password:t('Şifre çok zayıf. Daha uzun bir şifre seç.','The password is too weak. Choose a longer one.','Das Passwort ist zu schwach. Wähle ein längeres.'),
+  same_password:t('Yeni şifre eskisinden farklı olmalı.','The new password must be different from the old one.','Das neue Passwort muss sich vom alten unterscheiden.'),
+  over_email_send_rate_limit:t('Çok sık denedin. Biraz bekleyip yeniden dene.','Too many attempts. Wait a little and try again.','Zu viele Versuche. Warte kurz und versuche es erneut.'),
+  over_request_rate_limit:t('Çok sık denedin. Biraz bekleyip yeniden dene.','Too many attempts. Wait a little and try again.','Zu viele Versuche. Warte kurz und versuche es erneut.'),
+  provider_disabled:t('Bu giriş yöntemi şu an kapalı.','This sign-in method is currently unavailable.','Diese Anmeldemethode ist derzeit nicht verfügbar.'),
+  // tablo ya da işlev veritabanında kurulu değil
+  PGRST205:t('Bu özellik şu an kullanılamıyor.','This feature is currently unavailable.','Diese Funktion ist derzeit nicht verfügbar.'),
+  PGRST202:t('Bu özellik şu an kullanılamıyor.','This feature is currently unavailable.','Diese Funktion ist derzeit nicht verfügbar.')
+ }[e?.code==='email_exists'?'user_already_exists':e?.code]||fail
+}
 const db=createClient(url,key,{auth:{flowType:'pkce'}})
 const backup=()=>db.from('eduvoiy_backups')
-const keys=['liste','kiyas','plan','profil','para']
 const status=document.createElement('p')
 status.setAttribute('role','status')
 const area=document.createElement('div')
@@ -21,7 +41,7 @@ async function run(fn){
  if(busy)return
  busy=true
  status.textContent='…'
- try{status.textContent=await fn()||''}catch{status.textContent=fail}finally{busy=false}
+ try{status.textContent=await fn()||''}catch(e){status.textContent=reason(e)}finally{busy=false}
 }
 function button(label,fn,primary=false){
  const b=document.createElement('button')
@@ -32,15 +52,9 @@ function button(label,fn,primary=false){
  area.append(b)
  return b
 }
-let signedIn=false
-function guest(){
- signedIn=false
- area.textContent=notice
- button(login+' / '+register,form,true)
-}
-function form(){
- area.innerHTML=`<form class="form"><label class="alan">${t('E-posta','Email','E-Mail')}<input type="email" name="email" required autocomplete="email"></label><div class="alan"><label for="hesap-sifre">${t('Şifre','Password','Passwort')}</label><div class="sifre-kutu"><input id="hesap-sifre" type="password" name="password" required minlength="8" autocomplete="current-password"><button class="simge" type="button"></button></div></div><div class="hesap-islem"><button class="dg isaret">${login}</button> <button class="dg acik" value="signup">${register}</button></div></form>`
- const f=area.firstElementChild
+let signedIn=false,recovery=false
+const passwordBox=(label,auto)=>`<div class="alan"><label for="hesap-sifre">${label}</label><div class="sifre-kutu"><input id="hesap-sifre" type="password" name="password" required minlength="8" autocomplete="${auto}"><button class="simge" type="button"></button></div></div>`
+function passwordToggle(f){
  const password=f.elements.password
  const toggle=f.querySelector('.sifre-kutu button')
  const icons=document.querySelector('#sifre-ikon').content.children
@@ -52,6 +66,26 @@ function form(){
  }
  reveal(false)
  toggle.onclick=()=>reveal(password.type==='password')
+ return reveal
+}
+function guest(){
+ signedIn=false
+ area.textContent=notice
+ button(login+' / '+register,form,true)
+}
+function form(){
+ area.innerHTML=`<form class="form"><label class="alan">${t('E-posta','Email','E-Mail')}<input type="email" name="email" required autocomplete="email"></label>${passwordBox(t('Şifre','Password','Passwort'),'current-password')}<div class="hesap-islem"><button class="dg isaret">${login}</button> <button class="dg acik" value="signup">${register}</button></div><button class="misafir-devam" type="button" data-unuttum>${t('Şifremi unuttum','Forgot password','Passwort vergessen')}</button></form>`
+ const f=area.firstElementChild
+ const reveal=passwordToggle(f)
+ f.querySelector('[data-unuttum]').onclick=()=>{
+  const email=f.elements.email
+  if(!email.reportValidity())return
+  run(async()=>{
+   const {error}=await db.auth.resetPasswordForEmail(email.value,{redirectTo})
+   if(error)throw error
+   return t('Bu adres kayıtlıysa şifre sıfırlama bağlantısı gönderildi. Bağlantıyı bu tarayıcıda aç.','If this address is registered, a password reset link is on its way. Open it in this browser.','Falls diese Adresse registriert ist, wurde ein Link zum Zurücksetzen gesendet. Öffne ihn in diesem Browser.')
+  })
+ }
  f.onsubmit=e=>{
   e.preventDefault()
   reveal(false)
@@ -84,22 +118,57 @@ function form(){
  area.append(row)
  button(t('Misafir olarak devam et','Continue as guest','Als Gast fortfahren'),guest).className='misafir-devam'
 }
+// e-postadaki sıfırlama bağlantısıyla gelince
+function newPassword(user){
+ recovery=true
+ status.textContent=''
+ area.innerHTML=`<form class="form">${passwordBox(t('Yeni şifre','New password','Neues Passwort'),'new-password')}<div class="hesap-islem"><button class="dg isaret">${t('Yeni şifreyi kaydet','Save new password','Neues Passwort speichern')}</button></div></form>`
+ const f=area.firstElementChild
+ passwordToggle(f)
+ f.onsubmit=e=>{
+  e.preventDefault()
+  run(async()=>{
+   const {error}=await db.auth.updateUser({password:f.elements.password.value})
+   if(error)throw error
+   recovery=false
+   account(user)
+   return t('Şifren değişti.','Your password has been changed.','Dein Passwort wurde geändert.')
+  })
+ }
+ root.scrollIntoView({block:'start'})
+}
+const when=p=>{const d=new Date(p?.tarih);return p?.tarih&&!isNaN(d)?d.toLocaleString(['tr-TR','en-GB','de-DE'][lang],{dateStyle:'long',timeStyle:'short'}):t('tarihi bilinmiyor','date unknown','Datum unbekannt')}
 function account(user){
- signedIn=true
+ signedIn=user.id
  area.textContent=user.email||''
  const note=document.createElement('p')
  note.textContent=t('Yedek, liste, karşılaştırma, plan, profil ve para birimini içerir. Çıkışta cihazdaki kayıtlar kalır.','Backups include your list, comparison, plan, profile and currency. Local data stays after sign-out.','Die Sicherung enthält Liste, Vergleich, Plan, Profil und Währung. Lokale Daten bleiben nach der Abmeldung erhalten.')
- area.append(note)
+ const last=document.createElement('p')
+ const none=t('Yedek yok.','No backup yet.','Keine Sicherung vorhanden.')
+ const showLast=p=>{last.textContent=p?t('Son yedek: ','Last backup: ','Letzte Sicherung: ')+when(p):none}
+ area.append(note,last)
  const own=()=>backup().select('payload').eq('user_id',user.id).maybeSingle().throwOnError()
+ // oturum olayının içinden sorgu yapılmaz (kilitlenebilir), bir sonraki tura bırakılır
+ setTimeout(()=>own().then(({data})=>showLast(data?.payload)).catch(()=>{}))
  button(t('Hesaba yedekle','Back up to account','Im Konto sichern'),async()=>{
   if(!confirm(t('Cihazdaki veriler hesaba gönderilecek ve önceki yedeğin yerini alacak. Devam edilsin mi?','Upload device data and replace the existing backup?','Gerätedaten hochladen und die bisherige Sicherung ersetzen?')))return
-  const payload={eduvoiy:1,...Object.fromEntries(keys.map(k=>[k,JSON.parse(localStorage.getItem('eduvoiy-'+k))]))}
+  const payload={eduvoiy:1,tarih:new Date().toISOString(),...Object.fromEntries(keys.map(k=>[k,JSON.parse(localStorage.getItem('eduvoiy-'+k))]))}
   await backup().upsert({user_id:user.id,payload}).throwOnError()
+  showLast(payload)
   return t('Yedeklendi.','Saved.','Gesichert.')
  },true)
+ button(t('Hesaptan geri yükle','Restore from account','Aus dem Konto wiederherstellen'),async()=>{
+  const {data}=await own()
+  if(!data)return none
+  const p=data.payload
+  if(!yedekUygun(p))return t('Hesaptaki yedek okunamadı.','The backup in your account could not be read.','Die Sicherung im Konto konnte nicht gelesen werden.')
+  if(!confirm(t('Bu cihazdaki kayıtların yerine şu yedek gelecek: ','The data on this device will be replaced by this backup: ','Die Daten auf diesem Gerät werden durch diese Sicherung ersetzt: ')+when(p)+t('. Devam edilsin mi?','. Continue?','. Fortfahren?')))return
+  for(const k of keys)p[k]==null?localStorage.removeItem('eduvoiy-'+k):localStorage.setItem('eduvoiy-'+k,JSON.stringify(p[k]))
+  location.reload()
+ })
  button(t('Yedeği indir','Download backup','Sicherung herunterladen'),async()=>{
   const {data}=await own()
-  if(!data)return t('Yedek yok.','No backup yet.','Keine Sicherung vorhanden.')
+  if(!data)return none
   const a=document.createElement('a')
   a.href=URL.createObjectURL(new Blob([JSON.stringify(data.payload)],{type:'application/json'}))
   a.download='eduvoiy.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
@@ -108,6 +177,7 @@ function account(user){
  button(t('Bulut yedeğini sil','Delete cloud backup','Cloud-Sicherung löschen'),async()=>{
   if(!confirm(t('Hesaptaki yedek silinsin mi?','Delete your cloud backup?','Cloud-Sicherung löschen?')))return
   await backup().delete().eq('user_id',user.id).throwOnError()
+  showLast()
   return t('Silindi.','Deleted.','Gelöscht.')
  })
  button(t('Çıkış yap','Sign out','Abmelden'),async()=>{
@@ -115,6 +185,13 @@ function account(user){
   if(error)throw error
   guest()
  })
+ button(t('Hesabı sil','Delete account','Konto löschen'),async()=>{
+  if(!confirm(t('Hesabın ve hesaptaki yedeğin kalıcı olarak silinecek. Bu cihazdaki kayıtlar kalır. Devam edilsin mi?','Your account and its backup will be permanently deleted. Data on this device stays. Continue?','Dein Konto und seine Sicherung werden endgültig gelöscht. Daten auf diesem Gerät bleiben. Fortfahren?')))return
+  await db.rpc('eduvoiy_delete_account').throwOnError()
+  await db.auth.signOut({scope:'local'})
+  guest()
+  return t('Hesabın silindi.','Your account has been deleted.','Dein Konto wurde gelöscht.')
+ }).classList.add('sil')
 }
 guest()
 function openAccount(){
@@ -127,7 +204,14 @@ document.querySelector('.hesap-ac').addEventListener('click',e=>{
  openAccount()
 })
 db.auth.onAuthStateChange((event,session)=>{
- if(session?.user)account(session.user)
- else if(event==='SIGNED_OUT')guest()
- else if(event==='INITIAL_SESSION'&&location.hash==='#hesap')openAccount()
+ if(event==='PASSWORD_RECOVERY'&&session?.user)return newPassword(session.user)
+ if(event==='SIGNED_OUT'){recovery=false;return guest()}
+ if(recovery)return
+ if(session?.user){if(signedIn!==session.user.id)account(session.user)}
+ else if(event==='INITIAL_SESSION'){
+  if(linkError||linkCode){
+   openAccount()
+   status.textContent=linkError?t('Bağlantı geçersiz ya da süresi dolmuş. Yenisini iste.','The link is invalid or has expired. Request a new one.','Der Link ist ungültig oder abgelaufen. Fordere einen neuen an.'):t('Bağlantı bu tarayıcıda tamamlanamadı. Giriş yapmayı dene ya da bağlantıyı istediğin tarayıcıda aç.','The link could not be completed in this browser. Try signing in, or open it in the browser where you requested it.','Der Link konnte in diesem Browser nicht abgeschlossen werden. Melde dich an oder öffne ihn in dem Browser, in dem du ihn angefordert hast.')
+  }else if(location.hash==='#hesap')openAccount()
+ }
 })

@@ -1,5 +1,6 @@
 import {DIL,YEREL,yz,ond,kck,sayiOku,alfabe,tarihY,yol} from './dil.mjs';import {DAL} from './dal.mjs';import {aralik,say,GRUP} from '../kaynak/ortak.mjs';
 import {ALAN} from './prog-alan.mjs';
+import {ANAHTAR as AN,yedekUygun} from './yedek.js';
 import {kart,kayD,logoK,gorsel,yerY} from './kart.mjs';
 const $=(s,k=document)=>k.querySelector(s),$$=(s,k=document)=>[...k.querySelectorAll(s)],B=document.body;
 const kur=JSON.parse(B.dataset.kur);kur.EUR=1;
@@ -229,8 +230,8 @@ const pf=$('#planform');if(pf){const el=n=>pf.elements[n],pl=$('#plan');let o=ne
  pf.oninput=()=>{o.c=el('c').value;o.y=el('y').value;yaz('plan',o);ciz()};
  const kayitlar=async()=>{const k=dizi('liste');let L=[];if(k.length)try{L=await veri()}catch{return hataK($('#kayitlar'),kayitlar)}const U=k.map(i=>L.find(u=>u.i===i)).filter(Boolean);$('#kayitlar').innerHTML=U.length?`<ul class="liste iki-s">${U.map(satir).join('')}</ul>${U.length>1?`<a class="dg acik" style="margin-top:1rem" href="${yol('/karsilastir/')}#${U.slice(0,4).map(u=>u.i).join(',')}">${U.length>4?'İlk dördünü karşılaştır':'Hepsini karşılaştır'}</a>`:''}`:`<div class="bos"><p>Henüz üniversite kaydetmedin. Listelerdeki ayraç simgesine dokununca burada toplanır.</p><a class="dg acik" href="${yol('/universiteler/')}">Üniversitelere bak</a></div>`;isle()};
  const indir=(ad,m,t)=>{const a=document.createElement('a'),u=URL.createObjectURL(new Blob([m],{type:t}));a.href=u;a.download=ad;a.click();setTimeout(()=>URL.revokeObjectURL(u),2000)};
- const AN=['liste','kiyas','plan','profil','para'];$('#yedek').onclick=()=>indir('eduvoiy-yedek.json',JSON.stringify({eduvoiy:1,...Object.fromEntries(AN.map(k=>[k,oku(k,null)]))},null,1),'application/json');
- $('#yukle').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const v=JSON.parse(await f.text());if(v.eduvoiy!==1&&v.meridyen!==1||['liste','kiyas'].some(k=>!Array.isArray(v[k]??[]))||['plan','profil'].some(k=>typeof(v[k]??{})!=='object'||Array.isArray(v[k]))||v.para!=null&&!(v.para in kur))throw 0;for(const k of AN)if(v[k]!=null)yaz(k,v[k]);location.reload()}catch{bildir('Bu dosya bir Eduvoiy yedeği değil')}};
+ $('#yedek').onclick=()=>indir('eduvoiy-yedek.json',JSON.stringify({eduvoiy:1,...Object.fromEntries(AN.map(k=>[k,oku(k,null)]))},null,1),'application/json');
+ $('#yukle').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const v=JSON.parse(await f.text());if(!yedekUygun(v))throw 0;for(const k of AN)if(v[k]!=null)yaz(k,v[k]);location.reload()}catch{bildir('Bu dosya bir Eduvoiy yedeği değil')}};
  let em=0;$('#sil').onclick=e=>{if(!em){em=1;e.target.textContent='Emin misin? Bir daha bas';setTimeout(()=>{em=0;e.target.textContent='Hepsini sil'},4000);return}try{for(const k of AN)localStorage.removeItem('eduvoiy-'+k)}catch{}location.href=yol('/plan/')};
  document.addEventListener('liste',kayitlar);ciz();kayitlar()}
 paraYaz();isle();
