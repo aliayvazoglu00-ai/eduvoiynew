@@ -5964,3 +5964,7 @@ An <b>{1} Hochschulen</b> beginnen die Studiengebühren bei null. Bei {2} davon 
 = Yeniden dene
 Try again
 Erneut versuchen
+
+= (tam zamanlıya çevrilmiş)
+(full-time equivalent)
+(Vollzeitäquivalent)
