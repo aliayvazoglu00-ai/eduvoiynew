@@ -7,6 +7,9 @@ const oku=(k,v)=>{try{return JSON.parse(localStorage.getItem('eduvoiy-'+k))??v}c
 const h=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 let zt;const bildir=m=>{const b=$('.bildirim');b.textContent=m;b.classList.add('ac');clearTimeout(zt);zt=setTimeout(()=>b.classList.remove('ac'),2600)};
 const dizi=k=>{const v=oku(k,[]);return Array.isArray(v)?v.filter(x=>typeof x==='string'):[]};
+const nesne=k=>{const v=oku(k,{});return v&&typeof v==='object'&&!Array.isArray(v)?v:{}};
+// d: bölüm (Eşleştir), dz: düzey L/M (okul sayfası). Eski kayıtlarda düzey de d alanındaydı.
+const profil=()=>{const o=nesne('profil');if(o.d==='L'||o.d==='M'){o.dz??=o.d;delete o.d}if(o.dz!=='L'&&o.dz!=='M')delete o.dz;if(!(o.b>0))delete o.b;return o};
 // ---- para birimi
 let P=oku('para','EUR');if(!kur[P])P='EUR';
 const fmt=(a,b=a)=>aralik(a*kur[P],b*kur[P],P);
@@ -134,11 +137,11 @@ $$('[data-son]').forEach(e=>{const f=new Date(e.dataset.son)-Date.now(),g=Math.f
 // ---- denklik
 $$('[data-denk]').forEach(f=>{const V={tip:['SAY','50.000'],dis:['SAY','80.000'],ecz:['SAY','100.000'],huk:['EA','100.000']};f.addEventListener('change',()=>{const b=V[f.elements.b.value];$('.sonuc',f).innerHTML=b?`<strong>Üniversite iki sıralamada ilk 1000’deyse YKS şartı yok.</strong><p>Değilse ve liseyi Türkiye’de bitirdiysen, okula başladığın yılın YKS’sinde ${b[0]} puan türünde ilk ${b[1]}’e girmiş olman gerekir.</p>`:'<strong>YKS başarı sırası şartı yok.</strong><p>Denklik yine de kendiliğinden verilmez: üniversitenin tanınması, programın içeriği ve eğitim biçimi mezuniyetten sonra incelenir.</p>'})});
 // ---- eşleştir
-const ef=$('#esform');if(ef){const el=n=>ef.elements[n],o=oku('profil',{})||{};const dp=new URLSearchParams(location.search).get('d');for(const k of ['c','d','l','s'])if(o[k])el(k).value=o[k];if(DAL.some(d=>d.s===dp))el('d').value=dp;try{const n=Number(sessionStorage.getItem('edu-butce'));sessionStorage.removeItem('edu-butce');if(n>0)o.b=n}catch{}
+const ef=$('#esform');if(ef){const el=n=>ef.elements[n],o=profil();const dp=new URLSearchParams(location.search).get('d');for(const k of ['c','d','l','s'])if(o[k])el(k).value=o[k];if(DAL.some(d=>d.s===dp))el('d').value=dp;try{const n=Number(sessionStorage.getItem('edu-butce'));sessionStorage.removeItem('edu-butce');if(n>0)o.b=n}catch{}
  if(o.b)el('b').value=Math.round(o.b*kur[P]);
  const DU=(t,s)=>`<span class="durum ${s}">${t}</span>`;
  const kos=async(kay=1)=>{const b=sayi(el('b').value)/kur[P],c=el('c').value,l=el('l').value,s=+el('s').value||0,d=el('d').value,dn=DAL.findIndex(x=>x.s===d),DB=DAL[dn],pah=['tip','dis-hekimligi','eczacilik'].includes(d);if(!b){el('b').focus();return bildir('Önce yıllık bütçeni yaz')}
-  if(kay)yaz('profil',{...oku('profil',{}),b,c,d,l,s:s||undefined});const sonuc=$('#essonuc');sonuc.textContent='Üniversiteler yükleniyor…';let L;try{L=await veri()}catch{sonuc.textContent='Veri yüklenemedi. Bağlantını kontrol edip yeniden dene.';return}const G={iyi:[],orta:[],eks:[]};let asan=0;
+  if(kay){const e=profil();yaz('profil',{...e,b,c,d,l,pa:l===(e.l||'')?e.pa:undefined,s:s||undefined})};const sonuc=$('#essonuc');sonuc.textContent='Üniversiteler yükleniyor…';let L;try{L=await veri()}catch{sonuc.textContent='Veri yüklenemedi. Bağlantını kontrol edip yeniden dene.';return}const G={iyi:[],orta:[],eks:[]};let asan=0;
   for(const u of L){if(c&&u.c!==c||l&&!u.l.includes(l)||DB&&!(u.d>>dn&1))continue;const D=[];let g;
    if(u.e&&u.g){const a=u.e[0]+u.g,z=u.e[1]+u.g;if(a>b*1.1){asan++;continue}g=z<=b&&!pah?'iyi':'orta';D.push(z<=b?pah?DU('Genel ücret bütçene giriyor','orta'):DU('Bütçene giriyor','iyi'):DU(a<=b?'Bölüme göre bütçeni aşabilir':'Bütçeni en çok %10 aşıyor','orta'));D.push(`<span>Yıllık toplam ${E(a,z)}${th(u)}</span>`)}
    else{if(u.e&&u.e[0]>b){asan++;continue}g='eks';D.push(DU(u.e?'Yaşam gideri bilinmiyor':'Ücreti bilinmiyor',''));if(u.e)D.push(`<span>Yalnız ücret ${ucret(u)}</span>`)}
@@ -193,10 +196,10 @@ if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion:reduce)
 // ---- sana uygun mu
 const uy=$('[data-uygun]');if(uy){const d=JSON.parse(uy.dataset.uygun),f=$('form',uy),el=n=>f.elements[n],so=$('.uygun-s',uy),GA={bil:0,muh:1,isl:2,tip:3,fiz:4,biy:4,mat:4,sos:5,psi:5,hkk:6,mim:7,san:8,cev:12},AG=['bil','muh','isl','tip','fiz','sos','hkk','mim','san','sos','san','sos','cev'];
  const IK={iyi:'<path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/>',kotu:'<path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/>',orta:'<path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128Z"/>'};IK.bil=IK.orta;
- const o=oku('profil',{})||{};let pbz=P;const doldur=()=>{const o=oku('profil',{})||{};$('[data-pb]',uy).textContent=P==='EUR'?'€':P==='TRY'?'₺':P==='USD'?'$':P==='GBP'?'£':P;if(o.b)el('b').value=say(Math.round(o.b*kur[P]/100)*100)};doldur();
- if(o.d){el('d').value=o.d;dzE(o.d)}el('a').value=o.pa??(GA[o.l]??'');if(el('i')&&o.i)el('i').value=ond(o.i);if(el('s')&&o.s)el('s').value=o.s;
+ const o=profil();let pbz=P;const doldur=()=>{const o=profil();$('[data-pb]',uy).textContent=P==='EUR'?'€':P==='TRY'?'₺':P==='USD'?'$':P==='GBP'?'£':P;if(o.b)el('b').value=say(Math.round(o.b*kur[P]/100)*100)};doldur();
+ if(o.dz){el('d').value=o.dz;dzE(o.dz)}el('a').value=o.pa??(GA[o.l]??'');if(el('i')&&o.i)el('i').value=ond(o.i);if(el('s')&&o.s)el('s').value=o.s;
  const bak=async kay=>{const b=sayi(el('b').value)/kur[P],dz=el('d').value,a=el('a').value,i=el('i')?sayiOku(el('i').value)||0:0,s=el('s')?sayi(el('s').value):0;
-  if(kay){const e=oku('profil',{})||{};yaz('profil',{...e,b:b||e.b,d:dz,i:i||undefined,pa:a===''?undefined:+a,l:a===''?e.l:AG[+a]||e.l,...(el('s')?{s:s||undefined}:{})})}
+  if(kay){const e=profil();yaz('profil',{...e,b:b||e.b,dz,i:i||undefined,pa:a===''?undefined:+a,l:a===''?'':GA[e.l]===+a?e.l:AG[+a]||'',...(el('s')?{s:s||undefined}:{})})}
   puanK({i,s});
   const R=[],ek=(k,t,n='')=>R.push([k,t,n]);
   if(b){if(dz==='M')ek('bil','Yüksek lisans ücretini okuldan öğren','Buradaki hesap lisans ücretine göre.');else if(d.e&&d.g){const x=d.e[0]+d.g,z=d.e[1]+d.g,y=`Yıllık toplam ${fmt(x,z)}${d.t?', tahmini':''}`;b>=z?ek('iyi','Bütçene giriyor',y):b>=x?ek('orta','Bütçen bölüme göre yetebilir',y):ek('kotu',`Bütçeni en az ${fmt(x-b)} aşıyor`,y+'. Burs ya da indirim gerekir.')}else ek('bil','Yıllık toplamı bilinmiyor','Ücreti ya da yaşam giderini okuldan öğren.')}
