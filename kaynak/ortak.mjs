@@ -7,3 +7,6 @@ export const SEM={EUR:'€',USD:'$',GBP:'£',TRY:'₺',CHF:'CHF',CAD:'CAD',AUD:'
 export const yuv=n=>{const a=Math.abs(n),k=a>=1e6?1e4:a>=1e5?1e3:a>=1e3?100:a>=100?10:1;return Math.round(n/k)*k};
 export const aralik=(a,b,p,y=1)=>{if(y){a=yuv(a);b=yuv(b)}const f=n=>say(n,Math.max(a,b)<1000&&!y?2:0);const s=SEM[p]||p;if(DIL==='en'){const g=n=>s.length>1?s+'\u00a0'+f(n):s+f(n);return a===b?g(a):g(a)+' – '+(s.length>1?f(b):g(b))}return (a===b?f(a):f(a)+' – '+f(b))+'\u00a0'+s};
 export const slug=s=>s.toLocaleLowerCase('tr').replace(/ı/g,'i').replace(/ş/g,'s').replace(/ç/g,'c').replace(/ğ/g,'g').replace(/ö/g,'o').replace(/ü/g,'u').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+// üniversite listesi sütun sütun saklanır ({alan:[değerler]}): alan adı her satırda yinelenmez, benzer değerler yan yana sıkışır. Boş değer 0 yazılır, sıfırın kendisi null
+export const sutun=L=>{const K=[...new Set(L.flatMap(Object.keys))].filter(k=>L.some(u=>u[k]!=null));return Object.fromEntries(K.map(k=>[k,L.map(u=>u[k]==null?0:u[k]===0?null:u[k])]))};
+export const satirlar=S=>{const K=Object.keys(S);return S.i.map((_,n)=>{const u={};for(const k of K){const v=S[k][n];if(v!==0)u[k]=v===null?0:v}return u})};
