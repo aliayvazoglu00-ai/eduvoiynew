@@ -5972,3 +5972,207 @@ Erneut versuchen
 = Hesabım
 My account
 Mein Konto
+
+= Çin’de devlet üniversitelerinde yabancı öğrenci için lisans aralığı; İngilizce programlar ve işletme daha pahalı olabilir.
+Undergraduate range for international students at public universities in China; English-taught programmes and business can cost more.
+Spanne für internationale Bachelorstudierende an staatlichen Universitäten in China; englischsprachige Programme und Wirtschaft können teurer sein.
+
+= Pekin ve Şanghay’da aylık 3.000–5.000, iç şehirlerde 2.000–3.500 yuanlık aralığa göre.
+Based on a monthly range of 3,000–5,000 yuan in Beijing and Shanghai and 2,000–3,500 in inland cities.
+Nach einer Monatsspanne von 3.000–5.000 Yuan in Peking und Shanghai und 2.000–3.500 in Städten im Landesinneren.
+
+= Hindistan’daki özel üniversitelerde yabancı öğrenci aralığı, bölüme göre.
+Range for international students at private universities in India, by subject.
+Spanne für internationale Studierende an privaten Universitäten in Indien, je nach Fach.
+
+= Hindistan’daki devlet üniversiteleri ve IIT’lerde yabancı öğrenci aralığı, bölüme göre.
+Range for international students at public universities and IITs in India, by subject.
+Spanne für internationale Studierende an staatlichen Universitäten und IITs in Indien, je nach Fach.
+
+= Hindistan’ın resmî öğrenci portalının verdiği aylık ortalama; öğrenim ücreti hariç.
+Monthly average given by India’s official student portal, excluding tuition.
+Monatlicher Durchschnitt laut dem offiziellen Studienportal Indiens, ohne Studiengebühren.
+
+= Malezya’daki özel üniversitelerde yabancı öğrenci aralığı.
+Range for international students at private universities in Malaysia.
+Spanne für internationale Studierende an privaten Universitäten in Malaysia.
+
+= Malezya’daki devlet üniversitelerinde yabancı öğrenci aralığı, bölüme göre.
+Range for international students at public universities in Malaysia, by subject.
+Spanne für internationale Studierende an staatlichen Universitäten in Malaysia, je nach Fach.
+
+= Aylık 1.500–2.500 ringgitlik aralığın ortası. Kuala Lumpur daha pahalıdır.
+Middle of the monthly range of 1,500–2,500 ringgit. Kuala Lumpur is more expensive.
+Mitte der Monatsspanne von 1.500–2.500 Ringgit. Kuala Lumpur ist teurer.
+
+= Rusya’daki devlet üniversitelerinin yıllık aralığı; Moskova’daki tanınmış okullar daha pahalı olabilir.
+Annual range at public universities in Russia; well-known schools in Moscow can cost more.
+Jahresspanne an staatlichen Universitäten in Russland; bekannte Hochschulen in Moskau können teurer sein.
+
+= Moskova’da aylık 25.000–40.000, küçük şehirlerde 12.000–20.000 rublelik aralığa göre.
+Based on a monthly range of 25,000–40,000 roubles in Moscow and 12,000–20,000 in smaller cities.
+Nach einer Monatsspanne von 25.000–40.000 Rubel in Moskau und 12.000–20.000 in kleineren Städten.
+
+= Suudi Arabistan’daki özel üniversitelerin aralığı, bölüme göre.
+Range at private universities in Saudi Arabia, by subject.
+Spanne an privaten Universitäten in Saudi-Arabien, je nach Fach.
+
+= Riyad’da kirasını kendi ödeyen öğrenci için aylık 1.800–3.500 riyallik aralığın ortası. Devlet bursu alanlarda yurt çoğu zaman karşılanır.
+Middle of the monthly range of 1,800–3,500 riyals for students paying their own rent in Riyadh. Government scholarships often cover housing.
+Mitte der Monatsspanne von 1.800–3.500 Riyal für Studierende mit eigener Miete in Riad. Staatliche Stipendien decken die Unterkunft oft ab.
+
+= National Taiwan University’nin yabancı öğrenci tarifesine göre. Her üniversite kendi tutarını belirler; özel tıp üniversiteleri daha pahalı olabilir.
+Based on National Taiwan University’s rates for international students. Each university sets its own fee; private medical universities can cost more.
+Nach den Sätzen der National Taiwan University für internationale Studierende. Jede Universität legt ihre Gebühr selbst fest; private medizinische Universitäten können teurer sein.
+
+= Taipei’de kampüs dışında kira ve yaşam için aylık 16.000–24.000 Tayvan dolarlık aralığın ortası.
+Middle of the monthly range of 16,000–24,000 Taiwan dollars for off-campus rent and living in Taipei.
+Mitte der Monatsspanne von 16.000–24.000 Taiwan-Dollar für Miete außerhalb des Campus und Lebenshaltung in Taipeh.
+
+= Üniversitenin 2026–2027 için derlenen yıllık tutarı.
+The university’s annual fee as compiled for 2026–2027.
+Jahresgebühr der Universität, zusammengestellt für 2026–2027.
+
+= Birleşik Arap Emirlikleri’ndeki üniversitelerin çoğunun yıllık aralığına göre.
+Based on the annual range at most universities in the United Arab Emirates.
+Nach der Jahresspanne der meisten Universitäten in den Vereinigten Arabischen Emiraten.
+
+= Dubai ve Abu Dabi’de aylık yaklaşık 6.500, Şarika ve El Ayn’da 2.000–6.000 dirhemlik düzeye göre.
+Based on about 6,500 dirhams a month in Dubai and Abu Dhabi and 2,000–6,000 in Sharjah and Al Ain.
+Nach etwa 6.500 Dirham im Monat in Dubai und Abu Dhabi und 2.000–6.000 in Schardscha und Al Ain.
+
+= Gadjah Mada Üniversitesi’nin yabancı öğrenci tarifesine göre. İlk yıl bir kerelik kayıt katkısı ayrıca ödenir.
+Based on Universitas Gadjah Mada’s rates for international students. A one-off development fee is also due in the first year.
+Nach den Sätzen der Universitas Gadjah Mada für internationale Studierende. Im ersten Jahr kommt ein einmaliger Beitrag hinzu.
+
+= Brezilya’daki özel üniversitelerin aralığı, bölüme göre.
+Range at private universities in Brazil, by subject.
+Spanne an privaten Universitäten in Brasilien, je nach Fach.
+
+= Brezilya’da federal ve eyalet üniversiteleri yabancı öğrenciden de öğrenim ücreti almıyor. Giriş sınavı Portekizcedir.
+Federal and state universities in Brazil charge no tuition, including for international students. The entrance exam is in Portuguese.
+Bundes- und Landesuniversitäten in Brasilien erheben keine Studiengebühren, auch nicht für internationale Studierende. Die Aufnahmeprüfung ist auf Portugiesisch.
+
+= Aylık 500–1.000 dolarlık aralığın ortası. São Paulo ve Rio daha pahalıdır.
+Middle of the monthly range of 500–1,000 dollars. São Paulo and Rio are more expensive.
+Mitte der Monatsspanne von 500–1.000 Dollar. São Paulo und Rio sind teurer.
+
+= Meksika’daki devlet üniversitelerinde yabancı öğrenci aralığı.
+Range for international students at public universities in Mexico.
+Spanne für internationale Studierende an staatlichen Universitäten in Mexiko.
+
+= Meksika’daki büyük özel üniversitelerin aralığı, bölüme göre.
+Range at large private universities in Mexico, by subject.
+Spanne an großen privaten Universitäten in Mexiko, je nach Fach.
+
+= Aylık 500–900 dolarlık aralığın ortası. Meksiko daha pahalıdır.
+Middle of the monthly range of 500–900 dollars. Mexico City is more expensive.
+Mitte der Monatsspanne von 500–900 Dollar. Mexiko-Stadt ist teurer.
+
+= Arjantin’deki özel üniversitelerin aralığı, bölüme göre.
+Range at private universities in Argentina, by subject.
+Spanne an privaten Universitäten in Argentinien, je nach Fach.
+
+= Buenos Aires’te aylık 500–900 dolarlık aralığın ortası. Enflasyon yüksek olduğundan tutar hızlı değişir.
+Middle of the monthly range of 500–900 dollars in Buenos Aires. High inflation means this changes quickly.
+Mitte der Monatsspanne von 500–900 Dollar in Buenos Aires. Wegen der hohen Inflation ändert sich der Betrag schnell.
+
+= Kahire Amerikan Üniversitesi için yayımlanan yıllık aralık.
+Annual range published for the American University in Cairo.
+Veröffentlichte Jahresspanne für die Amerikanische Universität in Kairo.
+
+= Kahire’de aylık 8.000–15.000 Mısır lirası aralığının ortası.
+Middle of the monthly range of 8,000–15,000 Egyptian pounds in Cairo.
+Mitte der Monatsspanne von 8.000–15.000 ägyptischen Pfund in Kairo.
+
+= Cape Town’da aylık 12.000–18.000, diğer öğrenci şehirlerinde 9.000–14.000 randlık aralığa göre.
+Based on a monthly range of 12,000–18,000 rand in Cape Town and 9,000–14,000 in other student cities.
+Nach einer Monatsspanne von 12.000–18.000 Rand in Kapstadt und 9.000–14.000 in anderen Studienstädten.
+
+= Azerbaycan’da yabancı öğrencilerin çoğunun ödediği yıllık aralık; özel okullarda İngilizce programlar 8.000 dolara çıkabilir.
+Annual range most international students pay in Azerbaijan; English-taught programmes at private institutions can reach 8,000 dollars.
+Jahresspanne, die die meisten internationalen Studierenden in Aserbaidschan zahlen; englischsprachige Programme an privaten Hochschulen können 8.000 Dollar erreichen.
+
+= Öğrenci vizesi için gösterilmesi istenen en az 5.000 doların aylık karşılığı.
+Monthly equivalent of the minimum 5,000 dollars required for the student visa.
+Monatlicher Gegenwert der mindestens 5.000 Dollar, die für das Studierendenvisum nachzuweisen sind.
+
+= Khon Kaen Üniversitesi’nin yayımladığı barınma ve yaşam giderlerinin ortası. Bangkok daha pahalıdır.
+Middle of the housing and living costs published by Khon Kaen University. Bangkok is more expensive.
+Mitte der von der Universität Khon Kaen veröffentlichten Wohn- und Lebenshaltungskosten. Bangkok ist teurer.
+
+= Avrupa Komisyonu’nun ülke profilinde yazan yıllık lisans aralığı.
+Annual bachelor’s range given in the European Commission’s country profile.
+Jährliche Bachelorspanne laut Länderprofil der Europäischen Kommission.
+
+= Avrupa Komisyonu’nun ülke profilindeki yabancı dilde programlar için aralık.
+Range for foreign-language programmes in the European Commission’s country profile.
+Spanne für fremdsprachige Programme laut Länderprofil der Europäischen Kommission.
+
+= Avrupa Komisyonu’nun ülke profilindeki işletme, mühendislik ve bilgisayar programlarına göre. Tıp 8.000–15.000 €.
+Based on business, engineering and computing programmes in the European Commission’s country profile. Medicine costs €8,000–15,000.
+Nach Wirtschafts-, Ingenieur- und Informatikprogrammen im Länderprofil der Europäischen Kommission. Medizin kostet 8.000–15.000 €.
+
+= İzlanda’da devlet üniversiteleri öğrenim ücreti almıyor; yıllık kayıt ücreti ödenir.
+Public universities in Iceland charge no tuition; an annual registration fee applies.
+Staatliche Universitäten in Island erheben keine Studiengebühren; es fällt eine jährliche Einschreibegebühr an.
+
+= Lüksemburg’da çoğu programda dönemlik yaklaşık 400 €.
+About €400 per semester for most programmes in Luxembourg.
+Etwa 400 € pro Semester für die meisten Programme in Luxemburg.
+
+= Avrupa Komisyonu’nun ülke profilindeki aylık aralığın ortası.
+Middle of the monthly range in the European Commission’s country profile.
+Mitte der Monatsspanne im Länderprofil der Europäischen Kommission.
+
+= Avrupa Komisyonu’nun ülke profilinde yazan en düşük aylık bütçe.
+Minimum monthly budget given in the European Commission’s country profile.
+Monatliches Mindestbudget laut Länderprofil der Europäischen Kommission.
+
+= Yabancı öğrenci için dönemlik 50.460–62.100 Tayvan doları, bölüme göre. Tıp ve diş hekimliği hariç.
+For international students, 50,460–62,100 Taiwan dollars per semester, by college. Excludes medicine and dentistry.
+Für internationale Studierende 50.460–62.100 Taiwan-Dollar pro Semester, je nach Fakultät. Ohne Medizin und Zahnmedizin.
+
+= Yabancı öğrenci için iki dönemin toplamı, bölüme göre; en yüksek tutar diş hekimliği. İlk yıl bir kerelik katkı ayrıca ödenir.
+Two semesters for international students, by programme; dentistry is the most expensive. A one-off contribution is also due in the first year.
+Zwei Semester für internationale Studierende, je nach Programm; Zahnmedizin ist am teuersten. Im ersten Jahr kommt ein einmaliger Beitrag hinzu.
+
+= Yabancı öğrenci için bütün lisans bölümlerinde tek ücret. İlk yıl 600 dolar kayıt ücreti ayrıca ödenir.
+Single fee for all undergraduate programmes for international students. A 600-dollar admission fee is also due in the first year.
+Einheitliche Gebühr für alle Bachelorprogramme für internationale Studierende. Im ersten Jahr kommen 600 Dollar Aufnahmegebühr hinzu.
+
+= Dönemlik 55.438 dirhem, 12–16 kredi için. KDV ve diğer ücretler ayrıca ödenebilir.
+55,438 dirhams per semester for 12–16 credits. VAT and other fees may be added.
+55.438 Dirham pro Semester für 12–16 Credits. Mehrwertsteuer und weitere Gebühren können hinzukommen.
+
+= Suudi Arabistan dışında yaşayan yabancı öğrenciden öğrenim ücreti alınmıyor; kabul edilenlere burs veriliyor.
+Tuition is waived for international students living outside Saudi Arabia; admitted students receive a scholarship.
+Internationale Studierende mit Wohnsitz außerhalb Saudi-Arabiens zahlen keine Studiengebühren; Zugelassene erhalten ein Stipendium.
+
+= 2025 tarihli rektörlük kararı
+2025 rector’s decree
+Rektoratsbeschluss von 2025
+
+= Güz 2027 için ilk başvuru turunun son günü (universityadmissions.se). Belgeler 1 Şubat’a kadar
+Last day of the first application round for autumn 2027 (universityadmissions.se). Documents are due by 1 February
+Letzter Tag der ersten Bewerbungsrunde für Herbst 2027 (universityadmissions.se). Unterlagen bis 1. Februar
+
+= İngilizce programlar için ortak başvurunun son günü (7–21 Ocak, Studyinfo.fi)
+Last day of the joint application for English-taught programmes (7–21 January, Studyinfo.fi)
+Letzter Tag der gemeinsamen Bewerbung für englischsprachige Programme (7.–21. Januar, Studyinfo.fi)
+
+= AB dışından lisans başvurusu, Danimarka saatiyle 12.00
+Bachelor’s applications from outside the EU, 12.00 Danish time
+Bachelorbewerbungen von außerhalb der EU, 12.00 Uhr dänischer Zeit
+
+= CAO üzerinden lisans başvurusu, İrlanda saatiyle 17.00. AB dışından gelenlerden bazı okullar doğrudan başvuru ister
+Undergraduate applications through the CAO, 17.00 Irish time. Some institutions ask non-EU applicants to apply directly
+Bachelorbewerbung über das CAO, 17.00 Uhr irischer Zeit. Einige Hochschulen verlangen von Bewerbern von außerhalb der EU eine direkte Bewerbung
+
+= Umeå Üniversitesi
+Umeå University
+Universität Umeå
+
+= Kopenhag Üniversitesi
+University of Copenhagen
+Universität Kopenhagen

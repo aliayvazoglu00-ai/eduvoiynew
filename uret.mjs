@@ -33,7 +33,7 @@ for(const u of uni)if(u.abd?.kabul!=null)u.abd.kabul=Math.round(u.abd.kabul*1000
 const ids=new Set(uni.map(u=>u.id));for(const i in UCRET)if(!ids.has(i))throw Error('ücret kaydı eşleşmedi: '+i);
 const BW=/Konstanz|Mannheim|Hohenheim|Heidelberg|Karlsruhe|Freiburg|Tübingen|Stuttgart|Ulm/;
 for(const u of uni){const U=ULKE[u.c],r=UCRET[u.id],Lon=/London/.test(u.sehir||'')&&u.c==='GB';if(!u.abd&&SEHIR[u.sehir])u.sehir=SEHIR[u.sehir];
- if(r)u.ucret={a:r[0],b:r[1],p:r[2],don:r[3],not:r[4],k:r[5],ka:r[6]?.ik||u.ad+', resmî sayfa',ik:r[6]?.ik,m:r[6]?.m};
+ if(r)u.ucret={a:r[0],b:r[1],p:r[2],don:r[3],not:r[4],k:r[5],kt:r[6]?.kt,ka:r[6]?.ik||u.ad+', resmî sayfa',ik:r[6]?.ik,m:r[6]?.m};
  else if(UCA[u.id])u.ucret={a:UCA[u.id][0],b:UCA[u.id][1],p:'CAD',don:'2026–2027',not:'Yabancı öğrenci için sanat ve beşerî bilimler lisans ücreti; mühendislik, işletme ve sağlık bölümleri daha yüksek olabilir.',k:'https://univcan.ca/universities/facts-and-stats/tuition-fees-by-university/',ka:'Universities Canada, Statistics Canada verisi'};
  else if(u.abd?.ucret!=null)u.ucret={a:u.abd.ucret,b:u.abd.ucret,p:'USD',don:'Son yayımlanan yıl',not:u.abd.tur===1?'Eyalet üniversitesi; eyalet dışından gelen öğrencinin liste ücreti. Yabancı öğrenciden ek ücret alınabilir.':'Liste ücreti; burslar düşülmemiştir.',k:`https://collegescorecard.ed.gov/school/?${u.abd.id}`,ka:'College Scorecard, ABD Eğitim Bakanlığı'};
  else if(u.c==='FR'&&/^(Universit|Sorbonne|Aix|Lyon 1|Nantes)/.test(u.ad)&&!/Sciences et Lettres|Cathol|catholique|Dauphine|Technologie/.test(u.ad)&&!u.oz)u.ucret={a:2902,b:2902,m:[3950,3950],p:'EUR',don:'2026–2027',not:'Devlet üniversiteleri için ulusal tarife. Üniversite muafiyet verebilir.',k:U.ucret.k,ka:U.ucret.ka,genel:1};
@@ -45,7 +45,7 @@ for(const u of uni){const U=ULKE[u.c],r=UCRET[u.id],Lon=/London/.test(u.sehir||'
  else if(u.c==='DE'){if(BW.test(u.ad))throw Error('BW ücreti eksik '+u.ad);u.ucret={a:0,b:0,m:[0,0],p:'EUR',not:(/rzburg|Regensburg/.test(u.ad)?'Bavyera’da kararı üniversite verir; bu üniversitenin genel öğrenim ücreti aldığına dair kayıt bulmadık. Dönem katkı payı ödenir.':'Bu eyalette genel öğrenim ücreti alınmıyor; dönem katkı payı ödenir.')+' Bazı özel programlar ücretli olabilir, üniversitenin sayfasından doğrula.',k:'https://www.gradgermany.com/blog/germany-tuition-fees-by-state-2026',ka:'GradGermany, eyalet tablosu',ik:1,genel:1}}
  const g=U.gecim;
  if(u.abd?.yurt){const t=u.abd.yurt+(u.abd.kitap||0);u.gecim={y:t,p:'USD',not:(u.abd.kitap?'Bir akademik yıl için kampüste yurt, yemek, kitap ve gereç gideri.':'Bir akademik yıl için kampüste yurt ve yemek gideri; kitap gideri yayımlanmamış.')+' Sigorta, ulaşım ve yaz ayları dahil değildir.',k:`https://collegescorecard.ed.gov/school/?${u.abd.id}`,ka:'College Scorecard, ABD Eğitim Bakanlığı'}}
- else if(g){const ay=g.ay2&&Lon?g.ay2:g.ay;u.gecim={y:ay*g.sure,ay,p:g.p||U.para,sure:g.sure,not:g.not,k:g.k,ka:g.ka,ik:g.ik,tahmini:g.t}}
+ else if(g){const ay=g.ay2&&Lon?g.ay2:g.ay;u.gecim={y:ay*g.sure,ay,p:g.p||U.para,sure:g.sure,not:g.not,k:g.k,ka:g.ka,ik:g.ik,kt:g.kt,tahmini:g.t}}
  if(u.ucret){u.ea=eur(u.ucret.a,u.ucret.p);u.eb=eur(u.ucret.b,u.ucret.p)}
  if(u.gecim)u.eg=eur(u.gecim.y,u.gecim.p);
  u.gr=[...new Set([...(u.oa?.a||[]).map(a=>OA[a]?.[1]),...(u.abd?.bol||[]).filter(b=>b[1]>=.05).map(b=>CIP[b[0]]?.[1])].filter(Boolean))];
@@ -58,11 +58,11 @@ const yuzde=(A,q)=>{A=[...A].sort((x,y)=>x-y);return A[Math.floor((A.length-1)*q
 for(const c in ULKE){const U=ULKE[c],L=uni.filter(u=>u.c===c);U.n=L.length;U.L=L;const F=L.filter(u=>u.ucret);U.nu=F.length;
  if(c==='US'){U.e=[yuzde(F.map(u=>u.ea),.25),yuzde(F.map(u=>u.ea),.75)];const G=L.filter(u=>u.eg).map(u=>u.eg);if(G.length)U.g=yuzde(G,.5);U.enot='Üniversitelerin orta yarısı'}
  else{const A={DE:[0,6000,'EUR'],CA:[38693,66110,'CAD'],AU:[20000,45000,'AUD'],NO:[140000,140000,'NOK'],NL:[9000,20000,'EUR'],BE:[5300,12000,'EUR']}[c]||(U.ucret?.a&&[...U.ucret.a,U.para]);
-  U.e=A?[eur(A[0],A[2]),eur(A[1],A[2])]:F.length?[Math.min(...F.map(u=>u.ea)),Math.max(...F.map(u=>u.eb))]:null;if(U.gecim)U.g=eur(U.gecim.ay*U.gecim.sure,U.gecim.p||U.para)}}
+  U.e=A?[eur(A[0],A[2]),eur(A[1],A[2])]:F.length>1?[Math.min(...F.map(u=>u.ea)),Math.max(...F.map(u=>u.eb))]:null;if(U.gecim)U.g=eur(U.gecim.ay*U.gecim.sure,U.gecim.p||U.para)}}
 // doğrulanmış ücreti olmayanlar: açıkça işaretlenen tahmin (ülke aralıkları yukarıda yalnız doğrulanmışlardan çıktı)
 if(process.env.SINA){const o=sina(uni);for(const c in o){const A=o[c].sort((a,b)=>a-b);console.log(c,A.length,'ortanca',A[A.length>>1],'uçlar',A[0],A.at(-1))}}
 for(const u of uni){if(u.ucret)continue;if(YL.has(u.id)){u.ucretNot={y:'Bu kurum yalnızca lisansüstü eğitim veriyor; lisans ücreti yok.'};u.yl=1;continue}
- const t=tahmin(u,uni);if(!t)continue;const [a,b,p,not,k]=t;u.ucret={a,b,p,not:u.ucretNot?.y&&BELIRSIZ[u.id]?u.ucretNot.y:not,k:k?.[0],ka:k?.[1],tahmini:1};u.ea=eur(a,p);u.eb=eur(b,p)}
+ const t=tahmin(u,uni);if(!t)continue;const [a,b,p,not,k]=t;u.ucret={a,b,p,not:u.ucretNot?.y&&BELIRSIZ[u.id]?u.ucretNot.y:not,k:k?.[0],ka:k?.[1],...k?.[2],tahmini:1};u.ea=eur(a,p);u.eb=eur(b,p)}
 if(process.env.SINA)console.log('tahminsiz',uni.filter(u=>!u.ucret&&!u.yl).map(u=>u.c+' '+u.id));
 // kartlar için küçük fotoğraflar (kaynak değişince yeniden üretilir)
 if(ORTAK)for(const [k,w,hh,q] of [['k',224,140,62],['m',640,400,60]]){fs.mkdirSync('public/foto/'+k,{recursive:true});const eski=u=>{const y=`public/foto/${k}/${u.id}.webp`;return !fs.existsSync(y)||fs.statSync(y).mtimeMs<fs.statSync(`public/foto/${u.id}.webp`).mtimeMs};
@@ -115,7 +115,7 @@ const FW={};await Promise.all(uni.filter(u=>u.f).map(async u=>{const m=await sha
 const tepe=(baslik,p,{iz:z='',ek='',foto,sinif='',sehir=''}={})=>`<section class="sayfa-ust${foto?' fotolu':''} ${sinif}">${sehir?`<span class="sehirden">${sehir}</span>`:''}${foto?`<img class="tepe-foto" ${(w=>`style="--fw:${w}px" src="/foto/${foto}.webp" srcset="/foto/m/${foto}.webp 640w, /foto/${foto}.webp ${w}w" sizes="(min-width:1000px) min(${w}px,68vw), 100vw" width="${w}" height="${Math.round(w*.625)}"`)(FW[foto]||1200)} alt="" fetchpriority="high">`:''}<div class="kap">${z}<h1>${baslik}</h1>${p?`<p>${p}</p>`:''}${ek}</div></section>`;
 const E=(a,b=a)=>`<span data-e="${Math.round(a)},${Math.round(b)}">${aralik(a,b,'EUR')}</span>`;
 
-const TH='<small class="tah">tahmini</small>',kaynak=(x,on=x.tahmini?'Dayanak':'Kaynak')=>!x.k?(x.tahmini?'<span class="kay-not">Dayanak: aynı ülkede doğruladığımız üniversite ücretleri. Kesin tutarı üniversiteden öğren.</span>':''):`<span class="kay-not">${on}: <a href="${h(x.k)}" rel="noopener" target="_blank">${h(x.ka)}</a>${x.k2?` ve <a href="${h(x.k2)}" rel="noopener" target="_blank">${h(x.ka2)}</a>`:''}. ${x.ik?'<span class="uyari">Resmî olmayan kaynak.</span> ':''}Kontrol: ${gun(TARIH)}</span>`;
+const TH='<small class="tah">tahmini</small>',kaynak=(x,on=x.tahmini?'Dayanak':'Kaynak')=>!x.k?(x.tahmini?'<span class="kay-not">Dayanak: aynı ülkede doğruladığımız üniversite ücretleri. Kesin tutarı üniversiteden öğren.</span>':''):`<span class="kay-not">${on}: <a href="${h(x.k)}" rel="noopener" target="_blank">${h(x.ka)}</a>${x.k2?` ve <a href="${h(x.k2)}" rel="noopener" target="_blank">${h(x.ka2)}</a>`:''}. ${x.ik?'<span class="uyari">Resmî olmayan kaynak.</span> ':''}Kontrol: ${gun(x.kt||TARIH)}</span>`;
 const ucretY=u=>!u.ucret?`<span class="kucuk">${u.yl?'Lisans yok':'Bilinmiyor'}</span>`:(u.eb===0?'Ücretsiz':E(u.ea,u.eb))+(u.ucret.tahmini?TH:'');
 const kU=u=>({i:u.id,a:u.ad,c:u.c,s:u.sehir,f:u.f?(u.f.sehir?2:1):0,lg:u.lg,rk:sirali(u),k:u.abd?.kabul!=null?+(u.abd.kabul*100).toFixed(1):undefined});
 const satir=u=>kartK(kU(u),u.U.ad,ucretY(u));
