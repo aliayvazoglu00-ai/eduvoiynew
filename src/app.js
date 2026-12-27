@@ -1,4 +1,4 @@
-import {DIL,YEREL,yz,ond,kck,sayiOku,alfabe,tarihY,yol} from './dil.mjs';import {DAL} from './dal.mjs';import {aralik,say,GRUP} from '../kaynak/ortak.mjs';
+import {DIL,YEREL,yz,ond,kck,sayiOku,alfabe,tarihY,yol} from './dil.mjs';import {DAL} from './dal.mjs';import {aralik,say,GRUP,satirlar} from '../kaynak/ortak.mjs';
 import {ALAN} from './prog-alan.mjs';
 import {ANAHTAR as AN,yedekUygun} from './yedek.js';
 import {kart,kayD,logoK,gorsel,yerY} from './kart.mjs';
@@ -35,7 +35,7 @@ $$('[data-tema-d]').forEach(d=>d.onclick=()=>{const t=document.documentElement.d
 const md=$('.menu-ac'),mn=$('#menu'),menu=a=>{mn.classList.toggle('ac',a);md.setAttribute('aria-expanded',a)};
 md.onclick=()=>menu(!mn.classList.contains('ac'));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mn.classList.contains('ac')){menu(false);md.focus()}});document.addEventListener('click',e=>{if(!e.target.closest('.ust'))menu(false)});
 // ---- veri
-let lp;const liste=()=>lp??=fetch(B.dataset.liste).then(r=>{if(!r.ok)throw 0;return r.json()}).then(L=>{for(const u of L)u.n=sade([u.a,u.t,u.s,ulke[u.c]?.ad,ulke[u.c]?.es].join(' '));return L});
+let lp;const liste=()=>lp??=fetch(B.dataset.liste).then(r=>{if(!r.ok)throw 0;return r.json()}).then(satirlar).then(L=>{for(const u of L)u.n=sade([u.a,u.t,u.s,ulke[u.c]?.ad,ulke[u.c]?.es].join(' '));return L});
 let ulke={},up;const ulkeler=()=>up??=fetch(`/varlik/ulke-${DIL}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).then(u=>ulke=u).catch(e=>{up=undefined;throw e});
 const veri=()=>ulkeler().then(liste).catch(e=>{lp=up=undefined;bildir('Veri yüklenemedi. Bağlantını kontrol edip yeniden dene.');throw e});
 // yüklenemeyen bölümün yerinde görünen uyarı ve yeniden deneme düğmesi

@@ -108,3 +108,11 @@ Yurt dışı üniversite rehberi: profesyonel, hızlı, telefonda da çalışan 
 - `supabase/migrations/` dosyaları kendiliğinden uygulanmaz. `…_eduvoiy_delete_account.sql` uygulanana kadar "Hesabı sil" düğmesi "şu an kullanılamıyor" der. Aynı Supabase projesini başka uygulama kullanıyorsa hesap orada da silinir.
 - Supabase'de yönlendirme adresleri: canlı site ve `/tr/plan/`, `/plan/`, `/de/plan/`. Listede yoksa doğrulama ve şifre bağlantıları siteye dönmez.
 - Hesap testi: `npm run serve` açıkken `node arayuz/hesap.mjs` (Supabase'e istek gitmez).
+
+## 27 Aralık: eksik ücret, gider, tarih ve hız
+- 27 ülke için yaşam gideri, çoğu için ücret aralığı `veri/tahmin.mjs`'e eklendi. Dayanağın üçüncü alanı `{kt,ik}`: `kt` kontrol tarihi (yoksa `TARIH`), `ik:1` resmî olmayan kaynak. Sayfada ikisi de yazar.
+- Bilerek boş bırakılanlar: Suudi Arabistan ve Arjantin devlet üniversiteleri (ücret duruma göre), Mısır devlet (kaynak kendi içinde çelişiyor), Güney Afrika (tek kaynak, gerçeğe göre düşük görünüyor), Türkiye (program maliyetine göre, tutar bulunamadı) ve kaynağı bulunamayan ülkeler.
+- Ülke aralığı tek okulun ücretinden çıkarılmaz; en az iki doğrulanmış okul gerekir.
+- `node kaynak/dogrula.mjs yeni`: yalnız `dogrulama.json`'da olmayan adresleri okur.
+- Liste sütun düzeninde yazılır (`sutun`), okurken `satirlar()` ile açılır; ikisi `kaynak/ortak.mjs` içinde.
+- Kapaklarda ara boy `public/foto/o` (1040 px, derlemede üretilir). Tam boyu yeniden sıkıştırmak kazandırmıyor, denendi. Yeni fotoğraf boyu ekleme: dosya sayısı 18.391, barındırma sınırı 20.000.

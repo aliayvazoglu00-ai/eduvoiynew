@@ -2949,5 +2949,111 @@
    40283
   ],
   "yok": []
+ },
+ "https://www.umu.se/en/education/application-and-admission/key-dates-and-deadlines/": {
+  "icin": [
+   "SE tarih 2027-01-15"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 25519,
+  "var": [],
+  "yok": []
+ },
+ "https://www.studyinfinland.fi/news-events/joint-application-autumn-2026": {
+  "icin": [
+   "FI tarih 2027-01-21"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 10891,
+  "var": [],
+  "yok": []
+ },
+ "https://www.ku.dk/studies/bachelor/admission-requirements/non-eu-eea-and-non-nordic-countries": {
+  "icin": [
+   "DK tarih 2027-03-15"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 18499,
+  "var": [],
+  "yok": []
+ },
+ "https://www.cao.ie/": {
+  "icin": [
+   "IE tarih 2027-02-01"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 4032,
+  "var": [],
+  "yok": []
+ },
+ "https://www.aus.edu/sites/default/files/fall-2026-payment-of-fees-guide-undergraduate-students.pdf": {
+  "icin": [
+   "american-university-of-sharjah"
+  ],
+  "http": 200,
+  "tip": "application/pdf",
+  "uzun": 10202,
+  "var": [
+   55438
+  ],
+  "yok": [
+   110876
+  ]
+ },
+ "https://nust.edu.pk/admissions/fee-structure/undergraduate-financial-matters/": {
+  "icin": [
+   "national-university-of-sciences-and-technology-nust-islamabad"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 32266,
+  "var": [
+   5400,
+   600
+  ],
+  "yok": []
+ },
+ "https://kfupm.edu.sa/study/international-students/fees-and-scholarships": {
+  "icin": [
+   "kfupm"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 12848,
+  "var": [],
+  "yok": []
+ },
+ "https://admissions.ntu.edu.tw/fees-scholarships/tuition/": {
+  "icin": [
+   "national-taiwan-university-ntu"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 54643,
+  "var": [
+   50460,
+   62100
+  ],
+  "yok": [
+   100920,
+   124200
+  ]
+ },
+ "https://admissions.ugm.ac.id/v26/?p=136": {
+  "icin": [
+   "gadjah-mada-university"
+  ],
+  "http": 200,
+  "tip": "text/html",
+  "uzun": 57912,
+  "var": [],
+  "yok": [
+   30200000,
+   134000000
+  ]
  }
 }
