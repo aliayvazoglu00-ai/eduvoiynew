@@ -110,7 +110,7 @@ Yurt dışı üniversite rehberi: profesyonel, hızlı, telefonda da çalışan 
 - Hesap testi: `npm run serve` açıkken `node arayuz/hesap.mjs` (Supabase'e istek gitmez).
 
 ## 27 Aralık: eksik ücret, gider, tarih ve hız
-- 28 ülke için yaşam gideri, çoğu için ücret aralığı `veri/tahmin.mjs`'e eklendi. Dayanağın üçüncü alanı `{kt,ik}`: `kt` kontrol tarihi (yoksa `TARIH`), `ik:1` resmî olmayan kaynak. Sayfada ikisi de yazar.
+- 27 ülke için yaşam gideri, çoğu için ücret aralığı `veri/tahmin.mjs`'e eklendi. Dayanağın üçüncü alanı `{kt,ik}`: `kt` kontrol tarihi (yoksa `TARIH`), `ik:1` resmî olmayan kaynak. Sayfada ikisi de yazar.
 - Bilerek boş bırakılanlar: Suudi Arabistan ve Arjantin devlet üniversiteleri (ücret duruma göre), Mısır devlet (kaynak kendi içinde çelişiyor), Güney Afrika (tek kaynak, gerçeğe göre düşük görünüyor), Türkiye (program maliyetine göre, tutar bulunamadı) ve kaynağı bulunamayan ülkeler.
 - Ülke aralığı tek okulun ücretinden çıkarılmaz; en az iki doğrulanmış okul gerekir.
 - `node kaynak/dogrula.mjs yeni`: yalnız `dogrulama.json`'da olmayan adresleri okur.
