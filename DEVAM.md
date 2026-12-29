@@ -116,3 +116,9 @@ Yurt dışı üniversite rehberi: profesyonel, hızlı, telefonda da çalışan 
 - `node kaynak/dogrula.mjs yeni`: yalnız `dogrulama.json`'da olmayan adresleri okur.
 - Liste sütun düzeninde yazılır (`sutun`), okurken `satirlar()` ile açılır; ikisi `kaynak/ortak.mjs` içinde.
 - Kapaklarda ara boy `public/foto/o` (1040 px, derlemede üretilir). Tam boyu yeniden sıkıştırmak kazandırmıyor, denendi. Yeni fotoğraf boyu ekleme: dosya sayısı 18.391, barındırma sınırı 20.000.
+
+## 28 Aralık: sonradan eklenen okulların sırası
+- `kaynak/sira.mjs` ülke listesinde sonradan eklenen 62 ülke yoktu; o ülkelerdeki 407 okulun hiçbirinde QS yok. Liste tamamlandı, eksik ülkede betik artık durur.
+- Yapılacak: `veri/ham-sr/` dosyalarını (qs.json, the2.html, arwu.json; depoda yok) indirip `node kaynak/sira.mjs` → `HAM= node kaynak/olgu.mjs`. Betik `sira.json`'u baştan yazar; önce/sonra karşılaştır, var olan THE/ARWU kayıtları azalmasın.
+- Üniversite listesinde THE ve ARWU sıralaması da seçilebilir.
+- Dal derlemesi Cloudflare'de `npx wrangler preview` çalıştırır; `wrangler.jsonc` içinde `"previews": {}` olmazsa kontrol kırmızı olur. Bloğu silme.

@@ -658,6 +658,14 @@ Forschungsstärke
 QS ranking
 QS-Ranking
 
+= THE sıralaması
+THE ranking
+THE-Ranking
+
+= ARWU sıralaması
+ARWU ranking
+ARWU-Ranking
+
 = Ücret, düşükten yükseğe
 Tuition, low to high
 Gebühren, aufsteigend

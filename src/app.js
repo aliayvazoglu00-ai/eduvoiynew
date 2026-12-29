@@ -130,7 +130,7 @@ const sf=$('#suz');if(sf){const el=n=>sf.elements[n],sira=$('#sira'),ul=$('#list
  const uyg=async()=>{let L;try{L=await veri()}catch{R=[];$('#adet').textContent='';$('.suz-uyg').textContent='Kapat';dh.hidden=true;suzN();return hataK(ul,uyg,'li')}const q=el('q').value.trim(),c=el('c').value,l=el('l').value,dn=DAL.findIndex(d=>d.s===el('d').value),u=el('u').value,r=+el('r').value,ie=+el('i').value;
   R=(q?bul(L,q):L.slice()).filter(x=>(!c||x.c===c)&&(dn<0||x.d>>dn&1)&&(!l||x.l.includes(l))&&(u===''||(x.e&&x.e[0]<=+u))&&(!r||(x.rk?.[0]&&parseInt(x.rk[0][0])<=r))&&(!ie||(x.ie&&x.ie[0]<=ie))&&(!el('s').checked||x.q&&!x.qn));
   const s=sira.value,en=(f,y=1)=>R.sort((a,b)=>{const p=f(a),r=f(b);return p==null?(r==null?0:1):r==null?-1:(p-r)*y});
-  if(s==='ucuz')en(x=>x.e?.[0]);if(s==='pahali')en(x=>x.e?.[1],-1);if(s==='qs')en(x=>x.rk?.[0]?parseInt(x.rk[0][0]):null);if(s==='kabul')en(x=>x.k,-1);if(s==='ad')R.sort((a,b)=>alfabe(a.a,b.a));
+  if(s==='ucuz')en(x=>x.e?.[0]);if(s==='pahali')en(x=>x.e?.[1],-1);const sr=['qs','the','arwu'].indexOf(s);if(sr>=0)en(x=>x.rk?.[sr]?parseInt(x.rk[sr][0]):null);if(s==='kabul')en(x=>x.k,-1);if(s==='ad')R.sort((a,b)=>alfabe(a.a,b.a));
   n=30;$('#adet').innerHTML=`<b>${say(R.length)}</b> üniversite`;$('.suz-uyg').textContent=R.length?`${say(R.length)} üniversiteyi göster`:'Sonuç yok, kapat';suzN();goster()};
  let t;sf.addEventListener('input',()=>{clearTimeout(t);t=setTimeout(()=>{adr();uyg()},90)});sf.addEventListener('submit',e=>e.preventDefault());sf.addEventListener('reset',()=>setTimeout(()=>{adr();uyg()}));sira.onchange=()=>{adr();uyg()};
  dh.onclick=async()=>{if(!R.length)await uyg();const e=n;n+=30;goster();$$('h3 a',ul)[e]?.focus({preventScroll:true})};
