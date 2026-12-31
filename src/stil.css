@@ -421,6 +421,13 @@ a[href*="creativecommons.org"]{white-space:nowrap}
 [data-tema=acik] .giris::before{display:none}
 [data-tema=acik] .giris h1{text-shadow:none}
 [data-tema=acik] .giris-yazi>p{color:#263e5c}
+[data-tema=acik] .sayfa-ust:not(.fotolu){background:linear-gradient(168deg,#f8fbff 0%,#e5f0ff 65%,#d6e6fb 100%);color:#0c2240;border-bottom:1px solid var(--cizgi)}
+[data-tema=acik] .sayfa-ust:not(.fotolu)::before{background:radial-gradient(circle at 34% 6%,#cfe2fb,#e5f0ff 42%,transparent 68%);box-shadow:0 0 70px 4px rgb(47 87 230/.1),inset 0 12px 36px -8px rgb(255 255 255/.9)}
+[data-tema=acik] .sayfa-ust:not(.fotolu) :is(p,.tr-ad){color:#35506e}
+[data-tema=acik] .sayfa-ust:not(.fotolu) .iz{color:#466280}
+[data-tema=acik] .sayfa-ust:not(.fotolu) .dg.acik{background:#fff;color:#0c2240;border-color:var(--cizgi2)}
+[data-tema=acik] .sayfa-ust:not(.fotolu) .dg[aria-pressed=true]{background:var(--isaret-acik);color:var(--isaret);border-color:var(--isaret)}
+@media(hover:hover){[data-tema=acik] .sayfa-ust:not(.fotolu) .dg.acik:hover{background:var(--su)}[data-tema=acik] .sayfa-ust:not(.fotolu) .dg[aria-pressed=true]:hover{background:#dbe5ff}}
 [data-tema=acik] .giris .ara-kutu{box-shadow:0 0 0 1px #103a7620,0 14px 38px -10px #12376842}
 [data-tema=acik] .ray-b::before{background:linear-gradient(transparent,var(--zemin))}
 [data-tema=acik] .ray-b:after{content:"";position:absolute;inset:-105px 0 0;pointer-events:none;z-index:-2;background:linear-gradient(transparent,#f5f9ffeb 110px,#fff 235px)}
