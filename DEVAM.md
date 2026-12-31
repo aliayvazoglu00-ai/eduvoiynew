@@ -99,3 +99,26 @@ Yurt dışı üniversite rehberi: profesyonel, hızlı, telefonda da çalışan 
 - Küre kartı şerit başlığının üstünde durur; etiketler kartın, şerit başlığının ve üst çubuğun altına girmez (kure.js `kd`, `rd`). Çakışma denetimi: `npm run test:arayuz -- kart`.
 - Arayüz testi arada takılırsa önce bilgisayarda başka ağır iş var mı bak.
 - Dil bağlantısı adresinin başına `!` yazılır (`href="!/"`); yoksa üretici `/`, `/plan/` gibi iki dilde aynı olan adresleri bulunduğu dile çevirir ve düğme aynı sayfada kalır. test.mjs `DIL-BAGLANTISI` bunu denetler.
+
+## 27 Aralık: hata düzeltmeleri ve hesap
+- `eduvoiy-profil`: `d` bölüm (Eşleştir), `dz` düzey L/M (okul sayfası). Aynı alanı iki işe kullanma; okurken `profil()` kullan, eski kayıtları dönüştürür.
+- Yayın adı `wrangler.jsonc` içinde `eduvoiynew`; canlı adresle aynı kalmalı.
+- `npm run kur` günlük kuru yeniler, ardından yeniden derle.
+- Hesap isteğe bağlı: `src/hesap.js` (metinleri `t(tr,en,de)` ile kendi içinde), Supabase tablosu `eduvoiy_backups`. Yedeğin biçimi ve denetimi `src/yedek.js`; yedeğin tarihi `payload.tarih` içinde.
+- `supabase/migrations/` dosyaları kendiliğinden uygulanmaz. `…_eduvoiy_delete_account.sql` uygulanana kadar "Hesabı sil" düğmesi "şu an kullanılamıyor" der. Aynı Supabase projesini başka uygulama kullanıyorsa hesap orada da silinir.
+- Supabase'de yönlendirme adresleri: canlı site ve `/tr/plan/`, `/plan/`, `/de/plan/`. Listede yoksa doğrulama ve şifre bağlantıları siteye dönmez.
+- Hesap testi: `npm run serve` açıkken `node arayuz/hesap.mjs` (Supabase'e istek gitmez).
+
+## 27 Aralık: eksik ücret, gider, tarih ve hız
+- 27 ülke için yaşam gideri, çoğu için ücret aralığı `veri/tahmin.mjs`'e eklendi. Dayanağın üçüncü alanı `{kt,ik}`: `kt` kontrol tarihi (yoksa `TARIH`), `ik:1` resmî olmayan kaynak. Sayfada ikisi de yazar.
+- Bilerek boş bırakılanlar: Suudi Arabistan ve Arjantin devlet üniversiteleri (ücret duruma göre), Mısır devlet (kaynak kendi içinde çelişiyor), Güney Afrika (tek kaynak, gerçeğe göre düşük görünüyor), Türkiye (program maliyetine göre, tutar bulunamadı) ve kaynağı bulunamayan ülkeler.
+- Ülke aralığı tek okulun ücretinden çıkarılmaz; en az iki doğrulanmış okul gerekir.
+- `node kaynak/dogrula.mjs yeni`: yalnız `dogrulama.json`'da olmayan adresleri okur.
+- Liste sütun düzeninde yazılır (`sutun`), okurken `satirlar()` ile açılır; ikisi `kaynak/ortak.mjs` içinde.
+- Kapaklarda ara boy `public/foto/o` (1040 px, derlemede üretilir). Tam boyu yeniden sıkıştırmak kazandırmıyor, denendi. Yeni fotoğraf boyu ekleme: dosya sayısı 18.391, barındırma sınırı 20.000.
+
+## 28 Aralık: sonradan eklenen okulların sırası
+- `kaynak/sira.mjs` ülke listesinde sonradan eklenen 62 ülke yoktu; o ülkelerdeki 407 okulun hiçbirinde QS yok. Liste tamamlandı, eksik ülkede betik artık durur.
+- Yapılacak: `veri/ham-sr/` dosyalarını (qs.json, the2.html, arwu.json; depoda yok) indirip `node kaynak/sira.mjs` → `HAM= node kaynak/olgu.mjs`. Betik `sira.json`'u baştan yazar; önce/sonra karşılaştır, var olan THE/ARWU kayıtları azalmasın.
+- Üniversite listesinde THE ve ARWU sıralaması da seçilebilir.
+- Dal derlemesi Cloudflare'de `npx wrangler preview` çalıştırır; `wrangler.jsonc` içinde `"previews": {}` olmazsa kontrol kırmızı olur. Bloğu silme.

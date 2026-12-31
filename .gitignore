@@ -9,6 +9,7 @@ veri/ham-*
 veri/*.log
 public/foto/k/
 public/foto/m/
+public/foto/o/
 *.webp.t
 .dil/
 dil/ham-*
