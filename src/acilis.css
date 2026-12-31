@@ -1,3 +1,4 @@
 .kure-oyna .ust .marka{opacity:0}
 .marka.giris-logo{position:fixed;inset:0 auto auto 0;z-index:41;pointer-events:none;transform-origin:0 0;color:white;white-space:nowrap;will-change:transform}
 .giris-logo{filter:drop-shadow(0 0 calc(7px * var(--isik)) rgb(91 178 255 / calc(.55 * var(--isik))))}
+[data-tema=acik] .marka.giris-logo{animation:giris-renk .8s 1.6s ease-in-out forwards}@keyframes giris-renk{to{color:#11294b}}
